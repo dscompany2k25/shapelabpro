@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title id="page-title">Termos e Condições | Shape Lab Pro</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--y:#FBBA00;--y10:rgba(251,186,0,.10);--bg:#000;--bg2:#0a0a0a;--bg3:#111;--card:rgba(28,28,30,.97);--bd:rgba(255,255,255,.08);--bd2:rgba(255,255,255,.14);--t1:#F5F5F7;--t2:rgba(235,235,245,.6);--t3:rgba(235,235,245,.38);--f:-apple-system,BlinkMacSystemFont,'Plus Jakarta Sans','Helvetica Neue',Arial,sans-serif;--pill:980px}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--f);background:var(--bg);color:var(--t1);line-height:1.65;opacity:0;animation:fi .25s ease .05s forwards}
+@keyframes fi{to{opacity:1}}
+a{text-decoration:none;color:inherit}
+button{cursor:pointer;font-family:var(--f);border:none;background:none}
+/* NAV */
+nav{position:sticky;top:0;z-index:100;height:58px;display:flex;align-items:center;justify-content:space-between;padding:0 5%;background:rgba(0,0,0,.92);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border-bottom:1px solid var(--bd)}
+.nav-logo{display:flex;align-items:center;gap:9px}
+.logo-sq{width:30px;height:30px;background:var(--y);border-radius:7px;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;color:#000}
+.logo-txt{font-size:16px;font-weight:800;letter-spacing:-.02em}
+.logo-txt span{color:var(--y)}
+.nav-r{display:flex;align-items:center;gap:12px}
+.ls{display:flex;gap:2px}
+.lb{font-size:11px;font-weight:700;letter-spacing:.06em;padding:4px 7px;border-radius:6px;background:transparent;border:1px solid transparent;color:var(--t3);cursor:pointer;transition:all .2s}
+.lb.on{color:var(--y);border-color:rgba(251,186,0,.35);background:var(--y10)}
+.lb:hover:not(.on){color:var(--t1)}
+.back-btn{display:inline-flex;align-items:center;gap:6px;padding:8px 16px;border:1px solid var(--bd2);border-radius:var(--pill);font-size:13px;font-weight:600;color:var(--t2);transition:color .2s,border-color .2s}
+.back-btn:hover{color:var(--y);border-color:rgba(251,186,0,.35)}
+/* HERO */
+.legal-hero{padding:64px 5% 48px;border-bottom:1px solid var(--bd);background:var(--bg2)}
+.legal-badge{display:inline-flex;align-items:center;gap:7px;padding:4px 12px;border-radius:var(--pill);border:1px solid var(--bd2);font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--y);margin-bottom:20px}
+.legal-hero h1{font-size:clamp(32px,5vw,56px);font-weight:800;letter-spacing:-.03em;line-height:1.04;margin-bottom:14px}
+.legal-hero .meta{font-size:14px;color:var(--t3)}
+.legal-hero .meta strong{color:var(--t2)}
+/* CONTENT */
+.legal-wrap{max-width:780px;margin:0 auto;padding:60px 5% 80px}
+.toc{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:28px 32px;margin-bottom:56px}
+.toc h3{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--y);margin-bottom:16px}
+.toc ol{padding-left:20px;display:flex;flex-direction:column;gap:8px}
+.toc ol li a{font-size:14px;color:var(--t2);transition:color .2s}
+.toc ol li a:hover{color:var(--y)}
+.legal-section{margin-bottom:52px;padding-top:8px}
+.legal-section h2{font-size:22px;font-weight:800;letter-spacing:-.02em;margin-bottom:16px;padding-bottom:14px;border-bottom:1px solid var(--bd);color:var(--t1);display:flex;align-items:center;gap:10px}
+.legal-section h2 .sec-num{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;background:var(--y10);border:1px solid rgba(251,186,0,.3);border-radius:8px;font-size:13px;font-weight:800;color:var(--y);flex-shrink:0}
+.legal-section h3{font-size:16px;font-weight:700;letter-spacing:-.01em;color:var(--t1);margin:20px 0 10px}
+.legal-section p{font-size:15px;line-height:1.8;color:var(--t2);margin-bottom:14px}
+.legal-section ul,.legal-section ol{padding-left:22px;display:flex;flex-direction:column;gap:8px;margin-bottom:14px}
+.legal-section ul li,.legal-section ol li{font-size:15px;line-height:1.75;color:var(--t2)}
+.legal-section a{color:var(--y);text-decoration:underline}
+.highlight-box{background:var(--card);border:1px solid var(--bd);border-left:3px solid var(--y);border-radius:12px;padding:18px 20px;margin:20px 0}
+.highlight-box p{margin:0;font-size:14px;line-height:1.75;color:var(--t2)}
+.highlight-box strong{color:var(--t1)}
+.info-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:20px 0}
+.info-card{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:18px}
+.info-card h4{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--y);margin-bottom:10px}
+.info-card p{font-size:14px;color:var(--t2);margin:0;line-height:1.65}
+/* FOOTER */
+footer{background:var(--bg2);border-top:1px solid var(--bd);padding:32px 5%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;font-size:13px;color:var(--t3)}
+.ft-links{display:flex;gap:20px;flex-wrap:wrap}
+.ft-links a{color:var(--t3);transition:color .2s}
+.ft-links a:hover{color:var(--y)}
+@media(max-width:700px){.info-grid{grid-template-columns:1fr}.legal-wrap{padding:40px 5% 60px}}
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="nav-logo"><div class="logo-sq">SLP</div><div class="logo-txt">Shape Lab <span>Pro</span></div></a>
+  <div class="nav-r">
+    <div class="ls">
+      <button class="lb on" data-lang="pt">PT</button>
+      <button class="lb" data-lang="es">ES</button>
+      <button class="lb" data-lang="en">EN</button>
+    </div>
+    <a href="index.html" class="back-btn"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg><span data-i="back">Voltar ao Site</span></a>
+  </div>
+</nav>
+
+<div class="legal-hero">
+  <div style="max-width:780px;margin:0 auto">
+    <div class="legal-badge">📄 <span data-i="badge">Documento Legal</span></div>
+    <h1 data-i="title">Termos e Condições de Utilização</h1>
+    <p class="meta"><strong data-i="version">Versão 1.0</strong> &nbsp;·&nbsp; <span data-i="updated">Última atualização: 25 de Maio de 2025</span> &nbsp;·&nbsp; <span data-i="entity">Shape Lab Pro</span></p>
+  </div>
+</div>
+
+<div class="legal-wrap">
+
+  <!-- TOC -->
+  <div class="toc">
+    <h3 data-i="toc_title">Índice</h3>
+    <ol id="toc-list"></ol>
+  </div>
+
+  <!-- CONTENT -->
+  <div id="legal-content"></div>
+
+</div>
+
+<footer>
+  <span>© 2025 Shape Lab Pro</span>
+  <div class="ft-links">
+    <a href="terms.html" data-i="ft_terms">Termos e Condições</a>
+    <a href="privacy.html" data-i="ft_priv">Privacidade</a>
+    <a href="refund.html" data-i="ft_refund">Reembolsos</a>
+    <a href="cookies.html" data-i="ft_cookies">Cookies</a>
+    <a href="mailto:contact@shapelabpro.com">contact@shapelabpro.com</a>
+  </div>
+</footer>
+
+<script>
+const T = {
+pt:{
+  lang:'pt-PT', back:'Voltar ao Site', badge:'Documento Legal',
+  title:'Termos e Condições de Utilização',
+  version:'Versão 1.0', updated:'Última atualização: 25 de Maio de 2025', entity:'Shape Lab Pro',
+  toc_title:'Índice',
+  ft_terms:'Termos e Condições', ft_priv:'Privacidade', ft_refund:'Reembolsos', ft_cookies:'Cookies',
+  sections:[
+    {id:'s1', h:'Identificação do Prestador de Serviços', content:`
+      <p>Em conformidade com o artigo 10.º do Decreto-Lei n.º 7/2004, de 7 de janeiro (Lei do Comércio Eletrónico), o prestador de serviços é:</p>
+      <div class="info-grid">
+        <div class="info-card"><h4>Denominação</h4><p>Shape Lab Pro</p></div>
+        <div class="info-card"><h4>NIF</h4><p>310098459</p></div>
+        <div class="info-card"><h4>Sede Social</h4><p>Tv. Bernardim Ribeiro 92, São Mamede de Infesta</p></div>
+        <div class="info-card"><h4>Contactos</h4><p>contact@shapelabpro.com<br>+351 273 249 320</p></div>
+        <div class="info-card"><h4>Website</h4><p><a href="https://shapelabpro.com">shapelabpro.com</a></p></div>
+        <div class="info-card"><h4>Registo Comercial</h4><p>310098459</p></div>
+      </div>
+    `},
+    {id:'s2', h:'Objeto e Aceitação', content:`
+      <p>Os presentes Termos e Condições regulam a relação contratual entre a Shape Lab Pro (doravante "Prestador") e qualquer pessoa singular ou coletiva (doravante "Utilizador") que aceda ao website <a href="https://shapelabpro.com">shapelabpro.com</a> e/ou adquira qualquer serviço disponibilizado.</p>
+      <p>O acesso e utilização do website, bem como a aquisição de qualquer serviço, implica a aceitação integral dos presentes Termos e Condições. Caso não concorde com os mesmos, deverá abster-se de utilizar o website ou adquirir qualquer serviço.</p>
+      <div class="highlight-box"><p><strong>Importante:</strong> Ao clicar em "Começar Agora" ou qualquer botão de compra, o Utilizador confirma ter lido, compreendido e aceite os presentes Termos e Condições e a nossa <a href="privacy.html">Política de Privacidade</a>.</p></div>
+    `},
+    {id:'s3', h:'Descrição dos Serviços', content:`
+      <p>A Shape Lab Pro disponibiliza serviços de personal training online, coaching de fitness e nutrição, através de planos de subscrição mensal. Os serviços incluem:</p>
+      <h3>Plano Básico — €47/mês</h3>
+      <ul>
+        <li>Plano de treino personalizado</li>
+        <li>Guia de nutrição básico</li>
+        <li>Check-in semanal por mensagem</li>
+        <li>Acesso à comunidade privada</li>
+        <li>Suporte por e-mail</li>
+      </ul>
+      <h3>Plano Intermédio — €97/mês</h3>
+      <ul>
+        <li>Tudo incluído no Plano Básico</li>
+        <li>Plano alimentar detalhado personalizado</li>
+        <li>2 sessões de videochamada por mês</li>
+        <li>Suporte por WhatsApp</li>
+        <li>Ajustes mensais ao plano</li>
+        <li>Acesso à app de acompanhamento</li>
+      </ul>
+      <h3>Plano Completo — €147/mês</h3>
+      <ul>
+        <li>Tudo incluído no Plano Intermédio</li>
+        <li>Sessões de videochamada ilimitadas</li>
+        <li>Coaching 1:1 prioritário</li>
+        <li>Plano de suplementação personalizado</li>
+        <li>Programa de mindset e saúde mental</li>
+        <li>Acesso VIP e conteúdo exclusivo</li>
+        <li>Suporte disponível 7 dias por semana</li>
+      </ul>
+      <p>Todos os preços incluem IVA à taxa legal em vigor. Os serviços são prestados exclusivamente em formato digital/online.</p>
+    `},
+    {id:'s4', h:'Condições de Pagamento e Faturação', content:`
+      <p>Os pagamentos são processados de forma segura pela <strong>Stripe Payments Europe Limited</strong> (1 Grand Canal Street Lower, Grand Canal Dock, Dublin D02 H210, Irlanda), certificada com o mais elevado nível de segurança PCI DSS (Nível 1). Os dados do seu cartão de crédito/débito nunca são armazenados nos nossos servidores.</p>
+      <h3>Métodos de pagamento aceites</h3>
+      <ul>
+        <li>Cartão de crédito e débito (Visa, Mastercard, American Express)</li>
+        <li>SEPA Direct Debit</li>
+        <li>Outros métodos disponibilizados pela Stripe</li>
+      </ul>
+      <div class="highlight-box"><p><strong>Identificação no extrato bancário:</strong> O débito aparecerá no seu extrato bancário identificado como <strong>"SHAPE LAB PRO"</strong> ou <strong>"SHAPELABPRO.COM"</strong>. Se não reconhecer um débito, contacte-nos em contact@shapelabpro.com antes de realizar um chargeback junto do seu banco.</p></div>
+    `},
+    {id:'s5', h:'Subscrição e Renovação Automática', content:`
+      <p>Ao adquirir um plano de subscrição, o Utilizador aceita expressamente as seguintes condições:</p>
+      <ul>
+        <li><strong>Cobrança mensal:</strong> O valor do plano selecionado será cobrado mensalmente, na mesma data do mês em que a subscrição foi iniciada.</li>
+        <li><strong>Renovação automática:</strong> A subscrição renova-se automaticamente no início de cada período mensal, até que o Utilizador proceda ao respetivo cancelamento.</li>
+        <li><strong>Notificação:</strong> Será enviado um recibo de pagamento por e-mail após cada cobrança bem-sucedida.</li>
+        <li><strong>Falha de pagamento:</strong> Em caso de falha no pagamento, a Stripe tentará realizar a cobrança novamente. Após múltiplas tentativas falhadas, a subscrição poderá ser suspensa.</li>
+      </ul>
+      <div class="highlight-box"><p><strong>Resumo da cobrança recorrente:</strong> Ao subscrever, autoriza cobranças mensais recorrentes no valor do plano escolhido até proceder ao cancelamento. Pode cancelar a qualquer momento sem qualquer penalização.</p></div>
+    `},
+    {id:'s6', h:'Direito de Arrependimento (EU)', content:`
+      <p>Em conformidade com o <strong>Decreto-Lei n.º 24/2014, de 14 de fevereiro</strong> (que transpõe a Diretiva 2011/83/UE relativa aos direitos dos consumidores), o Utilizador tem o direito de rescindir o presente contrato no prazo de <strong>14 dias corridos</strong> a contar da data de celebração do contrato, sem necessidade de indicar qualquer motivo.</p>
+      <h3>Como exercer o direito de arrependimento</h3>
+      <p>Para exercer o direito de arrependimento, o Utilizador deverá comunicar a sua decisão através de uma declaração inequívoca (por exemplo, uma carta enviada por correio ou e-mail) para:</p>
+      <ul>
+        <li><strong>E-mail:</strong> contact@shapelabpro.com</li>
+        <li><strong>Assunto:</strong> "Exercício do Direito de Arrependimento — [nome do plano]"</li>
+        <li><strong>Telefone:</strong> +351 273 249 320</li>
+      </ul>
+      <h3>Efeitos do arrependimento</h3>
+      <p>Em caso de arrependimento, reembolsaremos todos os pagamentos recebidos, sem demora injustificada e, em qualquer caso, no prazo máximo de <strong>14 dias</strong> a contar da data em que formos informados da decisão de rescisão do contrato. O reembolso será efetuado através do mesmo meio de pagamento utilizado na transação inicial, salvo acordo expresso em contrário.</p>
+      <div class="highlight-box"><p><strong>Exceção importante (Art. 17.º, al. m) do DL 24/2014):</strong> O direito de arrependimento <strong>não se aplica</strong> a contratos de fornecimento de conteúdos digitais que não sejam fornecidos em suporte material, quando a execução tiver começado com o acordo prévio do consumidor e com o reconhecimento de que perde o direito de arrependimento. Ao clicar em "Começar Agora" e solicitar acesso imediato ao serviço, o Utilizador reconhece expressamente que perde o direito de arrependimento a partir do momento em que o serviço é disponibilizado.</p></div>
+    `},
+    {id:'s7', h:'Política de Cancelamento', content:`
+      <p>O Utilizador pode cancelar a sua subscrição a qualquer momento, sem penalização, através dos seguintes meios:</p>
+      <ul>
+        <li>E-mail para contact@shapelabpro.com com o assunto "Cancelamento de Subscrição"</li>
+        <li>Telefone: +351 273 249 320 (dias úteis, 9h-18h)</li>
+        <li>Portal de cliente Stripe (link enviado com o recibo de compra)</li>
+      </ul>
+      <p>O cancelamento é efetivo no <strong>final do período de faturação em curso</strong>. Não são efetuados reembolsos pro-rata pelo período não utilizado após o cancelamento, salvo nos casos cobertos pelo direito de arrependimento (ver Artigo 6.º).</p>
+      <p>Após o cancelamento, o acesso aos serviços mantém-se até ao final do período já pago.</p>
+    `},
+    {id:'s8', h:'Obrigações do Utilizador', content:`
+      <p>Ao utilizar os serviços da Shape Lab Pro, o Utilizador compromete-se a:</p>
+      <ul>
+        <li>Fornecer informações verdadeiras, precisas e completas no momento do registo e da compra</li>
+        <li>Manter a confidencialidade das suas credenciais de acesso</li>
+        <li>Não partilhar o acesso aos serviços com terceiros</li>
+        <li>Utilizar os serviços exclusivamente para fins pessoais e não comerciais</li>
+        <li>Não reproduzir, distribuir ou comercializar qualquer conteúdo disponibilizado pela Shape Lab Pro</li>
+        <li>Comunicar atempadamente quaisquer condições de saúde relevantes ao coach</li>
+        <li>Ter em conta que os programas de fitness e nutrição são recomendações e não substituem aconselhamento médico profissional</li>
+      </ul>
+    `},
+    {id:'s9', h:'Propriedade Intelectual', content:`
+      <p>Todo o conteúdo disponibilizado no âmbito dos serviços da Shape Lab Pro, incluindo mas não limitado a programas de treino, planos alimentares, vídeos, textos, imagens e metodologias, é propriedade exclusiva da Shape Lab Pro e está protegido por direitos de autor e outros direitos de propriedade intelectual.</p>
+      <p>É expressamente proibida a reprodução, distribuição, transmissão, modificação ou utilização comercial de qualquer conteúdo sem autorização prévia e por escrito da Shape Lab Pro.</p>
+    `},
+    {id:'s10', h:'Limitação de Responsabilidade', content:`
+      <p>A Shape Lab Pro não se responsabiliza por:</p>
+      <ul>
+        <li>Lesões físicas resultantes da prática dos exercícios recomendados, exceto quando causadas por negligência grave</li>
+        <li>Resultados físicos específicos, dado que os mesmos dependem de múltiplos fatores individuais (genética, esforço, condições de saúde, etc.)</li>
+        <li>Interrupções temporárias do serviço por motivos técnicos fora do controlo razoável da Shape Lab Pro</li>
+        <li>Danos indiretos, incidentais ou consequenciais</li>
+      </ul>
+      <p>A responsabilidade máxima da Shape Lab Pro, em qualquer circunstância, não excederá o valor total pago pelo Utilizador nos 3 meses anteriores ao evento gerador de responsabilidade.</p>
+      <div class="highlight-box"><p><strong>Aviso médico:</strong> Antes de iniciar qualquer programa de exercício físico ou mudança alimentar, recomendamos a consulta de um médico, especialmente se tiver condições de saúde pré-existentes. Os nossos serviços não constituem aconselhamento médico.</p></div>
+    `},
+    {id:'s11', h:'Proteção de Dados Pessoais', content:`
+      <p>O tratamento dos dados pessoais do Utilizador é efetuado em conformidade com o <strong>Regulamento (UE) 2016/679 (RGPD)</strong> e a legislação nacional aplicável. Para informação detalhada, consulte a nossa <a href="privacy.html">Política de Privacidade</a>.</p>
+      <p>A Shape Lab Pro utiliza a Stripe como processador de pagamentos. A Stripe processa os dados de pagamento de acordo com o seu próprio <a href="https://stripe.com/privacy" target="_blank" rel="noopener">Aviso de Privacidade</a>, sendo responsável pelo tratamento desses dados enquanto processador de pagamentos.</p>
+    `},
+    {id:'s12', h:'Alterações aos Termos e Condições', content:`
+      <p>A Shape Lab Pro reserva-se o direito de alterar os presentes Termos e Condições a qualquer momento. As alterações serão comunicadas aos Utilizadores com subscrição ativa por e-mail, com uma antecedência mínima de <strong>30 dias</strong> antes da entrada em vigor das mesmas.</p>
+      <p>A continuação da utilização dos serviços após a entrada em vigor das alterações implica a aceitação dos novos termos. Caso não concorde com as alterações, poderá cancelar a sua subscrição sem qualquer penalização antes da data de entrada em vigor.</p>
+    `},
+    {id:'s13', h:'Lei Aplicável e Resolução de Litígios', content:`
+      <p>Os presentes Termos e Condições são regidos e interpretados de acordo com a <strong>lei portuguesa</strong>. Para a resolução de litígios relativos a contratos celebrados com consumidores, são competentes os tribunais portugueses, sem prejuízo do direito da UE aplicável.</p>
+      <h3>Resolução Alternativa de Litígios (RAL)</h3>
+      <p>Em conformidade com o Decreto-Lei n.º 144/2015, de 8 de setembro, informamos que, em caso de litígio, o consumidor pode recorrer a:</p>
+      <ul>
+        <li><strong>Centro Nacional de Informação e Arbitragem de Conflitos de Consumo (CNIACC):</strong> <a href="https://www.cniacc.pt" target="_blank" rel="noopener">www.cniacc.pt</a></li>
+        <li><strong>Plataforma Europeia de Resolução de Litígios em Linha (ODR):</strong> <a href="https://ec.europa.eu/consumers/odr" target="_blank" rel="noopener">ec.europa.eu/consumers/odr</a></li>
+      </ul>
+      <p>O e-mail de contacto para efeitos de RAL é: <a href="mailto:contact@shapelabpro.com">contact@shapelabpro.com</a></p>
+    `},
+    {id:'s14', h:'Disposições Finais', content:`
+      <p>Caso qualquer disposição dos presentes Termos e Condições seja considerada inválida ou inexequível, as restantes disposições manter-se-ão em pleno vigor e efeito.</p>
+      <p>A omissão da Shape Lab Pro em exigir o cumprimento de qualquer disposição não constitui renúncia ao direito de o exigir no futuro.</p>
+      <p>Para quaisquer questões relacionadas com os presentes Termos e Condições, contacte-nos através de <a href="mailto:contact@shapelabpro.com">contact@shapelabpro.com</a> ou +351 273 249 320.</p>
+    `}
+  ]
+},
+
+es:{
+  lang:'es-ES', back:'Volver al Sitio', badge:'Documento Legal',
+  title:'Términos y Condiciones de Uso',
+  version:'Versión 1.0', updated:'Última actualización: 25 de Mayo de 2025', entity:'Shape Lab Pro',
+  toc_title:'Índice',
+  ft_terms:'Términos y Condiciones', ft_priv:'Privacidad', ft_refund:'Reembolsos', ft_cookies:'Cookies',
+  sections:[
+    {id:'s1', h:'Identificación del Prestador de Servicios', content:`
+      <p>De conformidad con la Ley 34/2002, de Servicios de la Sociedad de la Información (LSSI-CE) y el Real Decreto Legislativo 1/2007 (TRLGDCU), los datos del prestador son:</p>
+      <div class="info-grid">
+        <div class="info-card"><h4>Denominación</h4><p>Shape Lab Pro</p></div>
+        <div class="info-card"><h4>NIF</h4><p>310098459</p></div>
+        <div class="info-card"><h4>Domicilio</h4><p>Tv. Bernardim Ribeiro 92, São Mamede de Infesta</p></div>
+        <div class="info-card"><h4>Contacto</h4><p>contact@shapelabpro.com<br>+351 273 249 320</p></div>
+        <div class="info-card"><h4>Web</h4><p><a href="https://shapelabpro.com">shapelabpro.com</a></p></div>
+        <div class="info-card"><h4>Registro Mercantil</h4><p>310098459</p></div>
+      </div>
+    `},
+    {id:'s2', h:'Objeto y Aceptación', content:`
+      <p>Los presentes Términos y Condiciones regulan la relación contractual entre Shape Lab Pro (en adelante el "Prestador") y cualquier persona física o jurídica (en adelante el "Usuario") que acceda al sitio web <a href="https://shapelabpro.com">shapelabpro.com</a> y/o adquiera cualquier servicio.</p>
+      <p>El acceso y uso del sitio web, así como la adquisición de cualquier servicio, implica la aceptación íntegra de los presentes Términos y Condiciones.</p>
+      <div class="highlight-box"><p><strong>Importante:</strong> Al hacer clic en "Empezar Ahora" o cualquier botón de compra, el Usuario confirma haber leído, comprendido y aceptado estos Términos y Condiciones y nuestra <a href="privacy.html">Política de Privacidad</a>.</p></div>
+    `},
+    {id:'s3', h:'Descripción de los Servicios', content:`
+      <p>Shape Lab Pro ofrece servicios de personal training online, coaching de fitness y nutrición, a través de planes de suscripción mensual:</p>
+      <h3>Plan Básico — €47/mes</h3>
+      <ul><li>Plan de entrenamiento personalizado</li><li>Guía de nutrición básica</li><li>Check-in semanal</li><li>Acceso a la comunidad privada</li><li>Soporte por e-mail</li></ul>
+      <h3>Plan Intermedio — €97/mes</h3>
+      <ul><li>Todo lo incluido en el Plan Básico</li><li>Plan alimentario detallado personalizado</li><li>2 sesiones de videollamada al mes</li><li>Soporte por WhatsApp</li><li>Ajustes mensuales al plan</li><li>Acceso a la app de seguimiento</li></ul>
+      <h3>Plan Completo — €147/mes</h3>
+      <ul><li>Todo lo incluido en el Plan Intermedio</li><li>Sesiones de videollamada ilimitadas</li><li>Coaching 1:1 prioritario</li><li>Plan de suplementación personalizado</li><li>Programa de mindset y salud mental</li><li>Acceso VIP y contenido exclusivo</li><li>Soporte disponible 7 días a la semana</li></ul>
+      <p>Todos los precios incluyen IVA según la tasa legal vigente.</p>
+    `},
+    {id:'s4', h:'Condiciones de Pago y Facturación', content:`
+      <p>Los pagos son procesados de forma segura por <strong>Stripe Payments Europe Limited</strong> (1 Grand Canal Street Lower, Grand Canal Dock, Dublín D02 H210, Irlanda), certificada con el nivel más alto de seguridad PCI DSS (Nivel 1).</p>
+      <div class="highlight-box"><p><strong>Identificación en el extracto bancario:</strong> El cargo aparecerá identificado como <strong>"SHAPE LAB PRO"</strong> o <strong>"SHAPELABPRO.COM"</strong>. Si no reconoce un cargo, contáctenos en contact@shapelabpro.com antes de realizar una reclamación en su banco.</p></div>
+    `},
+    {id:'s5', h:'Suscripción y Renovación Automática', content:`
+      <p>Al adquirir un plan de suscripción, el Usuario acepta expresamente:</p>
+      <ul>
+        <li><strong>Facturación mensual:</strong> El importe del plan seleccionado se cobrará mensualmente en la misma fecha.</li>
+        <li><strong>Renovación automática:</strong> La suscripción se renueva automáticamente hasta que el Usuario proceda a su cancelación.</li>
+        <li><strong>Notificación:</strong> Se enviará un recibo por e-mail tras cada cobro exitoso.</li>
+      </ul>
+      <div class="highlight-box"><p><strong>Cobro recurrente:</strong> Al suscribirse, autoriza cobros mensuales recurrentes por el importe del plan elegido hasta que cancele. Puede cancelar en cualquier momento sin penalización.</p></div>
+    `},
+    {id:'s6', h:'Derecho de Desistimiento (UE)', content:`
+      <p>De conformidad con el <strong>Real Decreto Legislativo 1/2007 (TRLGDCU)</strong> y la Directiva 2011/83/UE, el Usuario tiene derecho a desistir del contrato en un plazo de <strong>14 días naturales</strong> desde la celebración del mismo, sin necesidad de indicar motivo alguno.</p>
+      <h3>Cómo ejercer el derecho de desistimiento</h3>
+      <ul>
+        <li><strong>E-mail:</strong> contact@shapelabpro.com</li>
+        <li><strong>Asunto:</strong> "Ejercicio del Derecho de Desistimiento — [nombre del plan]"</li>
+        <li><strong>Teléfono:</strong> +351 273 249 320</li>
+      </ul>
+      <p>En caso de desistimiento, reembolsaremos todos los pagos recibidos en un plazo máximo de <strong>14 días</strong> desde que seamos informados de la decisión, mediante el mismo medio de pago utilizado.</p>
+      <div class="highlight-box"><p><strong>Excepción importante (Art. 103.m TRLGDCU):</strong> El derecho de desistimiento <strong>no se aplica</strong> al suministro de contenido digital que no se preste en soporte material cuando la ejecución haya comenzado con previo consentimiento expreso del consumidor y con el conocimiento de que pierde su derecho de desistimiento. Al hacer clic en "Empezar Ahora" y solicitar acceso inmediato al servicio, el Usuario reconoce expresamente que pierde el derecho de desistimiento desde que el servicio es puesto a su disposición.</p></div>
+    `},
+    {id:'s7', h:'Política de Cancelación', content:`
+      <p>El Usuario puede cancelar su suscripción en cualquier momento, sin penalización, a través de:</p>
+      <ul><li>E-mail a contact@shapelabpro.com con el asunto "Cancelación de Suscripción"</li><li>Teléfono: +351 273 249 320</li><li>Portal de cliente Stripe (enlace enviado con el recibo de compra)</li></ul>
+      <p>La cancelación es efectiva al <strong>final del período de facturación en curso</strong>. No se realizan reembolsos prorrateados por el período no utilizado, salvo en los casos cubiertos por el derecho de desistimiento.</p>
+    `},
+    {id:'s8', h:'Obligaciones del Usuario', content:`
+      <ul><li>Proporcionar información verdadera y completa</li><li>Mantener la confidencialidad de sus credenciales</li><li>No compartir el acceso con terceros</li><li>Uso exclusivamente personal y no comercial</li><li>No reproducir ni distribuir contenidos de Shape Lab Pro</li><li>Comunicar condiciones de salud relevantes al coach</li></ul>
+    `},
+    {id:'s9', h:'Propiedad Intelectual', content:`
+      <p>Todo el contenido proporcionado en el marco de los servicios de Shape Lab Pro es propiedad exclusiva de Shape Lab Pro y está protegido por derechos de autor. Queda expresamente prohibida su reproducción, distribución o uso comercial sin autorización previa y escrita.</p>
+    `},
+    {id:'s10', h:'Limitación de Responsabilidad', content:`
+      <p>Shape Lab Pro no se responsabiliza de lesiones físicas derivadas de los ejercicios recomendados (salvo negligencia grave), resultados específicos, ni interrupciones temporales del servicio. La responsabilidad máxima no excederá el importe total pagado en los 3 meses anteriores al evento.</p>
+      <div class="highlight-box"><p><strong>Aviso médico:</strong> Consulte a su médico antes de iniciar cualquier programa de ejercicio o cambio alimentario, especialmente si tiene condiciones de salud preexistentes. Nuestros servicios no constituyen asesoramiento médico.</p></div>
+    `},
+    {id:'s11', h:'Protección de Datos Personales', content:`
+      <p>El tratamiento de los datos personales del Usuario se realiza de conformidad con el <strong>Reglamento (UE) 2016/679 (RGPD)</strong>. Para información detallada, consulte nuestra <a href="privacy.html">Política de Privacidad</a>.</p>
+    `},
+    {id:'s12', h:'Modificaciones de los Términos', content:`
+      <p>Shape Lab Pro se reserva el derecho a modificar estos Términos y Condiciones. Las modificaciones serán comunicadas por e-mail con un mínimo de <strong>30 días</strong> de antelación. La continuación del uso implica la aceptación de los nuevos términos.</p>
+    `},
+    {id:'s13', h:'Ley Aplicable y Resolución de Conflictos', content:`
+      <p>Estos Términos se rigen por la <strong>ley portuguesa</strong>. Para la resolución de conflictos con consumidores, podrá recurrir a:</p>
+      <ul>
+        <li><strong>Plataforma Europea ODR:</strong> <a href="https://ec.europa.eu/consumers/odr" target="_blank">ec.europa.eu/consumers/odr</a></li>
+        <li><strong>CNIACC:</strong> <a href="https://www.cniacc.pt" target="_blank">www.cniacc.pt</a></li>
+      </ul>
+    `},
+    {id:'s14', h:'Disposiciones Finales', content:`
+      <p>Para cualquier consulta sobre estos Términos y Condiciones: <a href="mailto:contact@shapelabpro.com">contact@shapelabpro.com</a> · +351 273 249 320.</p>
+    `}
+  ]
+},
+
+en:{
+  lang:'en', back:'Back to Site', badge:'Legal Document',
+  title:'Terms and Conditions of Use',
+  version:'Version 1.0', updated:'Last updated: May 25, 2025', entity:'Shape Lab Pro',
+  toc_title:'Table of Contents',
+  ft_terms:'Terms & Conditions', ft_priv:'Privacy Policy', ft_refund:'Refund Policy', ft_cookies:'Cookie Policy',
+  sections:[
+    {id:'s1', h:'Service Provider Identity', content:`
+      <p>In accordance with applicable e-commerce legislation, the service provider details are:</p>
+      <div class="info-grid">
+        <div class="info-card"><h4>Name</h4><p>Shape Lab Pro</p></div>
+        <div class="info-card"><h4>Tax ID</h4><p>310098459</p></div>
+        <div class="info-card"><h4>Registered Address</h4><p>Tv. Bernardim Ribeiro 92, São Mamede de Infesta</p></div>
+        <div class="info-card"><h4>Contact</h4><p>contact@shapelabpro.com<br>+351 273 249 320</p></div>
+        <div class="info-card"><h4>Website</h4><p><a href="https://shapelabpro.com">shapelabpro.com</a></p></div>
+        <div class="info-card"><h4>Registration</h4><p>[Company registration number]</p></div>
+      </div>
+    `},
+    {id:'s2', h:'Subject Matter and Acceptance', content:`
+      <p>These Terms and Conditions govern the contractual relationship between Shape Lab Pro (the "Provider") and any person (the "User") who accesses shapelabpro.com and/or purchases any service offered.</p>
+      <div class="highlight-box"><p><strong>Important:</strong> By clicking "Start Now" or any purchase button, the User confirms having read, understood and accepted these Terms and Conditions and our <a href="privacy.html">Privacy Policy</a>.</p></div>
+    `},
+    {id:'s3', h:'Description of Services', content:`
+      <p>Shape Lab Pro provides online personal training, fitness coaching and nutrition services through monthly subscription plans:</p>
+      <h3>Basic Plan — €47/month</h3>
+      <ul><li>Personalized training plan</li><li>Basic nutrition guide</li><li>Weekly check-in</li><li>Private community access</li><li>Email support</li></ul>
+      <h3>Intermediate Plan — €97/month</h3>
+      <ul><li>Everything in Basic</li><li>Detailed personalized meal plan</li><li>2 video call sessions/month</li><li>WhatsApp support</li><li>Monthly plan adjustments</li><li>Tracking app access</li></ul>
+      <h3>Complete Plan — €147/month</h3>
+      <ul><li>Everything in Intermediate</li><li>Unlimited video sessions</li><li>Priority 1:1 coaching</li><li>Personalized supplementation plan</li><li>Mindset & mental health program</li><li>VIP access & exclusive content</li><li>7-day/week support</li></ul>
+      <p>All prices include applicable VAT.</p>
+    `},
+    {id:'s4', h:'Payment and Billing Terms', content:`
+      <p>Payments are processed securely by <strong>Stripe Payments Europe Limited</strong> (1 Grand Canal Street Lower, Grand Canal Dock, Dublin D02 H210, Ireland), PCI DSS Level 1 certified. Your card data is never stored on our servers.</p>
+      <div class="highlight-box"><p><strong>Bank statement descriptor:</strong> The charge will appear on your bank statement as <strong>"SHAPE LAB PRO"</strong> or <strong>"SHAPELABPRO.COM"</strong>. If you don't recognize a charge, contact us at contact@shapelabpro.com before filing a dispute with your bank.</p></div>
+    `},
+    {id:'s5', h:'Subscription and Automatic Renewal', content:`
+      <ul>
+        <li><strong>Monthly billing:</strong> Your chosen plan amount will be charged monthly on the same date.</li>
+        <li><strong>Automatic renewal:</strong> The subscription auto-renews until cancelled.</li>
+        <li><strong>Notification:</strong> A receipt will be sent by email after each successful charge.</li>
+      </ul>
+      <div class="highlight-box"><p><strong>Recurring billing:</strong> By subscribing, you authorize monthly recurring charges for the chosen plan amount until you cancel. You may cancel at any time without penalty.</p></div>
+    `},
+    {id:'s6', h:'Right of Withdrawal (EU)', content:`
+      <p>Under the <strong>EU Consumer Rights Directive 2011/83/EU</strong>, you have the right to withdraw from this contract within <strong>14 calendar days</strong> from the date of purchase, without giving any reason.</p>
+      <h3>How to exercise the right of withdrawal</h3>
+      <ul>
+        <li><strong>Email:</strong> contact@shapelabpro.com</li>
+        <li><strong>Subject:</strong> "Right of Withdrawal — [plan name]"</li>
+        <li><strong>Phone:</strong> +351 273 249 320</li>
+      </ul>
+      <p>We will reimburse all payments received within a maximum of <strong>14 days</strong> of being informed of your withdrawal, using the same payment method.</p>
+      <div class="highlight-box"><p><strong>Important exception (Art. 16(m) Consumer Rights Directive):</strong> The right of withdrawal does <strong>not apply</strong> to the supply of digital content not supplied on tangible medium where performance has begun with the consumer's prior express consent and acknowledgment that they lose the right of withdrawal. By clicking "Start Now" and requesting immediate access, you expressly acknowledge that you lose the right of withdrawal once the service is made available.</p></div>
+    `},
+    {id:'s7', h:'Cancellation Policy', content:`
+      <p>You may cancel your subscription at any time, without penalty, via:</p>
+      <ul><li>Email to contact@shapelabpro.com with subject "Subscription Cancellation"</li><li>Phone: +351 273 249 320</li><li>Stripe customer portal (link provided in your purchase receipt)</li></ul>
+      <p>Cancellation takes effect at the <strong>end of the current billing period</strong>. No pro-rata refunds are provided for unused periods after cancellation, except as covered by the right of withdrawal.</p>
+    `},
+    {id:'s8', h:'User Obligations', content:`
+      <ul><li>Provide truthful and complete information</li><li>Maintain confidentiality of login credentials</li><li>Not share access with third parties</li><li>Use services for personal, non-commercial purposes only</li><li>Not reproduce or distribute Shape Lab Pro content</li><li>Communicate relevant health conditions to the coach</li></ul>
+    `},
+    {id:'s9', h:'Intellectual Property', content:`
+      <p>All content provided within Shape Lab Pro services is the exclusive property of Shape Lab Pro and is protected by copyright. Reproduction, distribution or commercial use without prior written authorization is expressly prohibited.</p>
+    `},
+    {id:'s10', h:'Limitation of Liability', content:`
+      <p>Shape Lab Pro is not liable for physical injuries from recommended exercises (except in cases of gross negligence), specific physical results, or temporary service interruptions. Maximum liability shall not exceed total payments made in the 3 months preceding the event.</p>
+      <div class="highlight-box"><p><strong>Medical disclaimer:</strong> Consult your doctor before starting any exercise program or dietary change, especially if you have pre-existing health conditions. Our services do not constitute medical advice.</p></div>
+    `},
+    {id:'s11', h:'Personal Data Protection', content:`
+      <p>Personal data processing is carried out in accordance with <strong>GDPR (Regulation (EU) 2016/679)</strong>. For full details, see our <a href="privacy.html">Privacy Policy</a>.</p>
+    `},
+    {id:'s12', h:'Amendments to Terms', content:`
+      <p>Shape Lab Pro reserves the right to amend these Terms. Changes will be communicated by email at least <strong>30 days</strong> before taking effect. Continued use implies acceptance of the new terms.</p>
+    `},
+    {id:'s13', h:'Governing Law and Dispute Resolution', content:`
+      <p>These Terms are governed by <strong>Portuguese law</strong>. For consumer dispute resolution:</p>
+      <ul>
+        <li><strong>EU ODR Platform:</strong> <a href="https://ec.europa.eu/consumers/odr" target="_blank">ec.europa.eu/consumers/odr</a></li>
+        <li><strong>CNIACC:</strong> <a href="https://www.cniacc.pt" target="_blank">www.cniacc.pt</a></li>
+      </ul>
+    `},
+    {id:'s14', h:'Final Provisions', content:`
+      <p>For any questions about these Terms: <a href="mailto:contact@shapelabpro.com">contact@shapelabpro.com</a> · +351 273 249 320.</p>
+    `}
+  ]
+}
+};
+
+let lang = 'pt';
+
+function render(l){
+  lang = l;
+  const d = T[l];
+  document.documentElement.lang = d.lang;
+  document.getElementById('page-title').textContent = d.title + ' | Shape Lab Pro';
+  document.querySelectorAll('[data-i]').forEach(el=>{
+    const k = el.getAttribute('data-i');
+    if(d[k] !== undefined) el.textContent = d[k];
+  });
+  document.querySelectorAll('.lb').forEach(b=>b.classList.toggle('on',b.dataset.lang===l));
+  // TOC
+  document.getElementById('toc-list').innerHTML = d.sections.map((s,i)=>`<li><a href="#${s.id}">${i+1}. ${s.h}</a></li>`).join('');
+  // Content
+  document.getElementById('legal-content').innerHTML = d.sections.map((s,i)=>`
+    <div class="legal-section" id="${s.id}">
+      <h2><span class="sec-num">${i+1}</span>${s.h}</h2>
+      ${s.content}
+    </div>`).join('');
+}
+
+document.querySelectorAll('.lb').forEach(b=>b.addEventListener('click',()=>render(b.dataset.lang)));
+
+// detect language
+(function(){
+  fetch('https://ipapi.co/json/').then(r=>r.json()).then(d=>{
+    const c=d.country_code||'';
+    if(['PT','AO','MZ','CV'].includes(c)) render('pt');
+    else if(['ES','MX','AR','CO','CL','PE'].includes(c)) render('es');
+    else render('en');
+  }).catch(()=>{
+    const bl=(navigator.language||'pt').toLowerCase();
+    render(bl.startsWith('es')?'es':bl.startsWith('pt')?'pt':'en');
+  });
+})();
+</script>
+</body>
+</html>

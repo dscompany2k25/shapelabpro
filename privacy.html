@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title id="page-title">Política de Privacidade | Shape Lab Pro</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--y:#FBBA00;--y10:rgba(251,186,0,.10);--bg:#000;--bg2:#0a0a0a;--bg3:#111;--card:rgba(28,28,30,.97);--bd:rgba(255,255,255,.08);--bd2:rgba(255,255,255,.14);--t1:#F5F5F7;--t2:rgba(235,235,245,.6);--t3:rgba(235,235,245,.38);--f:-apple-system,BlinkMacSystemFont,'Plus Jakarta Sans','Helvetica Neue',Arial,sans-serif;--pill:980px}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--f);background:var(--bg);color:var(--t1);line-height:1.65;opacity:0;animation:fi .25s ease .05s forwards}
+@keyframes fi{to{opacity:1}}
+a{text-decoration:none;color:inherit}
+button{cursor:pointer;font-family:var(--f);border:none;background:none}
+nav{position:sticky;top:0;z-index:100;height:58px;display:flex;align-items:center;justify-content:space-between;padding:0 5%;background:rgba(0,0,0,.92);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border-bottom:1px solid var(--bd)}
+.nav-logo{display:flex;align-items:center;gap:9px}
+.logo-sq{width:30px;height:30px;background:var(--y);border-radius:7px;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;color:#000}
+.logo-txt{font-size:16px;font-weight:800;letter-spacing:-.02em}
+.logo-txt span{color:var(--y)}
+.nav-r{display:flex;align-items:center;gap:12px}
+.ls{display:flex;gap:2px}
+.lb{font-size:11px;font-weight:700;letter-spacing:.06em;padding:4px 7px;border-radius:6px;background:transparent;border:1px solid transparent;color:var(--t3);cursor:pointer;transition:all .2s}
+.lb.on{color:var(--y);border-color:rgba(251,186,0,.35);background:var(--y10)}
+.lb:hover:not(.on){color:var(--t1)}
+.back-btn{display:inline-flex;align-items:center;gap:6px;padding:8px 16px;border:1px solid var(--bd2);border-radius:var(--pill);font-size:13px;font-weight:600;color:var(--t2);transition:color .2s,border-color .2s}
+.back-btn:hover{color:var(--y);border-color:rgba(251,186,0,.35)}
+.legal-hero{padding:64px 5% 48px;border-bottom:1px solid var(--bd);background:var(--bg2)}
+.legal-badge{display:inline-flex;align-items:center;gap:7px;padding:4px 12px;border-radius:var(--pill);border:1px solid var(--bd2);font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--y);margin-bottom:20px}
+.legal-hero h1{font-size:clamp(32px,5vw,56px);font-weight:800;letter-spacing:-.03em;line-height:1.04;margin-bottom:14px}
+.legal-hero .meta{font-size:14px;color:var(--t3)}
+.legal-hero .meta strong{color:var(--t2)}
+.legal-wrap{max-width:780px;margin:0 auto;padding:60px 5% 80px}
+.toc{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:28px 32px;margin-bottom:56px}
+.toc h3{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--y);margin-bottom:16px}
+.toc ol{padding-left:20px;display:flex;flex-direction:column;gap:8px}
+.toc ol li a{font-size:14px;color:var(--t2);transition:color .2s}
+.toc ol li a:hover{color:var(--y)}
+.legal-section{margin-bottom:52px;padding-top:8px}
+.legal-section h2{font-size:22px;font-weight:800;letter-spacing:-.02em;margin-bottom:16px;padding-bottom:14px;border-bottom:1px solid var(--bd);color:var(--t1);display:flex;align-items:center;gap:10px}
+.legal-section h2 .sec-num{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;background:var(--y10);border:1px solid rgba(251,186,0,.3);border-radius:8px;font-size:13px;font-weight:800;color:var(--y);flex-shrink:0}
+.legal-section h3{font-size:16px;font-weight:700;letter-spacing:-.01em;color:var(--t1);margin:20px 0 10px}
+.legal-section p{font-size:15px;line-height:1.8;color:var(--t2);margin-bottom:14px}
+.legal-section ul,.legal-section ol{padding-left:22px;display:flex;flex-direction:column;gap:8px;margin-bottom:14px}
+.legal-section ul li,.legal-section ol li{font-size:15px;line-height:1.75;color:var(--t2)}
+.legal-section a{color:var(--y);text-decoration:underline}
+.highlight-box{background:var(--card);border:1px solid var(--bd);border-left:3px solid var(--y);border-radius:12px;padding:18px 20px;margin:20px 0}
+.highlight-box p{margin:0;font-size:14px;line-height:1.75;color:var(--t2)}
+.highlight-box strong{color:var(--t1)}
+.info-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:20px 0}
+.info-card{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:18px}
+.info-card h4{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--y);margin-bottom:10px}
+.info-card p{font-size:14px;color:var(--t2);margin:0;line-height:1.65}
+.rights-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:20px 0}
+.right-card{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:16px}
+.right-card h4{font-size:13px;font-weight:700;color:var(--t1);margin-bottom:6px}
+.right-card p{font-size:13px;color:var(--t2);margin:0;line-height:1.6}
+footer{background:var(--bg2);border-top:1px solid var(--bd);padding:32px 5%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;font-size:13px;color:var(--t3)}
+.ft-links{display:flex;gap:20px;flex-wrap:wrap}
+.ft-links a{color:var(--t3);transition:color .2s}
+.ft-links a:hover{color:var(--y)}
+@media(max-width:700px){.info-grid,.rights-grid{grid-template-columns:1fr}.legal-wrap{padding:40px 5% 60px}}
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="nav-logo"><div class="logo-sq">SLP</div><div class="logo-txt">Shape Lab <span>Pro</span></div></a>
+  <div class="nav-r">
+    <div class="ls">
+      <button class="lb on" data-lang="pt">PT</button>
+      <button class="lb" data-lang="es">ES</button>
+      <button class="lb" data-lang="en">EN</button>
+    </div>
+    <a href="index.html" class="back-btn"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg><span data-i="back">Voltar ao Site</span></a>
+  </div>
+</nav>
+
+<div class="legal-hero">
+  <div style="max-width:780px;margin:0 auto">
+    <div class="legal-badge">🔒 <span data-i="badge">Documento Legal</span></div>
+    <h1 data-i="title">Política de Privacidade</h1>
+    <p class="meta"><strong data-i="version">Versão 1.0</strong> &nbsp;·&nbsp; <span data-i="updated">Última atualização: 25 de Maio de 2025</span> &nbsp;·&nbsp; <span data-i="entity">Shape Lab Pro</span></p>
+  </div>
+</div>
+
+<div class="legal-wrap">
+  <div class="toc">
+    <h3 data-i="toc_title">Índice</h3>
+    <ol id="toc-list"></ol>
+  </div>
+  <div id="legal-content"></div>
+</div>
+
+<footer>
+  <span>© 2025 Shape Lab Pro</span>
+  <div class="ft-links">
+    <a href="terms.html" data-i="ft_terms">Termos e Condições</a>
+    <a href="privacy.html" data-i="ft_priv">Privacidade</a>
+    <a href="refund.html" data-i="ft_refund">Reembolsos</a>
+    <a href="cookies.html" data-i="ft_cookies">Cookies</a>
+    <a href="mailto:contact@shapelabpro.com">contact@shapelabpro.com</a>
+  </div>
+</footer>
+
+<script>
+const T = {
+pt:{
+  lang:'pt-PT', back:'Voltar ao Site', badge:'Documento Legal',
+  title:'Política de Privacidade',
+  version:'Versão 1.0', updated:'Última atualização: 25 de Maio de 2025', entity:'Shape Lab Pro',
+  toc_title:'Índice',
+  ft_terms:'Termos e Condições', ft_priv:'Privacidade', ft_refund:'Reembolsos', ft_cookies:'Cookies',
+  sections:[
+    {id:'s1', h:'Responsável pelo Tratamento', content:`
+      <p>Em conformidade com o Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho de 27 de abril de 2016 (RGPD/GDPR), o responsável pelo tratamento dos seus dados pessoais é:</p>
+      <div class="info-grid">
+        <div class="info-card"><h4>Denominação</h4><p>Shape Lab Pro</p></div>
+        <div class="info-card"><h4>NIF</h4><p>310098459</p></div>
+        <div class="info-card"><h4>Sede Social</h4><p>Tv. Bernardim Ribeiro 92, São Mamede de Infesta</p></div>
+        <div class="info-card"><h4>Contacto DPO / Privacidade</h4><p>contact@shapelabpro.com<br>+351 273 249 320</p></div>
+      </div>
+      <p>Utilizamos os seus dados pessoais apenas para os fins descritos nesta política, com base nas bases jurídicas previstas no RGPD. Comprometemo-nos a proteger a sua privacidade e a tratar os seus dados com o máximo rigor e transparência.</p>
+    `},
+    {id:'s2', h:'Dados Pessoais Recolhidos', content:`
+      <p>Recolhemos as seguintes categorias de dados pessoais:</p>
+      <h3>Dados fornecidos diretamente por si</h3>
+      <ul>
+        <li><strong>Dados de identificação:</strong> nome completo, endereço de e-mail</li>
+        <li><strong>Dados de pagamento:</strong> dados de cartão de crédito/débito (processados exclusivamente pela Stripe — nunca armazenados nos nossos servidores)</li>
+        <li><strong>Dados de saúde e condição física:</strong> informações que nos fornece voluntariamente sobre o seu estado de saúde, objetivos de treino, composição corporal, alergias alimentares, etc. (tratados com base no seu consentimento explícito)</li>
+        <li><strong>Comunicações:</strong> mensagens de e-mail, WhatsApp ou outras comunicações que troca connosco</li>
+      </ul>
+      <h3>Dados recolhidos automaticamente</h3>
+      <ul>
+        <li><strong>Dados de utilização:</strong> endereço IP, tipo de browser, sistema operativo, páginas visitadas, data e hora de acesso</li>
+        <li><strong>Dados de geolocalização aproximada:</strong> país e região, determinados a partir do endereço IP, para seleção automática do idioma (sem pedido de permissão ao browser)</li>
+        <li><strong>Cookies:</strong> ver a nossa <a href="cookies.html">Política de Cookies</a> para informação detalhada</li>
+      </ul>
+      <div class="highlight-box"><p><strong>Dados de saúde:</strong> Os dados relativos à sua saúde e condição física constituem dados de categoria especial ao abrigo do Art. 9.º do RGPD. O seu tratamento baseia-se no seu consentimento explícito, que pode retirar a qualquer momento.</p></div>
+    `},
+    {id:'s3', h:'Finalidades e Bases Jurídicas do Tratamento', content:`
+      <p>Tratamos os seus dados pessoais com base nas seguintes finalidades e fundamentos jurídicos:</p>
+      <h3>Execução do contrato (Art. 6.º, n.º 1, al. b) do RGPD)</h3>
+      <ul>
+        <li>Prestação dos serviços de personal training contratados</li>
+        <li>Processamento de pagamentos e emissão de faturas</li>
+        <li>Gestão da sua subscrição e renovações automáticas</li>
+        <li>Comunicação relativa ao estado do seu plano</li>
+      </ul>
+      <h3>Interesse legítimo (Art. 6.º, n.º 1, al. f) do RGPD)</h3>
+      <ul>
+        <li>Prevenção de fraude e segurança dos sistemas</li>
+        <li>Melhoria dos nossos serviços com base em dados agregados e anonimizados</li>
+        <li>Defesa em litígios e cumprimento de obrigações legais</li>
+      </ul>
+      <h3>Consentimento (Art. 6.º, n.º 1, al. a) e Art. 9.º, n.º 2, al. a) do RGPD)</h3>
+      <ul>
+        <li>Tratamento de dados de saúde e condição física para personalização do plano de treino</li>
+        <li>Envio de comunicações de marketing (se expressamente consentido)</li>
+        <li>Utilização de cookies não essenciais</li>
+      </ul>
+      <h3>Cumprimento de obrigação legal (Art. 6.º, n.º 1, al. c) do RGPD)</h3>
+      <ul>
+        <li>Conservação de registos de transações para efeitos fiscais e contabilísticos (mínimo 10 anos, conforme legislação fiscal portuguesa)</li>
+        <li>Cooperação com autoridades competentes quando legalmente exigido</li>
+      </ul>
+    `},
+    {id:'s4', h:'Subcontratantes e Transferências Internacionais', content:`
+      <p>Recorremos a prestadores de serviços terceiros (subcontratantes) que tratam dados pessoais em nosso nome, sempre com garantias adequadas de proteção:</p>
+      <h3>Stripe — Processamento de Pagamentos</h3>
+      <div class="info-grid">
+        <div class="info-card"><h4>Entidade</h4><p>Stripe Payments Europe Limited</p></div>
+        <div class="info-card"><h4>Sede</h4><p>1 Grand Canal Street Lower, Grand Canal Dock, Dublin D02 H210, Irlanda</p></div>
+        <div class="info-card"><h4>Papel</h4><p>Subcontratante (Processador de Dados)</p></div>
+        <div class="info-card"><h4>Garantias</h4><p>DPA com a Shape Lab Pro; Cláusulas Contratuais-Tipo (SCCs); PCI DSS Nível 1</p></div>
+      </div>
+      <p>A Stripe pode transferir dados para os EUA e outros países fora do EEE. Estas transferências são protegidas pelas Cláusulas Contratuais-Tipo aprovadas pela Comissão Europeia e pelo EU-U.S. Data Privacy Framework. Consulte a <a href="https://stripe.com/en-pt/privacy" target="_blank" rel="noopener">Política de Privacidade da Stripe</a> para mais informações.</p>
+      <h3>Google Fonts — Tipografia</h3>
+      <p>Utilizamos o Google Fonts para carregar a fonte "Plus Jakarta Sans". Ao carregar a página, o seu browser pode estabelecer uma ligação aos servidores da Google, transmitindo o seu endereço IP. A Google LLC está sediada nos EUA e as transferências de dados são cobertas pelas SCCs e pelo EU-U.S. Data Privacy Framework.</p>
+      <h3>ipapi.co — Geolocalização por IP</h3>
+      <p>Utilizamos o serviço ipapi.co para determinar o país/região a partir do endereço IP, exclusivamente para seleção automática do idioma do site. Nenhum dado pessoal adicional é partilhado. O endereço IP é processado pontualmente e não armazenado pela Shape Lab Pro.</p>
+      <div class="highlight-box"><p><strong>Transferências internacionais:</strong> Todas as transferências de dados para países fora do Espaço Económico Europeu (EEE) são protegidas por mecanismos legais adequados, nomeadamente Cláusulas Contratuais-Tipo (SCCs) nos termos do Art. 46.º do RGPD.</p></div>
+    `},
+    {id:'s5', h:'Prazos de Conservação', content:`
+      <p>Conservamos os seus dados pessoais pelo tempo estritamente necessário para as finalidades que motivaram a sua recolha, respeitando os prazos legais aplicáveis:</p>
+      <ul>
+        <li><strong>Dados de conta e subscrição:</strong> durante a vigência do contrato + 3 anos após o término (prazo de prescrição geral — Art. 309.º do Código Civil Português)</li>
+        <li><strong>Dados de faturação e transações:</strong> 10 anos (obrigação fiscal — Art. 52.º do Código do IVA e legislação contabilística)</li>
+        <li><strong>Dados de saúde e condição física:</strong> durante a vigência do contrato + 1 ano após o término, ou até revogação do consentimento (o que ocorrer primeiro)</li>
+        <li><strong>Dados de comunicação (e-mails, mensagens):</strong> 2 anos a partir da data da comunicação</li>
+        <li><strong>Logs de acesso e dados técnicos:</strong> 12 meses</li>
+        <li><strong>Dados para efeitos de litígio:</strong> até resolução definitiva do litígio + prazo de recurso aplicável</li>
+      </ul>
+      <p>Após o decurso dos prazos de conservação, os dados são eliminados de forma segura ou anonimizados de modo a não ser possível a sua associação a uma pessoa singular identificada ou identificável.</p>
+    `},
+    {id:'s6', h:'Os Seus Direitos (RGPD)', content:`
+      <p>Ao abrigo do Regulamento (UE) 2016/679 (RGPD), tem os seguintes direitos relativamente aos seus dados pessoais:</p>
+      <div class="rights-grid">
+        <div class="right-card"><h4>Acesso (Art. 15.º)</h4><p>Obter confirmação sobre se os seus dados são tratados e aceder a uma cópia dos mesmos.</p></div>
+        <div class="right-card"><h4>Retificação (Art. 16.º)</h4><p>Solicitar a correção de dados inexatos ou incompletos.</p></div>
+        <div class="right-card"><h4>Apagamento (Art. 17.º)</h4><p>Solicitar a eliminação dos seus dados ("direito a ser esquecido"), quando aplicável.</p></div>
+        <div class="right-card"><h4>Limitação (Art. 18.º)</h4><p>Solicitar a restrição do tratamento em determinadas circunstâncias.</p></div>
+        <div class="right-card"><h4>Portabilidade (Art. 20.º)</h4><p>Receber os seus dados num formato estruturado e de leitura automática.</p></div>
+        <div class="right-card"><h4>Oposição (Art. 21.º)</h4><p>Opor-se ao tratamento baseado em interesse legítimo ou para fins de marketing direto.</p></div>
+      </div>
+      <h3>Como exercer os seus direitos</h3>
+      <p>Para exercer qualquer um dos direitos acima, envie um pedido escrito para:</p>
+      <ul>
+        <li><strong>E-mail:</strong> contact@shapelabpro.com (com o assunto "Pedido RGPD — [direito a exercer]")</li>
+        <li><strong>Correio:</strong> Tv. Bernardim Ribeiro 92, São Mamede de Infesta, ao cuidado do Responsável pela Proteção de Dados</li>
+      </ul>
+      <p>Responderemos ao seu pedido no prazo máximo de <strong>30 dias</strong> a contar da data de receção (prazo que pode ser prorrogado por mais 60 dias em casos de especial complexidade, com informação ao titular).</p>
+      <div class="highlight-box"><p><strong>Direito de reclamação:</strong> Se considerar que o tratamento dos seus dados viola o RGPD, tem o direito de apresentar reclamação à Comissão Nacional de Proteção de Dados (CNPD), a autoridade de controlo portuguesa, através do website <a href="https://www.cnpd.pt" target="_blank" rel="noopener">www.cnpd.pt</a> ou por correio para Rua de São Bento, 148-3.º, 1200-821 Lisboa.</p></div>
+    `},
+    {id:'s7', h:'Segurança dos Dados', content:`
+      <p>Implementamos medidas técnicas e organizativas adequadas para proteger os seus dados pessoais contra acesso não autorizado, divulgação acidental, alteração ou destruição, incluindo:</p>
+      <ul>
+        <li><strong>Encriptação TLS/HTTPS:</strong> todas as comunicações entre o seu browser e os nossos servidores são encriptadas</li>
+        <li><strong>Não armazenamento de dados de pagamento:</strong> os dados do seu cartão são processados exclusivamente pela Stripe (PCI DSS Nível 1) — nunca passam pelos nossos servidores</li>
+        <li><strong>Acesso restrito:</strong> apenas colaboradores com necessidade operacional têm acesso aos dados pessoais, sujeitos a obrigação de confidencialidade</li>
+        <li><strong>Strong Customer Authentication (SCA/PSD2):</strong> autenticação reforçada aplicada nos pagamentos nos termos da Diretiva (UE) 2015/2366</li>
+      </ul>
+      <p>Em caso de violação de dados pessoais que represente risco para os direitos e liberdades dos titulares, notificaremos a CNPD no prazo de 72 horas e, quando a violação for de elevado risco, notificaremos também os titulares afetados.</p>
+    `},
+    {id:'s8', h:'Cookies e Tecnologias Semelhantes', content:`
+      <p>Utilizamos cookies e tecnologias semelhantes para garantir o funcionamento do website e melhorar a sua experiência. Para informação detalhada sobre os cookies utilizados, as suas finalidades e como gerir as suas preferências, consulte a nossa <a href="cookies.html">Política de Cookies</a>.</p>
+      <p>Em resumo, utilizamos:</p>
+      <ul>
+        <li><strong>Cookies estritamente necessários:</strong> essenciais para o funcionamento do website (não requerem consentimento)</li>
+        <li><strong>Cookies de pagamento (Stripe):</strong> necessários para processar pagamentos de forma segura</li>
+        <li><strong>Cookies de preferências:</strong> para recordar as suas preferências de idioma</li>
+      </ul>
+      <p>Pode gerir as suas preferências de cookies a qualquer momento através do banner de cookies ou das definições do seu browser.</p>
+    `},
+    {id:'s9', h:'Menores', content:`
+      <p>Os nossos serviços destinam-se exclusivamente a maiores de 18 anos. Não recolhemos intencionalmente dados pessoais de menores de 18 anos. Se tomarmos conhecimento de que recolhemos dados de um menor sem consentimento parental verificável, procederemos à eliminação imediata desses dados.</p>
+      <p>Se for pai/mãe ou tutor legal e acreditar que o seu filho forneceu dados pessoais sem o seu consentimento, contacte-nos em contact@shapelabpro.com.</p>
+    `},
+    {id:'s10', h:'Alterações a Esta Política', content:`
+      <p>Podemos atualizar esta Política de Privacidade periodicamente para refletir alterações nas nossas práticas de tratamento de dados, na legislação aplicável ou nos serviços que prestamos.</p>
+      <p>Quando efetuarmos alterações materiais, notificá-lo-emos por e-mail (para os titulares com conta ativa) ou através de um aviso visível no website, com uma antecedência mínima de 15 dias antes de as alterações entrarem em vigor.</p>
+      <p>A data da última atualização é sempre indicada no topo desta política. Encorajamo-lo a rever esta política periodicamente.</p>
+    `},
+    {id:'s11', h:'Contactos para Questões de Privacidade', content:`
+      <p>Para qualquer questão, pedido ou reclamação relacionada com o tratamento dos seus dados pessoais, contacte-nos:</p>
+      <div class="info-grid">
+        <div class="info-card"><h4>E-mail</h4><p>contact@shapelabpro.com</p></div>
+        <div class="info-card"><h4>Telefone</h4><p>+351 273 249 320<br>(dias úteis, 9h-18h)</p></div>
+        <div class="info-card"><h4>Assunto recomendado</h4><p>"Pedido RGPD — [descrição do pedido]"</p></div>
+        <div class="info-card"><h4>Autoridade de Controlo</h4><p>CNPD — <a href="https://www.cnpd.pt" target="_blank" rel="noopener">www.cnpd.pt</a></p></div>
+      </div>
+    `}
+  ]
+},
+es:{
+  lang:'es-ES', back:'Volver al Sitio', badge:'Documento Legal',
+  title:'Política de Privacidad',
+  version:'Versión 1.0', updated:'Última actualización: 25 de mayo de 2025', entity:'Shape Lab Pro',
+  toc_title:'Índice',
+  ft_terms:'Términos y Condiciones', ft_priv:'Privacidad', ft_refund:'Reembolsos', ft_cookies:'Cookies',
+  sections:[
+    {id:'s1', h:'Responsable del Tratamiento', content:`
+      <p>De conformidad con el Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo de 27 de abril de 2016 (RGPD), el responsable del tratamiento de sus datos personales es:</p>
+      <div class="info-grid">
+        <div class="info-card"><h4>Denominación</h4><p>Shape Lab Pro</p></div>
+        <div class="info-card"><h4>NIF</h4><p>310098459</p></div>
+        <div class="info-card"><h4>Domicilio Social</h4><p>Tv. Bernardim Ribeiro 92, São Mamede de Infesta</p></div>
+        <div class="info-card"><h4>Contacto Privacidad</h4><p>contact@shapelabpro.com<br>+351 273 249 320</p></div>
+      </div>
+      <p>Tratamos sus datos personales únicamente para los fines descritos en esta política, con base en las bases jurídicas previstas en el RGPD. Nos comprometemos a proteger su privacidad con el máximo rigor y transparencia.</p>
+    `},
+    {id:'s2', h:'Datos Personales Recopilados', content:`
+      <p>Recopilamos las siguientes categorías de datos personales:</p>
+      <h3>Datos proporcionados directamente por usted</h3>
+      <ul>
+        <li><strong>Datos de identificación:</strong> nombre completo, dirección de correo electrónico</li>
+        <li><strong>Datos de pago:</strong> datos de tarjeta de crédito/débito (procesados exclusivamente por Stripe — nunca almacenados en nuestros servidores)</li>
+        <li><strong>Datos de salud y condición física:</strong> información que nos facilita voluntariamente sobre su estado de salud, objetivos de entrenamiento, composición corporal, alergias alimentarias, etc. (tratados con base en su consentimiento explícito)</li>
+        <li><strong>Comunicaciones:</strong> mensajes de correo electrónico, WhatsApp u otras comunicaciones que mantiene con nosotros</li>
+      </ul>
+      <h3>Datos recopilados automáticamente</h3>
+      <ul>
+        <li><strong>Datos de uso:</strong> dirección IP, tipo de navegador, sistema operativo, páginas visitadas, fecha y hora de acceso</li>
+        <li><strong>Datos de geolocalización aproximada:</strong> país y región determinados a partir de la dirección IP, para selección automática del idioma (sin solicitar permiso al navegador)</li>
+        <li><strong>Cookies:</strong> consulte nuestra <a href="cookies.html">Política de Cookies</a> para información detallada</li>
+      </ul>
+      <div class="highlight-box"><p><strong>Datos de salud:</strong> Los datos relativos a su salud y condición física constituyen datos de categoría especial según el Art. 9 del RGPD. Su tratamiento se basa en su consentimiento explícito, que puede retirar en cualquier momento.</p></div>
+    `},
+    {id:'s3', h:'Finalidades y Bases Jurídicas del Tratamiento', content:`
+      <p>Tratamos sus datos personales con base en las siguientes finalidades y fundamentos jurídicos:</p>
+      <h3>Ejecución del contrato (Art. 6.1.b RGPD)</h3>
+      <ul>
+        <li>Prestación de los servicios de personal training contratados</li>
+        <li>Procesamiento de pagos y emisión de facturas</li>
+        <li>Gestión de su suscripción y renovaciones automáticas</li>
+      </ul>
+      <h3>Interés legítimo (Art. 6.1.f RGPD)</h3>
+      <ul>
+        <li>Prevención de fraude y seguridad de los sistemas</li>
+        <li>Mejora de nuestros servicios con datos agregados y anonimizados</li>
+        <li>Defensa en litigios y cumplimiento de obligaciones legales</li>
+      </ul>
+      <h3>Consentimiento (Art. 6.1.a y Art. 9.2.a RGPD)</h3>
+      <ul>
+        <li>Tratamiento de datos de salud para personalización del plan de entrenamiento</li>
+        <li>Envío de comunicaciones de marketing (si expresamente consentido)</li>
+        <li>Uso de cookies no esenciales</li>
+      </ul>
+      <h3>Cumplimiento de obligación legal (Art. 6.1.c RGPD)</h3>
+      <ul>
+        <li>Conservación de registros de transacciones para fines fiscales y contables</li>
+        <li>Cooperación con autoridades competentes cuando legalmente requerido</li>
+      </ul>
+    `},
+    {id:'s4', h:'Subencargados y Transferencias Internacionales', content:`
+      <p>Recurrimos a prestadores de servicios terceros (subencargados) que tratan datos personales en nuestro nombre, siempre con garantías adecuadas de protección:</p>
+      <h3>Stripe — Procesamiento de Pagos</h3>
+      <div class="info-grid">
+        <div class="info-card"><h4>Entidad</h4><p>Stripe Payments Europe Limited</p></div>
+        <div class="info-card"><h4>Sede</h4><p>1 Grand Canal Street Lower, Dublin D02 H210, Irlanda</p></div>
+        <div class="info-card"><h4>Rol</h4><p>Subencargado (Encargado del Tratamiento)</p></div>
+        <div class="info-card"><h4>Garantías</h4><p>DPA con Shape Lab Pro; Cláusulas Contractuales Tipo (CCT); PCI DSS Nivel 1</p></div>
+      </div>
+      <p>Stripe puede transferir datos a EE.UU. y otros países fuera del EEE. Estas transferencias están protegidas por las Cláusulas Contractuales Tipo aprobadas por la Comisión Europea. Consulte la <a href="https://stripe.com/en-es/privacy" target="_blank" rel="noopener">Política de Privacidad de Stripe</a> para más información.</p>
+      <h3>Google Fonts — Tipografía</h3>
+      <p>Utilizamos Google Fonts para cargar la fuente "Plus Jakarta Sans". Al cargar la página, su navegador puede establecer una conexión con los servidores de Google, transmitiendo su dirección IP. Las transferencias están cubiertas por las CCT y el EU-U.S. Data Privacy Framework.</p>
+      <div class="highlight-box"><p><strong>Transferencias internacionales:</strong> Todas las transferencias de datos a países fuera del Espacio Económico Europeo (EEE) están protegidas por mecanismos legales adecuados, en particular Cláusulas Contractuales Tipo (CCT) conforme al Art. 46 del RGPD.</p></div>
+    `},
+    {id:'s5', h:'Plazos de Conservación', content:`
+      <p>Conservamos sus datos personales durante el tiempo estrictamente necesario para los fines que motivaron su recogida, respetando los plazos legales aplicables:</p>
+      <ul>
+        <li><strong>Datos de cuenta y suscripción:</strong> durante la vigencia del contrato + 5 años tras su finalización (plazo de prescripción general en España)</li>
+        <li><strong>Datos de facturación y transacciones:</strong> 6 años (obligación fiscal española — Art. 30 Código de Comercio)</li>
+        <li><strong>Datos de salud:</strong> durante la vigencia del contrato + 1 año, o hasta revocación del consentimiento</li>
+        <li><strong>Datos de comunicación:</strong> 2 años desde la fecha de la comunicación</li>
+        <li><strong>Logs de acceso:</strong> 12 meses</li>
+      </ul>
+    `},
+    {id:'s6', h:'Sus Derechos (RGPD)', content:`
+      <p>En virtud del Reglamento (UE) 2016/679 (RGPD), tiene los siguientes derechos sobre sus datos personales:</p>
+      <div class="rights-grid">
+        <div class="right-card"><h4>Acceso (Art. 15)</h4><p>Obtener confirmación sobre si sus datos son tratados y acceder a una copia de los mismos.</p></div>
+        <div class="right-card"><h4>Rectificación (Art. 16)</h4><p>Solicitar la corrección de datos inexactos o incompletos.</p></div>
+        <div class="right-card"><h4>Supresión (Art. 17)</h4><p>Solicitar la eliminación de sus datos ("derecho al olvido"), cuando proceda.</p></div>
+        <div class="right-card"><h4>Limitación (Art. 18)</h4><p>Solicitar la restricción del tratamiento en determinadas circunstancias.</p></div>
+        <div class="right-card"><h4>Portabilidad (Art. 20)</h4><p>Recibir sus datos en un formato estructurado y de lectura automática.</p></div>
+        <div class="right-card"><h4>Oposición (Art. 21)</h4><p>Oponerse al tratamiento basado en interés legítimo o para fines de marketing directo.</p></div>
+      </div>
+      <h3>Cómo ejercer sus derechos</h3>
+      <p>Envíe su solicitud a contact@shapelabpro.com con el asunto "Solicitud RGPD — [derecho a ejercer]". Responderemos en el plazo máximo de 30 días.</p>
+      <div class="highlight-box"><p><strong>Derecho de reclamación:</strong> Si considera que el tratamiento de sus datos viola el RGPD, puede presentar una reclamación ante la Agencia Española de Protección de Datos (AEPD) en <a href="https://www.aepd.es" target="_blank" rel="noopener">www.aepd.es</a>.</p></div>
+    `},
+    {id:'s7', h:'Seguridad de los Datos', content:`
+      <p>Implementamos medidas técnicas y organizativas adecuadas para proteger sus datos personales:</p>
+      <ul>
+        <li><strong>Encriptación TLS/HTTPS:</strong> todas las comunicaciones están encriptadas</li>
+        <li><strong>Sin almacenamiento de datos de pago:</strong> los datos de su tarjeta son procesados exclusivamente por Stripe (PCI DSS Nivel 1)</li>
+        <li><strong>Acceso restringido:</strong> solo colaboradores con necesidad operativa acceden a los datos personales</li>
+        <li><strong>Autenticación Reforzada (SCA/PSD2):</strong> aplicada en los pagos conforme a la Directiva (UE) 2015/2366</li>
+      </ul>
+    `},
+    {id:'s8', h:'Cookies y Tecnologías Similares', content:`
+      <p>Utilizamos cookies y tecnologías similares. Para información detallada, consulte nuestra <a href="cookies.html">Política de Cookies</a>.</p>
+    `},
+    {id:'s9', h:'Menores de Edad', content:`
+      <p>Nuestros servicios están destinados exclusivamente a mayores de 18 años. No recopilamos intencionadamente datos de menores. Si toma conocimiento de que un menor ha facilitado datos sin consentimiento parental, contáctenos en contact@shapelabpro.com.</p>
+    `},
+    {id:'s10', h:'Cambios en Esta Política', content:`
+      <p>Podemos actualizar esta Política de Privacidad periódicamente. Cuando realicemos cambios materiales, le notificaremos por correo electrónico o mediante un aviso visible en el sitio web, con una antelación mínima de 15 días.</p>
+    `},
+    {id:'s11', h:'Contacto para Cuestiones de Privacidad', content:`
+      <div class="info-grid">
+        <div class="info-card"><h4>Correo Electrónico</h4><p>contact@shapelabpro.com</p></div>
+        <div class="info-card"><h4>Teléfono</h4><p>+351 273 249 320</p></div>
+        <div class="info-card"><h4>Autoridad de Control (ES)</h4><p>AEPD — <a href="https://www.aepd.es" target="_blank" rel="noopener">www.aepd.es</a></p></div>
+        <div class="info-card"><h4>Autoridad de Control (PT)</h4><p>CNPD — <a href="https://www.cnpd.pt" target="_blank" rel="noopener">www.cnpd.pt</a></p></div>
+      </div>
+    `}
+  ]
+},
+en:{
+  lang:'en', back:'Back to Site', badge:'Legal Document',
+  title:'Privacy Policy',
+  version:'Version 1.0', updated:'Last updated: 25 May 2025', entity:'Shape Lab Pro',
+  toc_title:'Table of Contents',
+  ft_terms:'Terms & Conditions', ft_priv:'Privacy', ft_refund:'Refunds', ft_cookies:'Cookies',
+  sections:[
+    {id:'s1', h:'Data Controller', content:`
+      <p>In accordance with Regulation (EU) 2016/679 of the European Parliament and of the Council of 27 April 2016 (GDPR), the data controller is:</p>
+      <div class="info-grid">
+        <div class="info-card"><h4>Name</h4><p>Shape Lab Pro</p></div>
+        <div class="info-card"><h4>Tax ID</h4><p>310098459</p></div>
+        <div class="info-card"><h4>Registered Address</h4><p>Tv. Bernardim Ribeiro 92, São Mamede de Infesta</p></div>
+        <div class="info-card"><h4>Privacy Contact</h4><p>contact@shapelabpro.com<br>+351 273 249 320</p></div>
+      </div>
+      <p>We process your personal data only for the purposes described in this policy, relying on the legal bases provided under the GDPR. We are committed to protecting your privacy with the utmost diligence and transparency.</p>
+    `},
+    {id:'s2', h:'Personal Data We Collect', content:`
+      <p>We collect the following categories of personal data:</p>
+      <h3>Data you provide directly</h3>
+      <ul>
+        <li><strong>Identity data:</strong> full name, email address</li>
+        <li><strong>Payment data:</strong> credit/debit card details (processed exclusively by Stripe — never stored on our servers)</li>
+        <li><strong>Health and fitness data:</strong> information you voluntarily provide about your health status, training goals, body composition, food allergies, etc. (processed based on your explicit consent)</li>
+        <li><strong>Communications:</strong> emails, WhatsApp messages or other communications you exchange with us</li>
+      </ul>
+      <h3>Data collected automatically</h3>
+      <ul>
+        <li><strong>Usage data:</strong> IP address, browser type, operating system, pages visited, date and time of access</li>
+        <li><strong>Approximate geolocation data:</strong> country and region determined from IP address, for automatic language selection (no browser permission requested)</li>
+        <li><strong>Cookies:</strong> see our <a href="cookies.html">Cookie Policy</a> for detailed information</li>
+      </ul>
+      <div class="highlight-box"><p><strong>Health data:</strong> Data relating to your health and physical condition constitutes special category data under Art. 9 GDPR. Its processing is based on your explicit consent, which you may withdraw at any time.</p></div>
+    `},
+    {id:'s3', h:'Purposes and Legal Bases for Processing', content:`
+      <p>We process your personal data based on the following purposes and legal grounds:</p>
+      <h3>Contract performance (Art. 6(1)(b) GDPR)</h3>
+      <ul>
+        <li>Delivering contracted personal training services</li>
+        <li>Processing payments and issuing invoices</li>
+        <li>Managing your subscription and automatic renewals</li>
+      </ul>
+      <h3>Legitimate interests (Art. 6(1)(f) GDPR)</h3>
+      <ul>
+        <li>Fraud prevention and system security</li>
+        <li>Service improvement based on aggregated and anonymised data</li>
+        <li>Defence in legal proceedings and compliance with legal obligations</li>
+      </ul>
+      <h3>Consent (Art. 6(1)(a) and Art. 9(2)(a) GDPR)</h3>
+      <ul>
+        <li>Processing health data for personalising training plans</li>
+        <li>Sending marketing communications (if expressly consented to)</li>
+        <li>Non-essential cookies</li>
+      </ul>
+      <h3>Legal obligation (Art. 6(1)(c) GDPR)</h3>
+      <ul>
+        <li>Retaining transaction records for tax and accounting purposes</li>
+        <li>Cooperating with competent authorities when legally required</li>
+      </ul>
+    `},
+    {id:'s4', h:'Sub-processors and International Transfers', content:`
+      <p>We use third-party service providers (sub-processors) who process personal data on our behalf, always with adequate protection guarantees:</p>
+      <h3>Stripe — Payment Processing</h3>
+      <div class="info-grid">
+        <div class="info-card"><h4>Entity</h4><p>Stripe Payments Europe Limited</p></div>
+        <div class="info-card"><h4>Address</h4><p>1 Grand Canal Street Lower, Dublin D02 H210, Ireland</p></div>
+        <div class="info-card"><h4>Role</h4><p>Sub-processor (Data Processor)</p></div>
+        <div class="info-card"><h4>Safeguards</h4><p>DPA with Shape Lab Pro; Standard Contractual Clauses (SCCs); PCI DSS Level 1</p></div>
+      </div>
+      <p>Stripe may transfer data to the US and other countries outside the EEA. These transfers are protected by Standard Contractual Clauses approved by the European Commission and the EU-U.S. Data Privacy Framework. See <a href="https://stripe.com/privacy" target="_blank" rel="noopener">Stripe's Privacy Policy</a> for more information.</p>
+      <h3>Google Fonts — Typography</h3>
+      <p>We use Google Fonts to load the "Plus Jakarta Sans" typeface. When loading the page, your browser may connect to Google's servers, transmitting your IP address. Transfers are covered by SCCs and the EU-U.S. Data Privacy Framework.</p>
+      <div class="highlight-box"><p><strong>International transfers:</strong> All transfers of data to countries outside the European Economic Area (EEA) are protected by appropriate legal mechanisms, in particular Standard Contractual Clauses (SCCs) pursuant to Art. 46 GDPR.</p></div>
+    `},
+    {id:'s5', h:'Retention Periods', content:`
+      <p>We retain your personal data for no longer than necessary for the purposes for which it was collected, subject to applicable legal retention requirements:</p>
+      <ul>
+        <li><strong>Account and subscription data:</strong> for the duration of the contract + 3 years after termination</li>
+        <li><strong>Billing and transaction data:</strong> 10 years (tax and accounting obligations)</li>
+        <li><strong>Health and fitness data:</strong> for the duration of the contract + 1 year, or until consent is withdrawn (whichever is earlier)</li>
+        <li><strong>Communication data:</strong> 2 years from the date of communication</li>
+        <li><strong>Access logs and technical data:</strong> 12 months</li>
+      </ul>
+    `},
+    {id:'s6', h:'Your Rights (GDPR)', content:`
+      <p>Under Regulation (EU) 2016/679 (GDPR), you have the following rights regarding your personal data:</p>
+      <div class="rights-grid">
+        <div class="right-card"><h4>Access (Art. 15)</h4><p>Obtain confirmation of whether your data is being processed and access a copy.</p></div>
+        <div class="right-card"><h4>Rectification (Art. 16)</h4><p>Request correction of inaccurate or incomplete data.</p></div>
+        <div class="right-card"><h4>Erasure (Art. 17)</h4><p>Request deletion of your data ("right to be forgotten"), where applicable.</p></div>
+        <div class="right-card"><h4>Restriction (Art. 18)</h4><p>Request restriction of processing in certain circumstances.</p></div>
+        <div class="right-card"><h4>Portability (Art. 20)</h4><p>Receive your data in a structured, machine-readable format.</p></div>
+        <div class="right-card"><h4>Objection (Art. 21)</h4><p>Object to processing based on legitimate interests or for direct marketing.</p></div>
+      </div>
+      <h3>How to exercise your rights</h3>
+      <p>Submit your request to contact@shapelabpro.com with the subject "GDPR Request — [right to exercise]". We will respond within 30 days.</p>
+      <div class="highlight-box"><p><strong>Right to lodge a complaint:</strong> If you believe our processing of your data violates the GDPR, you have the right to lodge a complaint with your local supervisory authority. For users in Portugal: CNPD at <a href="https://www.cnpd.pt" target="_blank" rel="noopener">www.cnpd.pt</a>. For users in Spain: AEPD at <a href="https://www.aepd.es" target="_blank" rel="noopener">www.aepd.es</a>.</p></div>
+    `},
+    {id:'s7', h:'Data Security', content:`
+      <p>We implement appropriate technical and organisational measures to protect your personal data:</p>
+      <ul>
+        <li><strong>TLS/HTTPS encryption:</strong> all communications between your browser and our servers are encrypted</li>
+        <li><strong>No payment data storage:</strong> your card data is processed exclusively by Stripe (PCI DSS Level 1) — it never passes through our servers</li>
+        <li><strong>Restricted access:</strong> only staff with an operational need access personal data, subject to confidentiality obligations</li>
+        <li><strong>Strong Customer Authentication (SCA/PSD2):</strong> applied to payments pursuant to Directive (EU) 2015/2366</li>
+      </ul>
+    `},
+    {id:'s8', h:'Cookies', content:`
+      <p>We use cookies and similar technologies. For detailed information, please see our <a href="cookies.html">Cookie Policy</a>.</p>
+    `},
+    {id:'s9', h:'Minors', content:`
+      <p>Our services are intended exclusively for individuals aged 18 and over. We do not knowingly collect personal data from minors. If you believe a minor has provided data without parental consent, contact us at contact@shapelabpro.com.</p>
+    `},
+    {id:'s10', h:'Changes to This Policy', content:`
+      <p>We may update this Privacy Policy periodically. When we make material changes, we will notify you by email or through a prominent notice on the website, with at least 15 days' notice before the changes take effect.</p>
+    `},
+    {id:'s11', h:'Privacy Contact', content:`
+      <div class="info-grid">
+        <div class="info-card"><h4>Email</h4><p>contact@shapelabpro.com</p></div>
+        <div class="info-card"><h4>Phone</h4><p>+351 273 249 320</p></div>
+        <div class="info-card"><h4>Supervisory Authority (PT)</h4><p>CNPD — <a href="https://www.cnpd.pt" target="_blank" rel="noopener">www.cnpd.pt</a></p></div>
+        <div class="info-card"><h4>Supervisory Authority (ES)</h4><p>AEPD — <a href="https://www.aepd.es" target="_blank" rel="noopener">www.aepd.es</a></p></div>
+      </div>
+    `}
+  ]
+}
+};
+
+let lang = 'pt';
+
+function setLang(l){
+  lang = l;
+  document.querySelectorAll('[data-lang]').forEach(b=>b.classList.toggle('on', b.dataset.lang===l));
+  document.documentElement.lang = T[l].lang;
+  document.querySelectorAll('[data-i]').forEach(el=>{
+    const k = el.dataset.i;
+    if(T[l][k] !== undefined) el.textContent = T[l][k];
+  });
+  document.getElementById('page-title').textContent = T[l].title + ' | Shape Lab Pro';
+  render(l);
+}
+
+function render(l){
+  const d = T[l];
+  const toc = document.getElementById('toc-list');
+  const content = document.getElementById('legal-content');
+  toc.innerHTML = d.sections.map((s,i)=>`<li><a href="#${s.id}">${i+1}. ${s.h}</a></li>`).join('');
+  content.innerHTML = d.sections.map((s,i)=>`
+    <div class="legal-section" id="${s.id}">
+      <h2><span class="sec-num">${i+1}</span>${s.h}</h2>
+      ${s.content}
+    </div>
+  `).join('');
+}
+
+document.querySelectorAll('[data-lang]').forEach(b=>{
+  b.addEventListener('click',()=>setLang(b.dataset.lang));
+});
+
+(function detectLang(){
+  try{
+    fetch('https://ipapi.co/json/')
+      .then(r=>r.json())
+      .then(d=>{
+        const c = d.country_code;
+        if(c==='ES') setLang('es');
+        else if(c==='PT'||c==='BR') setLang('pt');
+        else{
+          const bl = (navigator.language||'').toLowerCase();
+          if(bl.startsWith('es')) setLang('es');
+          else if(bl.startsWith('pt')) setLang('pt');
+          else setLang('en');
+        }
+      })
+      .catch(()=>{
+        const bl = (navigator.language||'').toLowerCase();
+        if(bl.startsWith('es')) setLang('es');
+        else if(bl.startsWith('pt')) setLang('pt');
+        else setLang('en');
+      });
+  }catch(e){setLang('pt');}
+})();
+</script>
+</body>
+</html>

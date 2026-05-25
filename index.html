@@ -1,0 +1,1114 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Shape Lab Pro – Treino personalizado, nutrição e programas de fitness em shapelabpro.com">
+<title>Shape Lab Pro – Personal Training & Nutrition</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* ── TOKENS ─────────────────────────────────────────── */
+:root{
+  --y:#FBBA00; --y10:rgba(251,186,0,.10); --y25:rgba(251,186,0,.25);
+  --bg:#000; --bg2:#0a0a0a; --bg3:#111;
+  --card:rgba(28,28,30,.97); --card2:rgba(38,38,40,.9);
+  --bd:rgba(255,255,255,.08); --bd2:rgba(255,255,255,.14);
+  --t1:#F5F5F7; --t2:rgba(235,235,245,.6); --t3:rgba(235,235,245,.38);
+  --f:-apple-system,BlinkMacSystemFont,'Plus Jakarta Sans','Helvetica Neue',Arial,sans-serif;
+  --r:20px; --pill:980px;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--f);background:var(--bg);color:var(--t1);overflow-x:hidden;line-height:1.65;opacity:0;animation:fadeIn .3s ease .05s forwards}
+@keyframes fadeIn{to{opacity:1}}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+button{cursor:pointer;font-family:var(--f);border:none;background:none}
+
+/* ── SCROLL BAR ─────────────────────────────────────── */
+#bar{position:fixed;top:0;left:0;z-index:9999;height:2px;width:0%;background:var(--y);pointer-events:none;transition:width 60ms linear}
+
+/* ── NAV ────────────────────────────────────────────── */
+nav{position:fixed;top:0;left:0;right:0;z-index:1000;height:64px;display:flex;align-items:center;justify-content:space-between;padding:0 5%;transition:background .35s,box-shadow .35s}
+nav.solid{background:rgba(0,0,0,.88);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);box-shadow:0 1px 0 var(--bd)}
+.nav-logo{display:flex;align-items:center;gap:9px}
+.logo-sq{width:32px;height:32px;background:var(--y);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;color:#000;letter-spacing:-.5px;flex-shrink:0}
+.logo-txt{font-size:17px;font-weight:800;letter-spacing:-.02em;color:var(--t1)}
+.logo-txt span{color:var(--y)}
+.nav-links{display:flex;gap:28px;list-style:none}
+.nav-links a{font-size:13px;font-weight:600;color:var(--t2);transition:color .2s}
+.nav-links a:hover{color:var(--t1)}
+.nav-r{display:flex;align-items:center;gap:14px}
+.ls{display:flex;gap:2px}
+.lb{font-size:11px;font-weight:700;letter-spacing:.06em;padding:4px 8px;border-radius:6px;background:transparent;border:1px solid transparent;color:var(--t3);cursor:pointer;transition:all .2s}
+.lb.on{color:var(--y);border-color:rgba(251,186,0,.35);background:var(--y10)}
+.lb:hover:not(.on){color:var(--t1)}
+.nav-cta{padding:9px 20px;background:var(--y);color:#000;font-size:13px;font-weight:700;letter-spacing:-.01em;border-radius:var(--pill);transition:transform .2s,box-shadow .2s}
+.nav-cta:hover{transform:translateY(-1px);box-shadow:0 6px 20px var(--y25)}
+.ham{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:4px}
+.ham span{display:block;width:22px;height:2px;background:var(--t1);border-radius:2px;transition:all .3s}
+#mob{display:none;position:fixed;inset:0;z-index:990;background:#000;flex-direction:column;align-items:center;justify-content:center;gap:22px}
+#mob.open{display:flex}
+#mob a{font-size:36px;font-weight:800;letter-spacing:-.025em;color:var(--t1);transition:color .2s}
+#mob a:hover{color:var(--y)}
+#mob-x{position:absolute;top:20px;right:5%;font-size:28px;color:var(--t1)}
+.mob-ls{display:flex;gap:8px;margin-top:10px}
+.mob-ls .lb{font-size:13px;padding:6px 14px}
+
+/* ── KEYFRAMES ──────────────────────────────────────── */
+@keyframes up{to{opacity:1;transform:translateY(0)}}
+@keyframes left{to{opacity:1;transform:translateX(0)}}
+@keyframes tick{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+@keyframes colUp{0%{transform:translateY(0)}100%{transform:translateY(-50%)}}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.5;transform:scale(1.4)}}
+@keyframes pageLoad{to{opacity:1}}
+
+/* ── HERO ───────────────────────────────────────────── */
+#hero{min-height:100vh;padding:100px 5% 80px;display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;position:relative;overflow:hidden}
+.hero-grid{position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(rgba(251,186,0,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(251,186,0,.04) 1px,transparent 1px);background-size:60px 60px;mask-image:radial-gradient(ellipse 65% 75% at 85% 50%,black,transparent);-webkit-mask-image:radial-gradient(ellipse 65% 75% at 85% 50%,black,transparent)}
+.hero-glow{position:absolute;top:-250px;right:5%;width:600px;height:600px;background:radial-gradient(circle,rgba(251,186,0,.13) 0%,transparent 65%);pointer-events:none}
+.hero-cnt{position:relative;z-index:1}
+.hero-badge{display:inline-flex;align-items:center;gap:7px;padding:5px 13px;border-radius:var(--pill);border:1px solid var(--bd2);font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--y);margin-bottom:26px;opacity:0;transform:translateY(14px);animation:up .5s ease .1s forwards}
+.badge-dot{width:6px;height:6px;background:var(--y);border-radius:50%;animation:pulse 2s infinite}
+.hero-h1{font-size:clamp(56px,8.5vw,100px);font-weight:800;letter-spacing:-.035em;line-height:1.02;margin-bottom:22px}
+.hero-h1 .w{display:block;opacity:0;transform:translateY(44px);animation:up .65s ease forwards}
+.hero-h1 .w:nth-child(1){animation-delay:.17s}
+.hero-h1 .w:nth-child(2){animation-delay:.29s;color:var(--y)}
+.hero-h1 .w:nth-child(3){animation-delay:.41s}
+.hero-sub{font-size:17px;font-weight:400;line-height:1.7;color:var(--t2);max-width:420px;margin-bottom:38px;opacity:0;transform:translateY(18px);animation:up .55s ease .55s forwards}
+.hero-btns{display:flex;gap:12px;flex-wrap:wrap;opacity:0;transform:translateY(18px);animation:up .55s ease .67s forwards}
+.btn-y{display:inline-flex;align-items:center;gap:8px;padding:14px 28px;background:var(--y);color:#000;font-weight:700;font-size:15px;letter-spacing:-.01em;border-radius:var(--pill);transition:transform .2s,box-shadow .2s}
+.btn-y:hover{transform:translateY(-2px);box-shadow:0 10px 32px var(--y25)}
+.btn-ghost{display:inline-flex;align-items:center;gap:8px;padding:13px 28px;background:transparent;color:var(--t1);font-weight:600;font-size:15px;letter-spacing:-.01em;border:1px solid var(--bd2);border-radius:var(--pill);transition:border-color .2s,color .2s}
+.btn-ghost:hover{border-color:rgba(255,255,255,.3);color:var(--t1)}
+.hero-vis{position:relative;z-index:1;opacity:0;transform:translateX(44px);animation:left .75s ease .25s forwards}
+.hero-img{border-radius:22px;overflow:hidden;aspect-ratio:4/5;background:var(--bg3);position:relative}
+.hero-img img{width:100%;height:100%;object-fit:cover;object-position:top center;filter:contrast(1.08) brightness(0.86) saturate(0.9);display:block}
+.hero-img::after{content:'';position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.6) 0%,rgba(0,0,0,.05) 55%,transparent 80%),linear-gradient(135deg,rgba(251,186,0,.07) 0%,transparent 55%);pointer-events:none;z-index:1}
+.hero-ring{position:absolute;inset:-2px;border-radius:24px;background:linear-gradient(140deg,var(--y) 0%,transparent 45%);opacity:.55;z-index:-1}
+.hero-gw{position:absolute;inset:-50px;z-index:-2;border-radius:50%;background:radial-gradient(ellipse,rgba(251,186,0,.17) 0%,transparent 65%)}
+.fstat{position:absolute;z-index:3;background:rgba(16,16,16,.9);border:1px solid var(--bd);border-radius:14px;padding:12px 18px;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+.fstat.tl{top:12%;left:-22px}
+.fstat.br{bottom:14%;right:-22px}
+.fs-n{font-size:28px;font-weight:800;letter-spacing:-.03em;color:var(--y);line-height:1}
+.fs-l{font-size:11px;font-weight:600;color:var(--t2);margin-top:2px}
+
+/* ── TICKER ─────────────────────────────────────────── */
+.ticker{background:var(--y);padding:12px 0;overflow:hidden;position:relative}
+.ticker::before,.ticker::after{content:'';position:absolute;top:0;bottom:0;width:80px;z-index:2}
+.ticker::before{left:0;background:linear-gradient(90deg,var(--y),transparent)}
+.ticker::after{right:0;background:linear-gradient(-90deg,var(--y),transparent)}
+.t-track{display:flex;width:max-content;animation:tick 24s linear infinite}
+.t-track:hover{animation-play-state:paused}
+.t-item{display:flex;align-items:center;gap:16px;padding:0 26px;font-size:15px;font-weight:700;letter-spacing:.05em;color:#000;white-space:nowrap}
+.t-sep{width:5px;height:5px;background:rgba(0,0,0,.3);border-radius:50%}
+
+/* ── STATS ──────────────────────────────────────────── */
+#stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--bd)}
+.st{background:var(--bg2);padding:52px 28px;text-align:center;position:relative;overflow:hidden;transition:background .3s}
+.st::after{content:'';position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:0;height:2px;background:var(--y);transition:width .35s}
+.st:hover{background:var(--bg3)}
+.st:hover::after{width:60%}
+.st-n{display:block;font-size:clamp(48px,5vw,72px);font-weight:800;letter-spacing:-.03em;color:var(--y);line-height:1;margin-bottom:8px}
+.st-l{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--t2)}
+
+/* ── COMMON SECTION ─────────────────────────────────── */
+section{padding:110px 5%}
+.sec-lbl{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--y);margin-bottom:14px}
+.sec-h{font-size:clamp(38px,5.5vw,68px);font-weight:800;letter-spacing:-.028em;line-height:1.04;margin-bottom:18px}
+.sec-sub{font-size:16px;color:var(--t2);line-height:1.72;max-width:500px}
+.ctr{text-align:center}
+.ctr .sec-sub{margin:0 auto}
+.rv{opacity:0;transform:translateY(32px);transition:opacity .65s ease,transform .65s ease}
+.rv.in{opacity:1;transform:none}
+.rv.d1{transition-delay:.08s}.rv.d2{transition-delay:.16s}.rv.d3{transition-delay:.24s}
+.rv.d4{transition-delay:.32s}.rv.d5{transition-delay:.40s}.rv.d6{transition-delay:.48s}
+
+/* ── ABOUT ──────────────────────────────────────────── */
+#about{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.ab-img{position:relative}
+.ab-inner{border-radius:var(--r);overflow:hidden;aspect-ratio:3/4;background:var(--bg3);position:relative}
+.ab-inner img{width:100%;height:100%;object-fit:cover;object-position:top center;filter:contrast(1.1) brightness(0.83) saturate(0.88);display:block}
+.ab-inner::after{content:'';position:absolute;inset:0;background:linear-gradient(to right,rgba(0,0,0,.45) 0%,transparent 65%),linear-gradient(to top,rgba(0,0,0,.5) 0%,transparent 40%);pointer-events:none}
+.ab-badge{position:absolute;bottom:-18px;right:-18px;background:var(--y);border-radius:16px;padding:18px 22px;text-align:center}
+.ab-num{font-size:36px;font-weight:800;letter-spacing:-.03em;line-height:1;color:#000}
+.ab-lbl{font-size:11px;font-weight:700;color:rgba(0,0,0,.6);margin-top:2px}
+.ab-cnt{padding-left:8px}
+.ab-bio{font-size:16px;line-height:1.8;color:var(--t2);margin:20px 0 30px}
+.ab-certs{display:flex;flex-direction:column;gap:12px;margin-bottom:38px}
+.cert-row{display:flex;align-items:center;gap:11px;font-size:14px;font-weight:500;color:var(--t2)}
+.cert-ic{flex-shrink:0;width:22px;height:22px;background:var(--y10);border:1px solid rgba(251,186,0,.4);border-radius:50%;display:flex;align-items:center;justify-content:center}
+
+/* ── FEATURES ───────────────────────────────────────── */
+#features{background:var(--bg2)}
+.feat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:56px}
+.fc{background:var(--card);border:1px solid var(--bd);border-radius:var(--r);padding:32px 26px;transition:border-color .3s,transform .3s}
+.fc:hover{border-color:rgba(251,186,0,.35);transform:translateY(-4px)}
+.fc-ic{width:48px;height:48px;background:var(--y10);border:1px solid rgba(251,186,0,.3);border-radius:14px;display:flex;align-items:center;justify-content:center;margin-bottom:20px}
+.fc-ic svg{width:22px;height:22px;stroke:var(--y);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.fc-t{font-size:17px;font-weight:700;letter-spacing:-.015em;margin-bottom:10px}
+.fc-d{font-size:14px;line-height:1.72;color:var(--t2)}
+
+/* ── PRICING ────────────────────────────────────────── */
+#pricing{background:var(--bg)}
+.pg{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;align-items:start;margin-top:56px}
+.pc{background:var(--card);border:1px solid var(--bd);border-radius:24px;padding:36px 28px;position:relative;transition:border-color .3s,transform .3s}
+.pc:hover{border-color:var(--bd2);transform:translateY(-4px)}
+.pc.feat{background:var(--y);border-color:var(--y);transform:scale(1.04)}
+.pc.feat:hover{transform:scale(1.04) translateY(-4px)}
+.pc-pop{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:#000;color:var(--y);font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 16px;border-radius:var(--pill);border:1px solid var(--y);white-space:nowrap}
+.pc-name{font-size:22px;font-weight:800;letter-spacing:-.02em;margin-bottom:6px}
+.pc.feat .pc-name{color:#000}
+.pc-desc{font-size:13px;color:var(--t2);margin-bottom:24px;line-height:1.6}
+.pc.feat .pc-desc{color:rgba(0,0,0,.6)}
+.pc-price{margin-bottom:24px;padding-bottom:24px;border-bottom:1px solid var(--bd2)}
+.pc.feat .pc-price{border-color:rgba(0,0,0,.18)}
+.pc-amt{font-size:52px;font-weight:800;letter-spacing:-.04em;line-height:1;color:var(--t1)}
+.pc.feat .pc-amt{color:#000}
+.pc-per{font-size:14px;color:var(--t2)}
+.pc.feat .pc-per{color:rgba(0,0,0,.6)}
+.pc-feats{list-style:none;margin-bottom:28px;display:flex;flex-direction:column;gap:11px}
+.pc-feats li{display:flex;align-items:flex-start;gap:9px;font-size:14px;color:var(--t2);line-height:1.5}
+.pc.feat .pc-feats li{color:rgba(0,0,0,.75)}
+.pc-ck{flex-shrink:0;margin-top:1px;width:17px;height:17px}
+.pc-ck path{stroke:var(--y);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;fill:none}
+.pc.feat .pc-ck path{stroke:#000}
+.pc-btn{display:block;width:100%;padding:14px;text-align:center;background:var(--y);color:#000;font-weight:700;font-size:14px;letter-spacing:-.01em;border-radius:var(--pill);transition:transform .2s,box-shadow .2s}
+.pc-btn:hover{transform:translateY(-2px);box-shadow:0 8px 28px var(--y25)}
+.pc.feat .pc-btn{background:#000;color:var(--y)}
+.p-note{text-align:center;margin-top:40px;font-size:13px;color:var(--t3);display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap}
+.p-note a{color:var(--t2)}
+.stripe-ic{display:inline-flex;align-items:center;gap:5px;font-size:12px;color:var(--t3)}
+
+/* ── TESTIMONIALS v2 ────────────────────────────────── */
+#testimonials{background:var(--bg2);overflow:hidden}
+.t2-wrap{display:flex;gap:18px;max-height:740px;overflow:hidden;margin-top:56px;mask-image:linear-gradient(to bottom,transparent,black 8%,black 92%,transparent);-webkit-mask-image:linear-gradient(to bottom,transparent,black 8%,black 92%,transparent)}
+.t2-col{flex:1;min-width:0;display:flex;flex-direction:column}
+.t2-col:nth-child(2){display:none}
+.t2-col:nth-child(3){display:none}
+@media(min-width:768px){.t2-col:nth-child(2){display:flex}}
+@media(min-width:1024px){.t2-col:nth-child(3){display:flex}}
+.t2-inner{display:flex;flex-direction:column;gap:16px;animation:colUp linear infinite}
+.t2-col:nth-child(1) .t2-inner{animation-duration:16s}
+.t2-col:nth-child(2) .t2-inner{animation-duration:21s}
+.t2-col:nth-child(3) .t2-inner{animation-duration:18s}
+.t2-inner:hover{animation-play-state:paused}
+.t2-card{background:var(--card);border:1px solid var(--bd);border-radius:var(--r);padding:26px;cursor:default;transition:transform .3s cubic-bezier(.16,1,.3,1),box-shadow .3s,border-color .3s}
+.t2-card:hover{transform:translateY(-8px) scale(1.02);box-shadow:0 25px 50px -12px rgba(0,0,0,.55);border-color:var(--bd2)}
+.t2-stars{display:flex;gap:3px;margin-bottom:14px}
+.t2-stars span{color:var(--y);font-size:14px}
+.t2-text{font-size:14px;line-height:1.78;color:var(--t2);margin-bottom:20px}
+.t2-foot{display:flex;align-items:center;gap:11px}
+.t2-av{width:40px;height:40px;border-radius:50%;background:var(--y10);border:1.5px solid rgba(251,186,0,.4);display:flex;align-items:center;justify-content:center;font-size:16px;font-weight:700;color:var(--y);flex-shrink:0}
+.t2-name{font-size:14px;font-weight:700;letter-spacing:-.01em}
+.t2-role{font-size:12px;color:var(--t3);margin-top:2px}
+
+/* ── FAQ ────────────────────────────────────────────── */
+#faq{background:var(--bg)}
+.faq-grid{display:grid;grid-template-columns:1fr 1.7fr;gap:80px;align-items:start}
+.faq-side{position:sticky;top:88px}
+.faq-box{margin-top:28px;padding:22px;background:var(--card);border:1px solid var(--bd);border-radius:var(--r)}
+.faq-box p{font-size:14px;color:var(--t2);margin-bottom:16px;line-height:1.65}
+.faq-list{display:flex;flex-direction:column}
+.faq-item{border-bottom:1px solid var(--bd)}
+.faq-q{width:100%;background:none;padding:22px 0;display:flex;align-items:center;justify-content:space-between;gap:16px;font-size:15px;font-weight:600;letter-spacing:-.01em;color:var(--t1);cursor:pointer;text-align:left;transition:color .2s}
+.faq-q:hover{color:var(--y)}
+.faq-ic{flex-shrink:0;width:26px;height:26px;background:var(--card);border:1px solid var(--bd);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--t2);font-size:17px;line-height:1;transition:background .2s,border-color .2s,transform .3s,color .2s}
+.faq-item.open .faq-ic{background:var(--y);border-color:var(--y);color:#000;transform:rotate(45deg)}
+.faq-a{overflow:hidden;max-height:0;font-size:14px;line-height:1.8;color:var(--t2);transition:max-height .35s ease,padding-bottom .3s}
+.faq-item.open .faq-a{max-height:280px;padding-bottom:22px}
+
+/* ── CTA BANNER ─────────────────────────────────────── */
+#cta{background:var(--y);padding:110px 5%;text-align:center;position:relative;overflow:hidden}
+.cta-bg{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);font-size:200px;font-weight:800;letter-spacing:-.05em;color:rgba(0,0,0,.06);pointer-events:none;user-select:none;white-space:nowrap}
+#cta h2{font-size:clamp(46px,7vw,92px);font-weight:800;letter-spacing:-.035em;line-height:1.02;color:#000;margin-bottom:18px;position:relative}
+#cta p{font-size:17px;color:rgba(0,0,0,.65);max-width:460px;margin:0 auto 38px;position:relative;line-height:1.65}
+.btn-dk{display:inline-flex;align-items:center;gap:10px;padding:16px 40px;background:#000;color:var(--y);font-weight:700;font-size:15px;letter-spacing:-.01em;border-radius:var(--pill);position:relative;transition:transform .2s,box-shadow .2s}
+.btn-dk:hover{transform:translateY(-2px);box-shadow:0 14px 40px rgba(0,0,0,.45)}
+
+/* ── COMPLIANCE ─────────────────────────────────────── */
+#compliance{background:var(--bg3);padding:90px 5%;border-top:1px solid var(--bd);border-bottom:1px solid var(--bd)}
+.comp-h{text-align:center;margin-bottom:52px}
+.comp-h h2{font-size:clamp(28px,4vw,44px);font-weight:800;letter-spacing:-.025em;margin-bottom:12px}
+.comp-h p{font-size:15px;color:var(--t2);max-width:540px;margin:0 auto}
+.comp-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:48px}
+.comp-card{background:var(--card);border:1px solid var(--bd);border-radius:var(--r);padding:24px 20px}
+.comp-badge{display:inline-block;padding:3px 10px;background:var(--y10);border:1px solid rgba(251,186,0,.35);border-radius:var(--pill);font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--y);margin-bottom:14px}
+.comp-card h4{font-size:15px;font-weight:700;letter-spacing:-.01em;margin-bottom:10px}
+.comp-card p{font-size:12.5px;line-height:1.75;color:var(--t2)}
+.comp-card p a{color:var(--y);text-decoration:underline}
+.pay-row{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;margin-bottom:32px}
+.pay-badge{display:inline-flex;align-items:center;gap:8px;padding:8px 16px;background:var(--card);border:1px solid var(--bd);border-radius:10px;font-size:12px;font-weight:700;color:var(--t2)}
+.pay-badge svg{width:18px;height:18px;fill:var(--t2)}
+.comp-biz{text-align:center;font-size:13px;color:var(--t3);line-height:1.9}
+.comp-biz a{color:var(--y)}
+.comp-biz strong{color:var(--t2);font-weight:600}
+
+/* ── FOOTER ─────────────────────────────────────────── */
+footer{background:var(--bg2);border-top:1px solid var(--bd)}
+.ft-main{padding:60px 5%;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:52px}
+.ft-desc{font-size:14px;line-height:1.75;color:var(--t3);margin:14px 0 22px}
+.ft-soc{display:flex;gap:9px}
+.soc{width:34px;height:34px;background:var(--card);border:1px solid var(--bd);border-radius:8px;display:flex;align-items:center;justify-content:center;color:var(--t2);transition:border-color .2s,background .2s,color .2s}
+.soc:hover{border-color:rgba(251,186,0,.4);background:var(--y10);color:var(--y)}
+.soc svg{width:15px;height:15px;fill:currentColor}
+.ft-col h4{font-size:10px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--t3);margin-bottom:18px}
+.ft-col ul{list-style:none;display:flex;flex-direction:column;gap:10px}
+.ft-col ul a{font-size:14px;color:var(--t2);transition:color .2s}
+.ft-col ul a:hover{color:var(--y)}
+.ft-bot{padding:18px 5%;border-top:1px solid var(--bd);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;font-size:12px;color:var(--t3)}
+.ft-bot a{color:var(--t3);transition:color .2s}
+.ft-bot a:hover{color:var(--y)}
+.ft-legal{display:flex;gap:18px;flex-wrap:wrap}
+
+/* ── WA ─────────────────────────────────────────────── */
+#wa{position:fixed;bottom:28px;right:28px;z-index:998;width:50px;height:50px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 20px rgba(37,211,102,.4);transition:transform .2s}
+#wa:hover{transform:scale(1.1)}
+#wa svg{width:27px;height:27px;fill:#fff}
+
+/* ── RESPONSIVE ─────────────────────────────────────── */
+@media(max-width:1024px){.feat-grid{grid-template-columns:repeat(2,1fr)}.comp-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:900px){
+  .nav-links,.nav-cta{display:none}.ham{display:flex}
+  #hero{grid-template-columns:1fr;padding-top:96px;gap:40px}
+  .hero-vis{order:-1}.hero-h1{font-size:60px}
+  .fstat.tl{left:-8px}.fstat.br{right:-8px}
+  #stats{grid-template-columns:repeat(2,1fr)}
+  #about{grid-template-columns:1fr;gap:48px}.ab-cnt{padding-left:0}
+  .feat-grid{grid-template-columns:1fr}
+  .pg{grid-template-columns:1fr}.pc.feat{transform:none}.pc.feat:hover{transform:translateY(-4px)}
+  .faq-grid{grid-template-columns:1fr;gap:40px}.faq-side{position:static}
+  .ft-main{grid-template-columns:1fr 1fr;gap:36px}
+  .comp-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:900px){
+  .gallery-grid{grid-template-columns:1fr 1fr;grid-template-rows:220px 220px 220px}
+  .gl-item:first-child{grid-row:span 1;grid-column:span 2}
+}
+@media(max-width:600px){
+  section{padding:72px 5%}
+  #stats{grid-template-columns:1fr 1fr}.st{padding:36px 16px}
+  .ft-main{grid-template-columns:1fr}
+  .ft-bot{flex-direction:column;text-align:center}
+  .comp-grid{grid-template-columns:1fr}
+  .pg{grid-template-columns:1fr}
+  .gallery-grid{grid-template-columns:1fr 1fr;grid-template-rows:auto}
+  .gl-item:first-child{grid-column:span 2;aspect-ratio:16/9}
+  .gl-item:not(:first-child){aspect-ratio:1}
+}
+/* ── GALLERY ── */
+#results{padding:90px 5%;background:var(--bg2)}
+.gallery-grid{display:grid;grid-template-columns:1.35fr 1fr 1fr;grid-template-rows:272px 272px;gap:14px;margin-top:44px;max-width:1100px;margin-left:auto;margin-right:auto}
+.gl-item{position:relative;overflow:hidden;border-radius:18px;cursor:pointer}
+.gl-item:first-child{grid-row:span 2}
+.gl-item img{width:100%;height:100%;object-fit:cover;object-position:center;display:block;filter:contrast(1.1) brightness(0.8) saturate(0.82);transition:transform .75s cubic-bezier(.25,.46,.45,.94),filter .4s ease}
+.gl-item:hover img{transform:scale(1.07);filter:contrast(1.06) brightness(0.88) saturate(0.92)}
+.gl-veil{position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.78) 0%,rgba(0,0,0,.12) 55%,transparent 80%);pointer-events:none}
+.gl-caption{position:absolute;bottom:0;left:0;right:0;padding:20px 22px;z-index:2}
+.gl-item:first-child .gl-caption{padding:28px 26px}
+.gl-label{font-size:10px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--y);margin-bottom:5px}
+.gl-text{font-size:13px;font-weight:600;color:var(--t1);line-height:1.35}
+.gl-item:first-child .gl-text{font-size:19px;font-weight:800;letter-spacing:-.02em}
+.gl-item::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:var(--y);transform:scaleX(0);transform-origin:left;transition:transform .45s cubic-bezier(.25,.46,.45,.94);z-index:3}
+.gl-item:hover::before{transform:scaleX(1)}
+/* ── PRICING DISCLOSURE ── */
+.p-disclosure{max-width:680px;margin:28px auto 0;padding:18px 22px;background:rgba(28,28,30,.6);border:1px solid var(--bd);border-radius:14px;text-align:center}
+.p-disc-row{display:flex;align-items:center;justify-content:center;gap:10px;margin-bottom:10px;flex-wrap:wrap}
+.p-disc-txt{font-size:12px;line-height:1.7;color:var(--t3);margin-bottom:12px}
+.p-disc-txt a{color:var(--t2);text-decoration:underline}
+.p-disc-txt a:hover{color:var(--y)}
+.p-disc-links{display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;font-size:12px;color:var(--t3)}
+.p-disc-links a{color:var(--t2);transition:color .2s}
+.p-disc-links a:hover{color:var(--y)}
+/* ── COOKIE BANNER ── */
+#ck-banner{position:fixed;bottom:0;left:0;right:0;z-index:9990;padding:18px 5%;background:rgba(10,10,10,.97);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border-top:1px solid var(--bd);display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;transform:translateY(100%);transition:transform .4s cubic-bezier(.2,.8,.3,1)}
+#ck-banner.show{transform:translateY(0)}
+.ck-txt{font-size:13px;color:var(--t2);line-height:1.6;flex:1;min-width:220px}
+.ck-txt a{color:var(--y);text-decoration:underline}
+.ck-btns{display:flex;gap:8px;flex-shrink:0;flex-wrap:wrap}
+.ck-accept{padding:9px 20px;background:var(--y);color:#000;font-size:13px;font-weight:700;border-radius:var(--pill);cursor:pointer;border:none;font-family:var(--f);transition:transform .2s}
+.ck-accept:hover{transform:scale(1.03)}
+.ck-manage{padding:9px 16px;background:transparent;color:var(--t2);font-size:13px;font-weight:600;border-radius:var(--pill);cursor:pointer;border:1px solid var(--bd2);font-family:var(--f);transition:color .2s,border-color .2s}
+.ck-manage:hover{color:var(--t1);border-color:var(--bd2)}
+@media(max-width:600px){#ck-banner{flex-direction:column;align-items:flex-start}.ck-btns{width:100%}.ck-accept,.ck-manage{flex:1;text-align:center}}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+
+<!-- NAV -->
+<nav id="nav">
+  <div class="nav-logo">
+    <div class="logo-sq">SLP</div>
+    <div class="logo-txt">Shape Lab <span>Pro</span></div>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#about" data-i="nav_about">Sobre</a></li>
+    <li><a href="#features" data-i="nav_programs">Programas</a></li>
+    <li><a href="#testimonials" data-i="nav_test">Testemunhos</a></li>
+    <li><a href="#pricing" data-i="nav_pricing">Preços</a></li>
+    <li><a href="#faq" data-i="nav_contact">Contacto</a></li>
+  </ul>
+  <div class="nav-r">
+    <div class="ls">
+      <button class="lb on" data-lang="pt">PT</button>
+      <button class="lb" data-lang="es">ES</button>
+      <button class="lb" data-lang="en">EN</button>
+    </div>
+    <a href="#pricing" class="nav-cta" data-i="nav_cta">Começar Agora</a>
+    <div class="ham" id="ham" onclick="toggleMob()"><span></span><span></span><span></span></div>
+  </div>
+</nav>
+
+<!-- MOBILE NAV -->
+<div id="mob">
+  <button id="mob-x" onclick="toggleMob()">✕</button>
+  <a href="#about" data-i="nav_about" onclick="toggleMob()">Sobre</a>
+  <a href="#features" data-i="nav_programs" onclick="toggleMob()">Programas</a>
+  <a href="#testimonials" data-i="nav_test" onclick="toggleMob()">Testemunhos</a>
+  <a href="#pricing" data-i="nav_pricing" onclick="toggleMob()">Preços</a>
+  <a href="#faq" data-i="nav_contact" onclick="toggleMob()">Contacto</a>
+  <div class="mob-ls">
+    <button class="lb on" data-lang="pt">PT</button>
+    <button class="lb" data-lang="es">ES</button>
+    <button class="lb" data-lang="en">EN</button>
+  </div>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-grid"></div><div class="hero-glow"></div>
+  <div class="hero-cnt">
+    <div class="hero-badge"><span class="badge-dot"></span><span data-i="hero_badge">Personal Training Premium</span></div>
+    <h1 class="hero-h1">
+      <span class="w" data-i="hero_w1">Transforma</span>
+      <span class="w" data-i="hero_w2">o Teu</span>
+      <span class="w" data-i="hero_w3">Corpo.</span>
+    </h1>
+    <p class="hero-sub" data-i="hero_sub">Programas personalizados de treino e nutrição para alcançares os teus objetivos de forma definitiva e sustentável.</p>
+    <div class="hero-btns">
+      <a href="#pricing" class="btn-y" data-i="hero_cta1">Ver Planos <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+      <a href="#about" class="btn-ghost" data-i="hero_cta2">Saber Mais</a>
+    </div>
+  </div>
+  <div class="hero-vis">
+    <div class="hero-ring"></div><div class="hero-gw"></div>
+    <div class="hero-img">
+      <img src="https://images.pexels.com/photos/17201700/pexels-photo-17201700.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Personal Trainer Shape Lab Pro" loading="eager">
+    </div>
+    <div class="fstat tl rv d2"><div class="fs-n" data-counter="500">0</div><div class="fs-l" data-i="float_c">Clientes</div></div>
+    <div class="fstat br rv d3"><div class="fs-n" data-counter="8">0</div><div class="fs-l" data-i="float_y">Anos Exp.</div></div>
+  </div>
+</section>
+
+<!-- TICKER -->
+<div class="ticker"><div class="t-track" id="ticker"></div></div>
+
+<!-- STATS -->
+<div id="stats">
+  <div class="st rv"><span class="st-n" data-counter="500" data-suffix="+">0</span><span class="st-l" data-i="s1">Clientes Satisfeitos</span></div>
+  <div class="st rv d1"><span class="st-n" data-counter="10000" data-suffix="+">0</span><span class="st-l" data-i="s2">Sessões Realizadas</span></div>
+  <div class="st rv d2"><span class="st-n" data-counter="8" data-suffix="+">0</span><span class="st-l" data-i="s3">Anos de Experiência</span></div>
+  <div class="st rv d3"><span class="st-n" data-counter="200" data-suffix="+">0</span><span class="st-l" data-i="s4">Programas Criados</span></div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="ab-img rv">
+    <div class="ab-inner">
+      <img src="https://images.pexels.com/photos/26245491/pexels-photo-26245491.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Coach Shape Lab Pro" loading="lazy">
+    </div>
+    <div class="ab-badge"><div class="ab-num" data-i="ab_n">8+</div><div class="ab-lbl" data-i="ab_l">Anos de Experiência</div></div>
+  </div>
+  <div class="ab-cnt rv d2">
+    <div class="sec-lbl" data-i="about_lbl">Sobre o Coach</div>
+    <h2 class="sec-h" data-i="about_h">O Teu Coach Pessoal</h2>
+    <p class="ab-bio" data-i="about_bio">Sou especialista em transformação física com mais de 8 anos de experiência a ajudar pessoas a atingir os seus objetivos de saúde e fitness. Combino treino de força, cardio e nutrição personalizada para resultados reais e duradouros.</p>
+    <div class="ab-certs">
+      <div class="cert-row"><div class="cert-ic"><svg viewBox="0 0 12 12" fill="none" stroke="var(--y)" stroke-width="2" stroke-linecap="round"><polyline points="2,6 5,9 10,3"/></svg></div><span data-i="c1">Certificado em Personal Training</span></div>
+      <div class="cert-row"><div class="cert-ic"><svg viewBox="0 0 12 12" fill="none" stroke="var(--y)" stroke-width="2" stroke-linecap="round"><polyline points="2,6 5,9 10,3"/></svg></div><span data-i="c2">Especialista em Nutrição Desportiva</span></div>
+      <div class="cert-row"><div class="cert-ic"><svg viewBox="0 0 12 12" fill="none" stroke="var(--y)" stroke-width="2" stroke-linecap="round"><polyline points="2,6 5,9 10,3"/></svg></div><span data-i="c3">Coach de Alto Rendimento</span></div>
+      <div class="cert-row"><div class="cert-ic"><svg viewBox="0 0 12 12" fill="none" stroke="var(--y)" stroke-width="2" stroke-linecap="round"><polyline points="2,6 5,9 10,3"/></svg></div><span data-i="c4">Especialista em Transformação Corporal</span></div>
+    </div>
+    <a href="#pricing" class="btn-y" data-i="about_cta">Começar Agora <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+  </div>
+</section>
+
+<!-- RESULTS GALLERY -->
+<section id="results">
+  <div class="ctr">
+    <div class="sec-lbl rv" data-i="res_lbl">Transformações</div>
+    <h2 class="sec-h rv d1" data-i="res_h">Resultados Reais</h2>
+    <p class="sec-sub rv d2" data-i="res_sub">Cada corpo é diferente. Cada transformação é única. Todas são reais.</p>
+  </div>
+  <div class="gallery-grid">
+    <!-- Imagem tall — principal -->
+    <div class="gl-item rv d1">
+      <img src="https://images.pexels.com/photos/17201700/pexels-photo-17201700.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Treino de força" loading="lazy">
+      <div class="gl-veil"></div>
+      <div class="gl-caption">
+        <div class="gl-label">Força</div>
+        <div class="gl-text">+500 Transformações<br>Comprovadas</div>
+      </div>
+    </div>
+    <!-- Imagem 2 -->
+    <div class="gl-item rv d2">
+      <img src="https://images.pexels.com/photos/5808329/pexels-photo-5808329.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Técnica perfeita" loading="lazy">
+      <div class="gl-veil"></div>
+      <div class="gl-caption">
+        <div class="gl-label">Técnica</div>
+        <div class="gl-text">Coaching Personalizado</div>
+      </div>
+    </div>
+    <!-- Imagem 3 -->
+    <div class="gl-item rv d3">
+      <img src="https://images.pexels.com/photos/3912944/pexels-photo-3912944.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Treino intensivo" loading="lazy">
+      <div class="gl-veil"></div>
+      <div class="gl-caption">
+        <div class="gl-label">Intensidade</div>
+        <div class="gl-text">Resultados em 60 Dias</div>
+      </div>
+    </div>
+    <!-- Imagem 4 -->
+    <div class="gl-item rv d2">
+      <img src="https://images.pexels.com/photos/6389503/pexels-photo-6389503.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Cardio intensivo" loading="lazy">
+      <div class="gl-veil"></div>
+      <div class="gl-caption">
+        <div class="gl-label">Cardio</div>
+        <div class="gl-text">Resistência & Performance</div>
+      </div>
+    </div>
+    <!-- Imagem 5 -->
+    <div class="gl-item rv d3">
+      <img src="https://images.pexels.com/photos/11385975/pexels-photo-11385975.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Musculação" loading="lazy">
+      <div class="gl-veil"></div>
+      <div class="gl-caption">
+        <div class="gl-label">Musculação</div>
+        <div class="gl-text">Esculpir o Teu Corpo</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section id="features">
+  <div class="ctr"><div class="sec-lbl rv" data-i="feat_lbl">O Que Oferecemos</div><h2 class="sec-h rv d1" data-i="feat_h">Porque Shape Lab Pro?</h2></div>
+  <div class="feat-grid">
+    <div class="fc rv d1"><div class="fc-ic"><svg viewBox="0 0 24 24"><path d="M14.5 6.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0z"/><path d="M12 14v7M8 10.5l4 3.5 4-3.5M6 20h12"/></svg></div><div class="fc-t" data-i="f1t">Treino Personalizado</div><p class="fc-d" data-i="f1d">Programas de treino criados especificamente para o teu corpo, objetivos e nível de condição física.</p></div>
+    <div class="fc rv d2"><div class="fc-ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg></div><div class="fc-t" data-i="f2t">Nutrição à Medida</div><p class="fc-d" data-i="f2d">Planos alimentares personalizados que se adaptam ao teu estilo de vida sem abdicar dos resultados.</p></div>
+    <div class="fc rv d3"><div class="fc-ic"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div><div class="fc-t" data-i="f3t">Suporte 24/7</div><p class="fc-d" data-i="f3d">Acesso direto ao coach via mensagem para esclarecimento de dúvidas e suporte contínuo.</p></div>
+    <div class="fc rv d1"><div class="fc-ic"><svg viewBox="0 0 24 24"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg></div><div class="fc-t" data-i="f4t">Coaching por Vídeo</div><p class="fc-d" data-i="f4d">Sessões de video-chamada para análise de técnica, progresso e ajustes ao programa.</p></div>
+    <div class="fc rv d2"><div class="fc-ic"><svg viewBox="0 0 24 24"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg></div><div class="fc-t" data-i="f5t">Acompanhamento</div><p class="fc-d" data-i="f5d">Análises mensais detalhadas do teu progresso com ajustes ao programa conforme necessário.</p></div>
+    <div class="fc rv d3"><div class="fc-ic"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div><div class="fc-t" data-i="f6t">Comunidade Exclusiva</div><p class="fc-d" data-i="f6d">Acesso ao grupo privado com outros membros para motivação e partilha de resultados.</p></div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing">
+  <div class="ctr"><div class="sec-lbl rv" data-i="price_lbl">Planos e Preços</div><h2 class="sec-h rv d1" data-i="price_h">Escolhe o Teu Plano</h2><p class="sec-sub rv d2" data-i="price_sub">Encontra o programa que se adapta melhor aos teus objetivos e ritmo de vida.</p></div>
+  <div class="pg">
+    <!-- BASIC -->
+    <div class="pc rv d1">
+      <div class="pc-name" data-i="p1n">Básico</div>
+      <p class="pc-desc" data-i="p1d">Ideal para quem está a começar a sua jornada fitness.</p>
+      <div class="pc-price"><div class="pc-amt" data-i="p1p">€47</div><div class="pc-per" data-i="pm">/mês</div></div>
+      <ul class="pc-feats">
+        <li><svg class="pc-ck" viewBox="0 0 17 17"><path d="M3 8.5l3.5 3.5 7.5-7.5"/></svg><span data-i="pf1_1">Plano de Treino Personalizado</span></li>
+        <li><svg class="pc-ck" viewBox="0 0 17 17"><path d="M3 8.5l3.5 3.5 7.5-7.5"/></svg><span data-i="pf1_2">Guia de Nutrição Básico</span></li>
+        <li><svg class="pc-ck" viewBox="0 0 17 17"><path d="M3 8.5l3.5 3.5 7.5-7.5"/></svg><span data-i="pf1_3">Check-in Semanal</span></li>
+        <li><svg class="pc-ck" viewBox="0 0 17 17"><path d="M3 8.5l3.5 3.5 7.5-7.5"/></svg><span data-i="pf1_4">Acesso à Comunidade</span></li>
+        <li><svg class="pc-ck" viewBox="0 0 17 17"><path d="M3 8.5l3.5 3.5 7.5-7.5"/></svg><span data-i="pf1_5">Suporte por E-mail</span></li>
+      </ul>
+      <!-- STRIPE: substituir href com o teu Payment Link para o plano Básico -->
+      <a href="#" class="pc-btn" data-i="p_cta">Começar Agora</a>
+    </div>
+    <!-- INTERMEDIATE -->
+    <div class="pc feat rv d2">
+      <div class="pc-pop" data-i="p_pop">Mais Popular</div>
+      <div class="pc-name" data-i="p2n">Intermédio</div>
+      <p class="pc-desc" data-i="p2d">Para quem quer resultados mais rápidos com acompanhamento personalizado.</p>
+      <div class="pc-price"><div class="pc-amt" data-i="p2p">€97</div><div class="pc-per" data-i="pm">/mês</div></div>
+      <ul class="pc-feats">
+        <li><svg class="pc-ck" viewBox="0 0 17 17"><path d="M3 8.5l3.5 3.5 7.5-7.5"/></svg><span data-i="pf2_1">Tudo do Plano Básico</span></li>
+        <li><svg class="pc-ck" viewBox="0 0 17 17"><path d="M3 8.5l3.5 3.5 7.5-7.5"/></svg><span data-i="pf2_2">Plano Alimentar Detalhado</span></li>
+        <li><svg class="pc-ck" viewBox="0 0 17 17"><path d="M3 8.5l3.5 3.5 7.5-7.5"/></svg><span data-i="pf2_3">2 Video-chamadas/mês</span></li>
+        <li><svg class="pc-ck" viewBox="0 0 17 17"><path d="M3 8.5l3.5 3.5 7.5-7.5"/></svg><span data-i="pf2_4">Suporte por WhatsApp</span></li>
+        <li><svg class="pc-ck" viewBox="0 0 17 17"><path d="M3 8.5l3.5 3.5 7.5-7.5"/></svg><span data-i="pf2_5">Ajustes Mensais ao Plano</span></li>
+        <li><svg class="pc-ck" viewBox="0 0 17 17"><path d="M3 8.5l3.5 3.5 7.5-7.5"/></svg><span data-i="pf2_6">App de Acompanhamento</span></li>
+      </ul>
+      <!-- STRIPE: substituir href com o teu Payment Link para o plano Intermédio -->
+      <a href="#" class="pc-btn" data-i="p_cta">Começar Agora</a>
+    </div>
+    <!-- COMPLETE -->
+    <div class="pc rv d3">
+      <div class="pc-name" data-i="p3n">Completo</div>
+      <p class="pc-desc" data-i="p3d">A experiência completa para a transformação total do teu corpo e mindset.</p>
+      <div class="pc-price"><div class="pc-amt" data-i="p3p">€147</div><div class="pc-per" data-i="pm">/mês</div></div>
+      <ul class="pc-feats">
+        <li><svg class="pc-ck" viewBox="0 0 17 17"><path d="M3 8.5l3.5 3.5 7.5-7.5"/></svg><span data-i="pf3_1">Tudo do Plano Intermédio</span></li>
+        <li><svg class="pc-ck" viewBox="0 0 17 17"><path d="M3 8.5l3.5 3.5 7.5-7.5"/></svg><span data-i="pf3_2">Sessões Ilimitadas por Vídeo</span></li>
+        <li><svg class="pc-ck" viewBox="0 0 17 17"><path d="M3 8.5l3.5 3.5 7.5-7.5"/></svg><span data-i="pf3_3">Coaching 1:1 Prioritário</span></li>
+        <li><svg class="pc-ck" viewBox="0 0 17 17"><path d="M3 8.5l3.5 3.5 7.5-7.5"/></svg><span data-i="pf3_4">Plano de Suplementação</span></li>
+        <li><svg class="pc-ck" viewBox="0 0 17 17"><path d="M3 8.5l3.5 3.5 7.5-7.5"/></svg><span data-i="pf3_5">Programa Mental e Mindset</span></li>
+        <li><svg class="pc-ck" viewBox="0 0 17 17"><path d="M3 8.5l3.5 3.5 7.5-7.5"/></svg><span data-i="pf3_6">Acesso VIP + Conteúdo Exclusivo</span></li>
+        <li><svg class="pc-ck" viewBox="0 0 17 17"><path d="M3 8.5l3.5 3.5 7.5-7.5"/></svg><span data-i="pf3_7">Suporte 7 Dias por Semana</span></li>
+      </ul>
+      <!-- STRIPE: substituir href com o teu Payment Link para o plano Completo -->
+      <a href="#" class="pc-btn" data-i="p_cta">Começar Agora</a>
+    </div>
+  </div>
+  <div class="p-disclosure rv">
+    <div class="p-disc-row">
+      <span class="stripe-ic"><svg viewBox="0 0 24 24" width="13" height="13" fill="currentColor"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg> Stripe</span>
+      <span data-i="p_note">Pagamento seguro. Cancela a qualquer momento.</span>
+    </div>
+    <p class="p-disc-txt" data-i="p_disc">Ao clicar em "Começar Agora", será redirecionado para o checkout seguro da Stripe. O valor do plano escolhido será cobrado mensalmente, renovando-se automaticamente até cancelamento. O cancelamento pode ser feito a qualquer momento sem penalização via contact@shapelabpro.com. Ao subscrever, confirma ter lido e aceite os <a href="terms.html" data-i="p_disc_terms">Termos e Condições</a>, a <a href="privacy.html" data-i="p_disc_priv">Política de Privacidade</a> e a <a href="refund.html" data-i="p_disc_refund">Política de Reembolsos</a>. Os preços incluem IVA.</p>
+    <div class="p-disc-links">
+      <a href="terms.html" data-i="ft_terms">Termos</a>
+      <span>·</span>
+      <a href="privacy.html" data-i="ft_priv">Privacidade</a>
+      <span>·</span>
+      <a href="refund.html" data-i="ft_refund">Reembolsos</a>
+      <span>·</span>
+      <a href="cookies.html" data-i="ft_cookies">Cookies</a>
+      <span>·</span>
+      <a href="#compliance" data-i="p_compliance">Conformidade Legal</a>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS v2 — 3-column auto-scroll -->
+<section id="testimonials">
+  <div class="ctr"><div class="sec-lbl rv" data-i="test_lbl">Testemunhos</div><h2 class="sec-h rv d1" data-i="test_h">O Que Dizem os Clientes</h2><p class="sec-sub rv d2" data-i="test_sub">Resultados reais de pessoas reais. Sem filtros.</p></div>
+  <div class="t2-wrap rv d3" id="t2-wrap"><!-- JS renders columns here --></div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="faq-grid">
+    <div class="faq-side rv">
+      <div class="sec-lbl" data-i="faq_lbl">FAQ</div>
+      <h2 class="sec-h" data-i="faq_h">Tens Dúvidas?</h2>
+      <p class="sec-sub" style="margin-top:14px" data-i="faq_sub">Resposta às perguntas mais frequentes sobre os nossos programas.</p>
+      <div class="faq-box">
+        <p data-i="faq_box_p">Não encontraste resposta? Fala connosco diretamente.</p>
+        <a href="mailto:contact@shapelabpro.com" class="btn-y" style="font-size:14px;padding:12px 22px;display:inline-flex" data-i="faq_box_btn">Enviar Mensagem</a>
+      </div>
+    </div>
+    <div class="faq-list rv d2" id="faq-list"></div>
+  </div>
+</section>
+
+<!-- CTA BANNER -->
+<section id="cta">
+  <div class="cta-bg" data-i="cta_bg">SHAPE</div>
+  <h2 data-i="cta_h">Pronto Para Transformares a Tua Vida?</h2>
+  <p data-i="cta_p">Dá o primeiro passo hoje. A tua versão mais forte começa agora.</p>
+  <!-- STRIPE: substituir href com o teu Payment Link principal -->
+  <a href="#pricing" class="btn-dk" data-i="cta_btn">Começar a Jornada <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+</section>
+
+<!-- COMPLIANCE SECTION -->
+<section id="compliance">
+  <div class="comp-h">
+    <div class="sec-lbl" data-i="comp_lbl">Conformidade Legal</div>
+    <h2 data-i="comp_h">Pagamento Seguro &amp; Transparência Total</h2>
+    <p data-i="comp_sub">Em plena conformidade com a legislação europeia, portuguesa e as políticas da Stripe.</p>
+  </div>
+
+  <!-- Payment methods -->
+  <div class="pay-row">
+    <div class="pay-badge"><svg viewBox="0 0 24 24"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2z"/><line x1="2" y1="10" x2="22" y2="10"/></svg>Visa</div>
+    <div class="pay-badge"><svg viewBox="0 0 24 24"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2z"/><line x1="2" y1="10" x2="22" y2="10"/></svg>Mastercard</div>
+    <div class="pay-badge"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Stripe (PCI DSS L1)</div>
+    <div class="pay-badge"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>SEPA Debit</div>
+    <div class="pay-badge"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>SCA / PSD2</div>
+    <div class="pay-badge"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>GDPR</div>
+  </div>
+
+  <!-- Legal cards -->
+  <div class="comp-grid">
+    <div class="comp-card rv d1">
+      <span class="comp-badge" data-i="comp_b1">UE · 14 Dias</span>
+      <h4 data-i="comp_t1">Direito de Arrependimento</h4>
+      <p data-i="comp_p1">Nos termos do DL 24/2014 (transpõe a Diretiva 2011/83/UE), tem direito a rescindir o contrato no prazo de 14 dias corridos após a compra, sem necessidade de justificação. Para exercer este direito, contacte <a href="mailto:contact@shapelabpro.com">contact@shapelabpro.com</a>. Nota: o direito não se aplica a serviços digitais iniciados com consentimento explícito antes do prazo de 14 dias.</p>
+    </div>
+    <div class="comp-card rv d2">
+      <span class="comp-badge" data-i="comp_b2">Renovação Automática</span>
+      <h4 data-i="comp_t2">Subscrição Mensal Recorrente</h4>
+      <p data-i="comp_p2">A subscrição é cobrada mensalmente na mesma data de cada mês e renova-se automaticamente até cancelamento. Pode cancelar a qualquer momento, sem penalização, através de <a href="mailto:contact@shapelabpro.com">contact@shapelabpro.com</a> ou pelo portal de cliente Stripe. O cancelamento é efetivo no fim do período em curso. IVA incluído em todos os preços.</p>
+    </div>
+    <div class="comp-card rv d3">
+      <span class="comp-badge" data-i="comp_b3">Reg. (UE) 2016/679</span>
+      <h4 data-i="comp_t3">RGPD &amp; Privacidade de Dados</h4>
+      <p data-i="comp_p3">Os seus dados pessoais são tratados em conformidade com o RGPD. A Stripe, Inc. é o nosso processador de pagamentos (com DPA assinado e SCCs em vigor para transferências internacionais). Tem direito de acesso, retificação, eliminação, portabilidade e oposição. Contacto do responsável pelo tratamento: <a href="mailto:contact@shapelabpro.com">contact@shapelabpro.com</a>.</p>
+    </div>
+    <div class="comp-card rv d4">
+      <span class="comp-badge" data-i="comp_b4">PCI DSS Nível 1</span>
+      <h4 data-i="comp_t4">Segurança dos Pagamentos</h4>
+      <p data-i="comp_p4">Os pagamentos são processados exclusivamente pela Stripe, Inc. (certificada PCI DSS Nível 1, o mais elevado padrão de segurança). Os seus dados de cartão nunca são armazenados nos nossos servidores. Todas as transações utilizam TLS 1.2+, encriptação de ponta a ponta e autenticação forte (SCA/PSD2) conforme exigido pelo Banco Central Europeu.</p>
+    </div>
+  </div>
+
+  <!-- Business info -->
+  <div class="comp-biz">
+    <p><strong data-i="comp_biz">Shape Lab Pro</strong> · NIF: <strong>310098459</strong> · <a href="mailto:contact@shapelabpro.com">contact@shapelabpro.com</a> · <a href="tel:+351273249320">+351 273 249 320</a> · <a href="https://shapelabpro.com">shapelabpro.com</a></p>
+    <p style="margin-top:8px" data-i="comp_odr">Resolução de Litígios Online (UE): <a href="https://ec.europa.eu/consumers/odr" target="_blank" rel="noopener">ec.europa.eu/consumers/odr</a> · Centro de Arbitragem (Portugal): <a href="https://www.cniacc.pt" target="_blank" rel="noopener">cniacc.pt</a></p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="ft-main">
+    <div>
+      <div class="nav-logo"><div class="logo-sq">SLP</div><div class="logo-txt">Shape Lab <span>Pro</span></div></div>
+      <p class="ft-desc" data-i="ft_desc">Transformamos corpos e mentalidades através de treino personalizado, nutrição inteligente e coaching dedicado.</p>
+      <div class="ft-soc">
+        <a href="#" class="soc" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+        <a href="#" class="soc" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+        <a href="#" class="soc" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/></svg></a>
+        <a href="#" class="soc" aria-label="TikTok"><svg viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.34 6.34 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.18 8.18 0 0 0 4.78 1.52V6.74a4.85 4.85 0 0 1-1.01-.05z"/></svg></a>
+      </div>
+    </div>
+    <div class="ft-col">
+      <h4 data-i="ft_c1">Navegação</h4>
+      <ul>
+        <li><a href="#about" data-i="nav_about">Sobre</a></li>
+        <li><a href="#features" data-i="nav_programs">Programas</a></li>
+        <li><a href="#testimonials" data-i="nav_test">Testemunhos</a></li>
+        <li><a href="#pricing" data-i="nav_pricing">Preços</a></li>
+        <li><a href="#faq" data-i="faq_lbl">FAQ</a></li>
+      </ul>
+    </div>
+    <div class="ft-col">
+      <h4 data-i="ft_c2">Programas</h4>
+      <ul>
+        <li><a href="#pricing" data-i="p1n">Básico</a></li>
+        <li><a href="#pricing" data-i="p2n">Intermédio</a></li>
+        <li><a href="#pricing" data-i="p3n">Completo</a></li>
+        <li><a href="#features" data-i="f4t">Coaching Vídeo</a></li>
+        <li><a href="#features" data-i="f2t">Nutrição</a></li>
+      </ul>
+    </div>
+    <div class="ft-col">
+      <h4 data-i="ft_c3">Contacto</h4>
+      <ul>
+        <li><a href="mailto:contact@shapelabpro.com">contact@shapelabpro.com</a></li>
+        <li><a href="tel:+351273249320">273 249 320</a></li>
+        <li><a href="https://shapelabpro.com">shapelabpro.com</a></li>
+        <li><a href="#compliance" data-i="ft_compliance">Conformidade Legal</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="ft-bot">
+    <span data-i="ft_copy">© 2025 Shape Lab Pro. Todos os direitos reservados.</span>
+    <div class="ft-legal">
+      <a href="terms.html" data-i="ft_terms">Termos e Condições</a>
+      <a href="privacy.html" data-i="ft_priv">Política de Privacidade</a>
+      <a href="refund.html" data-i="ft_refund">Política de Reembolso</a>
+      <a href="cookies.html" data-i="ft_cookies">Política de Cookies</a>
+    </div>
+  </div>
+</footer>
+
+<!-- WhatsApp -->
+<a id="wa" href="https://wa.me/351000000000" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+</a>
+
+<script>
+/* ═══════════════════════════════════════════════
+   TRANSLATIONS
+═══════════════════════════════════════════════ */
+const T = {
+pt:{
+  nav_about:'Sobre', nav_programs:'Programas', nav_test:'Testemunhos',
+  nav_pricing:'Preços', nav_contact:'Contacto', nav_cta:'Começar Agora',
+  hero_badge:'Personal Training Premium',
+  hero_w1:'Transforma', hero_w2:'o Teu', hero_w3:'Corpo.',
+  hero_sub:'Programas personalizados de treino e nutrição para alcançares os teus objetivos de forma definitiva e sustentável.',
+  hero_cta1:'Ver Planos', hero_cta2:'Saber Mais',
+  float_c:'Clientes', float_y:'Anos Exp.',
+  s1:'Clientes Satisfeitos', s2:'Sessões Realizadas', s3:'Anos de Experiência', s4:'Programas Criados',
+  about_lbl:'Sobre o Coach', about_h:'O Teu Coach Pessoal',
+  about_bio:'Sou especialista em transformação física com mais de 8 anos de experiência a ajudar pessoas a atingir os seus objetivos de saúde e fitness. Combino treino de força, cardio e nutrição personalizada para resultados reais e duradouros.',
+  c1:'Certificado em Personal Training', c2:'Especialista em Nutrição Desportiva',
+  c3:'Coach de Alto Rendimento', c4:'Especialista em Transformação Corporal',
+  about_cta:'Começar Agora', ab_n:'8+', ab_l:'Anos de Experiência',
+  feat_lbl:'O Que Oferecemos', feat_h:'Porque Shape Lab Pro?',
+  f1t:'Treino Personalizado', f1d:'Programas de treino criados especificamente para o teu corpo, objetivos e nível de condição física.',
+  f2t:'Nutrição à Medida', f2d:'Planos alimentares personalizados que se adaptam ao teu estilo de vida sem abdicar dos resultados.',
+  f3t:'Suporte 24/7', f3d:'Acesso direto ao coach via mensagem para esclarecimento de dúvidas e suporte contínuo.',
+  f4t:'Coaching por Vídeo', f4d:'Sessões de video-chamada para análise de técnica, progresso e ajustes ao programa.',
+  f5t:'Acompanhamento', f5d:'Análises mensais detalhadas do teu progresso com ajustes ao programa conforme necessário.',
+  f6t:'Comunidade Exclusiva', f6d:'Acesso ao grupo privado com outros membros para motivação e partilha de resultados.',
+  price_lbl:'Planos e Preços', price_h:'Escolhe o Teu Plano',
+  price_sub:'Encontra o programa que se adapta melhor aos teus objetivos e ritmo de vida.',
+  p1n:'Básico', p1d:'Ideal para quem está a começar a sua jornada fitness.', p1p:'€47',
+  p2n:'Intermédio', p2d:'Para quem quer resultados mais rápidos com acompanhamento personalizado.', p2p:'€97',
+  p3n:'Completo', p3d:'A experiência completa para a transformação total do teu corpo e mindset.', p3p:'€147',
+  p_pop:'Mais Popular', pm:'/mês', p_cta:'Começar Agora',
+  pf1_1:'Plano de Treino Personalizado', pf1_2:'Guia de Nutrição Básico', pf1_3:'Check-in Semanal', pf1_4:'Acesso à Comunidade', pf1_5:'Suporte por E-mail',
+  pf2_1:'Tudo do Plano Básico', pf2_2:'Plano Alimentar Detalhado', pf2_3:'2 Video-chamadas/mês', pf2_4:'Suporte por WhatsApp', pf2_5:'Ajustes Mensais ao Plano', pf2_6:'App de Acompanhamento',
+  pf3_1:'Tudo do Plano Intermédio', pf3_2:'Sessões Ilimitadas por Vídeo', pf3_3:'Coaching 1:1 Prioritário', pf3_4:'Plano de Suplementação', pf3_5:'Programa Mental e Mindset', pf3_6:'Acesso VIP + Conteúdo Exclusivo', pf3_7:'Suporte 7 Dias por Semana',
+  p_note:'Pagamento seguro. Cancela a qualquer momento.', p_compliance:'Conformidade Legal',
+  p_disc:'Ao clicar em "Começar Agora", será redirecionado para o checkout seguro da Stripe. O valor do plano será cobrado mensalmente, renovando-se automaticamente até cancelamento. Ao subscrever, confirma ter lido e aceite os <a href="terms.html">Termos e Condições</a>, a <a href="privacy.html">Política de Privacidade</a> e a <a href="refund.html">Política de Reembolsos</a>. Preços com IVA incluído.',
+  p_disc_terms:'Termos e Condições', p_disc_priv:'Política de Privacidade', p_disc_refund:'Política de Reembolsos',
+  ck_txt:'Utilizamos cookies estritamente necessários para o funcionamento do site e para processar pagamentos (Stripe). Sem cookies de rastreamento ou publicidade. <a href="cookies.html">Política de Cookies</a>',
+  ck_link:'Política de Cookies', ck_accept:'Aceitar', ck_manage:'Gerir Preferências',
+  res_lbl:'Transformações', res_h:'Resultados Reais', res_sub:'Cada corpo é diferente. Cada transformação é única. Todas são reais.',
+  test_lbl:'Testemunhos', test_h:'O Que Dizem os Clientes', test_sub:'Resultados reais de pessoas reais. Sem filtros.',
+  faq_lbl:'FAQ', faq_h:'Tens Dúvidas?', faq_sub:'Resposta às perguntas mais frequentes sobre os nossos programas.',
+  faq_box_p:'Não encontraste resposta? Fala connosco diretamente.', faq_box_btn:'Enviar Mensagem',
+  cta_bg:'SHAPE', cta_h:'Pronto Para Transformares a Tua Vida?',
+  cta_p:'Dá o primeiro passo hoje. A tua versão mais forte começa agora.', cta_btn:'Começar a Jornada',
+  comp_lbl:'Conformidade Legal', comp_h:'Pagamento Seguro & Transparência Total',
+  comp_sub:'Em plena conformidade com a legislação europeia, portuguesa e as políticas da Stripe.',
+  comp_b1:'UE · 14 Dias', comp_t1:'Direito de Arrependimento',
+  comp_p1:'Nos termos do DL 24/2014 (transpõe a Diretiva 2011/83/UE), tem direito a rescindir o contrato no prazo de 14 dias corridos após a compra, sem necessidade de justificação. Para exercer este direito, contacte <a href="mailto:contact@shapelabpro.com">contact@shapelabpro.com</a>. Nota: o direito não se aplica a serviços digitais iniciados com consentimento explícito antes do prazo de 14 dias.',
+  comp_b2:'Renovação Automática', comp_t2:'Subscrição Mensal Recorrente',
+  comp_p2:'A subscrição é cobrada mensalmente na mesma data de cada mês e renova-se automaticamente até cancelamento. Pode cancelar a qualquer momento, sem penalização, via <a href="mailto:contact@shapelabpro.com">contact@shapelabpro.com</a> ou portal Stripe. O cancelamento é efetivo no fim do período em curso. IVA incluído em todos os preços.',
+  comp_b3:'Reg. (UE) 2016/679', comp_t3:'RGPD & Privacidade de Dados',
+  comp_p3:'Os seus dados pessoais são tratados em conformidade com o RGPD. A Stripe, Inc. é o nosso processador de pagamentos (com DPA e SCCs em vigor). Tem direito de acesso, retificação, eliminação, portabilidade e oposição. Responsável pelo tratamento: <a href="mailto:contact@shapelabpro.com">contact@shapelabpro.com</a>.',
+  comp_b4:'PCI DSS Nível 1', comp_t4:'Segurança dos Pagamentos',
+  comp_p4:'Os pagamentos são processados pela Stripe, Inc. (PCI DSS Nível 1). Os seus dados de cartão nunca são armazenados nos nossos servidores. Todas as transações usam TLS 1.2+, encriptação de ponta a ponta e autenticação forte (SCA/PSD2).',
+  comp_biz:'Shape Lab Pro', comp_odr:'Resolução de Litígios Online (UE):',
+  ft_desc:'Transformamos corpos e mentalidades através de treino personalizado, nutrição inteligente e coaching dedicado.',
+  ft_c1:'Navegação', ft_c2:'Programas', ft_c3:'Contacto',
+  ft_compliance:'Conformidade Legal',
+  ft_copy:'© 2025 Shape Lab Pro. Todos os direitos reservados.',
+  ft_terms:'Termos e Condições', ft_priv:'Política de Privacidade', ft_refund:'Política de Reembolso', ft_cookies:'Política de Cookies',
+  ticker:['TREINO','NUTRIÇÃO','RESULTADOS','FORÇA','CARDIO','MINDSET','DISCIPLINA','PROGRESSO','TRANSFORMAÇÃO','SAÚDE'],
+  testimonials:[
+    {name:'Sofia Rodrigues',role:'Professora, Lisboa',text:'Comecei cética, mas os resultados foram surpreendentes. Perdi 8kg em 3 meses e nunca me senti melhor. O acompanhamento do coach é excecional.'},
+    {name:'Miguel Ferreira',role:'Engenheiro, Porto',text:'A personalização do plano de treino foi o que fez a diferença. Já tentei outros programas mas nenhum se compara ao Shape Lab Pro.'},
+    {name:'Ana Costa',role:'Enfermeira, Braga',text:'O suporte constante do coach é incrível. Sempre disponível para responder às minhas dúvidas. Alcancei objetivos que pensava impossíveis.'},
+    {name:'João Santos',role:'Contabilista, Coimbra',text:'Programa completo e resultados reais. Vale cada euro. Já renovei pelo terceiro mês consecutivo!'},
+    {name:'Mariana Silva',role:'Designer, Faro',text:'O plano alimentar foi uma revelação. Aprendi a comer bem sem me privar de nada. Perdi 6kg em 2 meses.'},
+    {name:'Rui Pinto',role:'Advogado, Setúbal',text:'Treino em casa ficou muito mais fácil com o programa personalizado. Sem desculpas, só resultados.'},
+    {name:'Catarina Mendes',role:'Gestora, Évora',text:'O trabalho de mindset foi o verdadeiro diferencial. Mudei a minha relação com o exercício para sempre.'},
+    {name:'Pedro Alves',role:'Médico, Leiria',text:'As video-chamadas mensais são excelentes para ajustar o plano e manter a motivação no caminho certo.'},
+    {name:'Inês Rodrigues',role:'Estudante, Aveiro',text:'Resultados visíveis em 6 semanas. Nunca pensei que fosse possível com o meu horário tão preenchido.'}
+  ],
+  faqs:[
+    {q:'Posso cancelar a subscrição a qualquer momento?',a:'Sim, podes cancelar a tua subscrição a qualquer momento sem qualquer custo adicional ou penalização. O acesso continua ativo até ao fim do período já pago. Basta enviar um e-mail para contact@shapelabpro.com.'},
+    {q:'Quanto tempo demora a ver resultados?',a:'Com dedicação e seguindo o programa, a maioria dos clientes nota diferenças visíveis nas primeiras 4-6 semanas. Resultados significativos aparecem tipicamente entre os 2-3 meses.'},
+    {q:'Preciso de equipamento ou ginásio?',a:'Não necessariamente. Criamos programas adaptados à tua situação — seja em ginásio, em casa ou ao ar livre. Tudo é personalizado para o equipamento que tens disponível.'},
+    {q:'Como funcionam as video-chamadas?',a:'As video-chamadas são agendadas com o coach via Google Meet ou Zoom, com duração de 45-60 minutos. Analisamos o teu progresso, ajustamos o plano e esclarecemos todas as dúvidas.'},
+    {q:'O plano alimentar é adequado a restrições alimentares?',a:'Sim. Durante o onboarding perguntamos sobre alergias, intolerâncias, preferências e restrições alimentares. O plano é 100% adaptado à tua situação.'},
+    {q:'Qual a diferença entre os planos?',a:'O Básico cobre o essencial — plano de treino e guia nutricional. O Intermédio adiciona video-chamadas e suporte direto. O Completo é a experiência total com suporte máximo e acesso ilimitado ao coach.'}
+  ]
+},
+
+es:{
+  nav_about:'Sobre mí', nav_programs:'Programas', nav_test:'Testimonios',
+  nav_pricing:'Precios', nav_contact:'Contacto', nav_cta:'Empezar Ahora',
+  hero_badge:'Entrenamiento Personal Premium',
+  hero_w1:'Transforma', hero_w2:'Tu', hero_w3:'Cuerpo.',
+  hero_sub:'Programas personalizados de entrenamiento y nutrición para alcanzar tus objetivos de forma definitiva y sostenible.',
+  hero_cta1:'Ver Planes', hero_cta2:'Saber Más',
+  float_c:'Clientes', float_y:'Años Exp.',
+  s1:'Clientes Satisfechos', s2:'Sesiones Completadas', s3:'Años de Experiencia', s4:'Programas Creados',
+  about_lbl:'Sobre el Coach', about_h:'Tu Coach Personal',
+  about_bio:'Soy especialista en transformación física con más de 8 años de experiencia ayudando a personas a alcanzar sus objetivos de salud y fitness. Combino entrenamiento de fuerza, cardio y nutrición personalizada para resultados reales y duraderos.',
+  c1:'Certificado en Personal Training', c2:'Especialista en Nutrición Deportiva',
+  c3:'Coach de Alto Rendimiento', c4:'Especialista en Transformación Corporal',
+  about_cta:'Empezar Ahora', ab_n:'8+', ab_l:'Años de Experiencia',
+  feat_lbl:'Lo Que Ofrecemos', feat_h:'¿Por Qué Shape Lab Pro?',
+  f1t:'Entrenamiento Personalizado', f1d:'Programas de entrenamiento creados específicamente para tu cuerpo, objetivos y nivel de condición física.',
+  f2t:'Nutrición a Medida', f2d:'Planes alimentarios personalizados que se adaptan a tu estilo de vida sin sacrificar los resultados.',
+  f3t:'Soporte 24/7', f3d:'Acceso directo al coach vía mensaje para resolver dudas y apoyo continuo.',
+  f4t:'Coaching por Vídeo', f4d:'Sesiones de videollamada para analizar técnica, progreso y ajustes al programa.',
+  f5t:'Seguimiento', f5d:'Análisis mensuales detallados de tu progreso con ajustes al programa según sea necesario.',
+  f6t:'Comunidad Exclusiva', f6d:'Acceso al grupo privado con otros miembros para motivación y compartir resultados.',
+  price_lbl:'Planes y Precios', price_h:'Elige Tu Plan',
+  price_sub:'Encuentra el programa que mejor se adapta a tus objetivos y ritmo de vida.',
+  p1n:'Básico', p1d:'Ideal para quien empieza su viaje fitness.', p1p:'€47',
+  p2n:'Intermedio', p2d:'Para quienes quieren resultados más rápidos con seguimiento personalizado.', p2p:'€97',
+  p3n:'Completo', p3d:'La experiencia completa para la transformación total de tu cuerpo y mentalidad.', p3p:'€147',
+  p_pop:'Más Popular', pm:'/mes', p_cta:'Empezar Ahora',
+  pf1_1:'Plan de Entrenamiento Personalizado', pf1_2:'Guía de Nutrición Básica', pf1_3:'Check-in Semanal', pf1_4:'Acceso a la Comunidad', pf1_5:'Soporte por E-mail',
+  pf2_1:'Todo del Plan Básico', pf2_2:'Plan Alimentario Detallado', pf2_3:'2 Videollamadas/mes', pf2_4:'Soporte por WhatsApp', pf2_5:'Ajustes Mensuales al Plan', pf2_6:'App de Seguimiento',
+  pf3_1:'Todo del Plan Intermedio', pf3_2:'Sesiones Ilimitadas por Vídeo', pf3_3:'Coaching 1:1 Prioritario', pf3_4:'Plan de Suplementación', pf3_5:'Programa Mental y Mindset', pf3_6:'Acceso VIP + Contenido Exclusivo', pf3_7:'Soporte 7 Días a la Semana',
+  p_note:'Pago seguro. Cancela en cualquier momento.', p_compliance:'Conformidad Legal',
+  p_disc:'Al hacer clic en "Empezar Ahora", será redirigido al checkout seguro de Stripe. El valor del plan elegido se cobrará mensualmente, renovándose automáticamente hasta la cancelación. Al suscribirse, confirma haber leído y aceptado los <a href="terms.html">Términos y Condiciones</a>, la <a href="privacy.html">Política de Privacidad</a> y la <a href="refund.html">Política de Reembolsos</a>. Precios con IVA incluido.',
+  p_disc_terms:'Términos y Condiciones', p_disc_priv:'Política de Privacidad', p_disc_refund:'Política de Reembolsos',
+  ck_txt:'Utilizamos cookies estrictamente necesarias para el funcionamiento del sitio y para procesar pagos (Stripe). Sin cookies de seguimiento ni publicidad. <a href="cookies.html">Política de Cookies</a>',
+  ck_link:'Política de Cookies', ck_accept:'Aceptar', ck_manage:'Gestionar Preferencias',
+  res_lbl:'Transformaciones', res_h:'Resultados Reales', res_sub:'Cada cuerpo es diferente. Cada transformación es única. Todas son reales.',
+  test_lbl:'Testimonios', test_h:'Lo Que Dicen los Clientes', test_sub:'Resultados reales de personas reales. Sin filtros.',
+  faq_lbl:'FAQ', faq_h:'¿Tienes Dudas?', faq_sub:'Respuestas a las preguntas más frecuentes sobre nuestros programas.',
+  faq_box_p:'¿No encontraste respuesta? Habla directamente con nosotros.', faq_box_btn:'Enviar Mensaje',
+  cta_bg:'SHAPE', cta_h:'¿Listo Para Transformar Tu Vida?',
+  cta_p:'Da el primer paso hoy. Tu versión más fuerte empieza ahora.', cta_btn:'Iniciar el Viaje',
+  comp_lbl:'Conformidad Legal', comp_h:'Pago Seguro y Transparencia Total',
+  comp_sub:'En plena conformidad con la legislación europea, española y las políticas de Stripe.',
+  comp_b1:'UE · 14 Días', comp_t1:'Derecho de Desistimiento',
+  comp_p1:'Conforme al TRLGDCU (RDL 1/2007) y la Directiva 2011/83/UE, tiene derecho a desistir del contrato en un plazo de 14 días naturales desde la compra, sin necesidad de justificación. Para ejercer este derecho, contacte <a href="mailto:contact@shapelabpro.com">contact@shapelabpro.com</a>. Nota: el derecho no aplica a servicios digitales iniciados con consentimiento explícito antes del plazo de 14 días.',
+  comp_b2:'Renovación Automática', comp_t2:'Suscripción Mensual Recurrente',
+  comp_p2:'La suscripción se cobra mensualmente en la misma fecha y se renueva automáticamente hasta cancelación. Puede cancelar en cualquier momento sin penalización mediante <a href="mailto:contact@shapelabpro.com">contact@shapelabpro.com</a> o el portal Stripe. IVA incluido en todos los precios.',
+  comp_b3:'Reg. (UE) 2016/679', comp_t3:'RGPD y Privacidad de Datos',
+  comp_p3:'Sus datos personales son tratados conforme al RGPD. Stripe, Inc. es nuestro procesador de pagos certificado (con DPA y SCCs vigentes). Tiene derecho de acceso, rectificación, supresión, portabilidad y oposición. Responsable del tratamiento: <a href="mailto:contact@shapelabpro.com">contact@shapelabpro.com</a>.',
+  comp_b4:'PCI DSS Nivel 1', comp_t4:'Seguridad de Pagos',
+  comp_p4:'Los pagos son procesados por Stripe, Inc. (PCI DSS Nivel 1). Sus datos de tarjeta nunca se almacenan en nuestros servidores. Todas las transacciones utilizan TLS 1.2+, cifrado de extremo a extremo y autenticación fuerte (SCA/PSD2).',
+  comp_biz:'Shape Lab Pro', comp_odr:'Resolución de Litigios Online (UE):',
+  ft_desc:'Transformamos cuerpos y mentalidades a través del entrenamiento personalizado, nutrición inteligente y coaching dedicado.',
+  ft_c1:'Navegación', ft_c2:'Programas', ft_c3:'Contacto',
+  ft_compliance:'Conformidad Legal',
+  ft_copy:'© 2025 Shape Lab Pro. Todos los derechos reservados.',
+  ft_terms:'Términos y Condiciones', ft_priv:'Política de Privacidad', ft_refund:'Política de Reembolso', ft_cookies:'Política de Cookies',
+  ticker:['ENTRENAMIENTO','NUTRICIÓN','RESULTADOS','FUERZA','CARDIO','MINDSET','DISCIPLINA','PROGRESO','TRANSFORMACIÓN','SALUD'],
+  testimonials:[
+    {name:'Carlos García',role:'Profesor, Madrid',text:'Empecé escéptico, pero los resultados fueron sorprendentes. Perdí 8kg en 3 meses y nunca me había sentido mejor. El seguimiento del coach es excepcional.'},
+    {name:'Laura Martínez',role:'Ingeniera, Barcelona',text:'La personalización del plan de entrenamiento fue lo que marcó la diferencia. Ya probé otros programas pero ninguno se compara con Shape Lab Pro.'},
+    {name:'Pablo Sánchez',role:'Abogado, Valencia',text:'El soporte constante del coach es increíble. Siempre disponible para responder mis dudas. ¡Alcancé objetivos que creía imposibles!'},
+    {name:'Elena Ruiz',role:'Diseñadora, Sevilla',text:'Programa completo y resultados reales. Vale cada euro invertido. ¡Ya he renovado por tercer mes consecutivo!'},
+    {name:'Alejandro López',role:'Médico, Bilbao',text:'El plan alimentario fue una revelación. Aprendí a comer bien sin privarme de nada. Perdí 6kg en 2 meses.'},
+    {name:'Sofía Torres',role:'Gestora, Zaragoza',text:'Entrenar en casa se volvió mucho más fácil con el programa personalizado. Sin excusas, solo resultados.'},
+    {name:'Diego Hernández',role:'Estudiante, Málaga',text:'El trabajo de mindset fue el verdadero diferenciador. Cambié mi relación con el ejercicio para siempre.'},
+    {name:'Cristina Vega',role:'Contable, Murcia',text:'Las videollamadas mensuales son excelentes para ajustar el plan y mantener la motivación en el camino correcto.'},
+    {name:'Javier Morales',role:'Empresario, Valladolid',text:'Resultados visibles en 6 semanas. Nunca pensé que fuera posible con mi horario tan ocupado.'}
+  ],
+  faqs:[
+    {q:'¿Puedo cancelar la suscripción en cualquier momento?',a:'Sí, puedes cancelar tu suscripción en cualquier momento sin coste adicional ni penalización. El acceso continúa activo hasta el final del período ya pagado. Basta con enviar un correo a contact@shapelabpro.com.'},
+    {q:'¿Cuánto tiempo tardará en ver resultados?',a:'Con dedicación y siguiendo el programa, la mayoría de los clientes nota diferencias visibles en las primeras 4-6 semanas. Resultados significativos aparecen típicamente entre los 2-3 meses.'},
+    {q:'¿Necesito equipamiento o gimnasio?',a:'No necesariamente. Creamos programas adaptados a tu situación — ya sea en gimnasio, en casa o al aire libre. Todo está personalizado para el equipamiento disponible.'},
+    {q:'¿Cómo funcionan las videollamadas?',a:'Las videollamadas se programan con el coach vía Google Meet o Zoom, con una duración de 45-60 minutos. Analizamos tu progreso, ajustamos el plan y respondemos todas las dudas.'},
+    {q:'¿El plan alimentario es adecuado para restricciones alimentarias?',a:'Sí. Durante el onboarding preguntamos sobre alergias, intolerancias, preferencias y restricciones. El plan se adapta 100% a tu situación.'},
+    {q:'¿Cuál es la diferencia entre los planes?',a:'El Básico cubre lo esencial. El Intermedio añade videollamadas y soporte directo. El Completo es la experiencia total con máximo soporte y acceso ilimitado al coach.'}
+  ]
+},
+
+en:{
+  nav_about:'About', nav_programs:'Programs', nav_test:'Testimonials',
+  nav_pricing:'Pricing', nav_contact:'Contact', nav_cta:'Start Now',
+  hero_badge:'Premium Personal Training',
+  hero_w1:'Transform', hero_w2:'Your', hero_w3:'Body.',
+  hero_sub:'Personalized training and nutrition programs to help you achieve your goals definitively and sustainably.',
+  hero_cta1:'View Plans', hero_cta2:'Learn More',
+  float_c:'Clients', float_y:'Years Exp.',
+  s1:'Happy Clients', s2:'Sessions Completed', s3:'Years of Experience', s4:'Custom Programs',
+  about_lbl:'About the Coach', about_h:'Your Personal Coach',
+  about_bio:'I am a physical transformation specialist with over 8 years of experience helping people achieve their health and fitness goals. I combine strength training, cardio, and personalized nutrition for real, lasting results.',
+  c1:'Certified Personal Trainer', c2:'Sports Nutrition Specialist',
+  c3:'High Performance Coach', c4:'Body Transformation Specialist',
+  about_cta:'Start Now', ab_n:'8+', ab_l:'Years of Experience',
+  feat_lbl:'What We Offer', feat_h:'Why Shape Lab Pro?',
+  f1t:'Personalized Training', f1d:'Training programs created specifically for your body, goals, and fitness level.',
+  f2t:'Custom Nutrition', f2d:'Personalized meal plans that fit your lifestyle without compromising results.',
+  f3t:'24/7 Support', f3d:'Direct access to the coach via message for questions and continuous support.',
+  f4t:'Video Coaching', f4d:'Video call sessions for technique analysis, progress review, and program adjustments.',
+  f5t:'Progress Tracking', f5d:'Detailed monthly progress analysis with program adjustments as needed.',
+  f6t:'Exclusive Community', f6d:'Access to the private group with other members for motivation and sharing results.',
+  price_lbl:'Plans & Pricing', price_h:'Choose Your Plan',
+  price_sub:'Find the program that best fits your goals and lifestyle.',
+  p1n:'Basic', p1d:'Ideal for those starting their fitness journey.', p1p:'€47',
+  p2n:'Intermediate', p2d:'For those who want faster results with personalized coaching.', p2p:'€97',
+  p3n:'Complete', p3d:'The complete experience for total body and mindset transformation.', p3p:'€147',
+  p_pop:'Most Popular', pm:'/month', p_cta:'Start Now',
+  pf1_1:'Personalized Training Plan', pf1_2:'Basic Nutrition Guide', pf1_3:'Weekly Check-in', pf1_4:'Community Access', pf1_5:'Email Support',
+  pf2_1:'Everything in Basic', pf2_2:'Detailed Meal Plan', pf2_3:'2 Video Calls/month', pf2_4:'WhatsApp Support', pf2_5:'Monthly Plan Adjustments', pf2_6:'Tracking App',
+  pf3_1:'Everything in Intermediate', pf3_2:'Unlimited Video Sessions', pf3_3:'Priority 1:1 Coaching', pf3_4:'Supplementation Plan', pf3_5:'Mental & Mindset Program', pf3_6:'VIP Access + Exclusive Content', pf3_7:'7-day/week Support',
+  p_note:'Secure payment. Cancel anytime.', p_compliance:'Legal Compliance',
+  p_disc:'By clicking "Start Now", you will be redirected to Stripe\'s secure checkout. The selected plan amount will be billed monthly, auto-renewing until cancelled. By subscribing, you confirm you have read and accepted our <a href="terms.html">Terms & Conditions</a>, <a href="privacy.html">Privacy Policy</a> and <a href="refund.html">Refund Policy</a>. Prices include VAT.',
+  p_disc_terms:'Terms & Conditions', p_disc_priv:'Privacy Policy', p_disc_refund:'Refund Policy',
+  ck_txt:'We use strictly necessary cookies for the website to function and to process payments (Stripe). No tracking or advertising cookies. <a href="cookies.html">Cookie Policy</a>',
+  ck_link:'Cookie Policy', ck_accept:'Accept', ck_manage:'Manage Preferences',
+  res_lbl:'Transformations', res_h:'Real Results', res_sub:'Every body is different. Every transformation is unique. All are real.',
+  test_lbl:'Testimonials', test_h:'What Clients Are Saying', test_sub:'Real results from real people. No filters.',
+  faq_lbl:'FAQ', faq_h:'Have Any Questions?', faq_sub:'Answers to the most frequently asked questions about our programs.',
+  faq_box_p:"Didn't find an answer? Talk to us directly.", faq_box_btn:'Send Message',
+  cta_bg:'SHAPE', cta_h:'Ready to Transform Your Life?',
+  cta_p:'Take the first step today. Your strongest version starts now.', cta_btn:'Start Your Journey',
+  comp_lbl:'Legal Compliance', comp_h:'Secure Payment & Full Transparency',
+  comp_sub:'In full compliance with European law, and Stripe policies.',
+  comp_b1:'EU · 14 Days', comp_t1:'Right of Withdrawal',
+  comp_p1:'Under EU Consumer Rights Directive 2011/83/EU, you have the right to withdraw from this contract within 14 calendar days of purchase, without justification. To exercise this right, contact <a href="mailto:contact@shapelabpro.com">contact@shapelabpro.com</a>. Note: the right does not apply to digital services started with your explicit consent before the 14-day period expires.',
+  comp_b2:'Auto-Renewal', comp_t2:'Monthly Recurring Subscription',
+  comp_p2:'Your subscription is billed monthly on the same date and auto-renews until cancelled. You may cancel at any time without penalty via <a href="mailto:contact@shapelabpro.com">contact@shapelabpro.com</a> or the Stripe customer portal. Cancellation takes effect at the end of the current billing period. VAT included in all prices.',
+  comp_b3:'Reg. (EU) 2016/679', comp_t3:'GDPR & Data Privacy',
+  comp_p3:'Your personal data is processed in accordance with GDPR. Stripe, Inc. is our payment processor (with signed DPA and SCCs for international transfers). You have rights of access, rectification, erasure, portability and objection. Data controller: <a href="mailto:contact@shapelabpro.com">contact@shapelabpro.com</a>.',
+  comp_b4:'PCI DSS Level 1', comp_t4:'Payment Security',
+  comp_p4:'Payments are processed by Stripe, Inc. (PCI DSS Level 1 certified). Your card data is never stored on our servers. All transactions use TLS 1.2+, end-to-end encryption, and Strong Customer Authentication (SCA/PSD2).',
+  comp_biz:'Shape Lab Pro', comp_odr:'EU Online Dispute Resolution:',
+  ft_desc:'We transform bodies and mindsets through personalized training, smart nutrition, and dedicated coaching.',
+  ft_c1:'Navigation', ft_c2:'Programs', ft_c3:'Contact',
+  ft_compliance:'Legal Compliance',
+  ft_copy:'© 2025 Shape Lab Pro. All rights reserved.',
+  ft_terms:'Terms & Conditions', ft_priv:'Privacy Policy', ft_refund:'Refund Policy', ft_cookies:'Cookie Policy',
+  ticker:['TRAINING','NUTRITION','RESULTS','STRENGTH','CARDIO','MINDSET','DISCIPLINE','PROGRESS','TRANSFORMATION','HEALTH'],
+  testimonials:[
+    {name:'John Smith',role:'Teacher, London',text:'I started skeptically, but the results were surprising. I lost 8kg in 3 months and have never felt better. The coaching is exceptional.'},
+    {name:'Emma Johnson',role:'Engineer, New York',text:'The personalization of the training plan made all the difference. I\'ve tried other programs but none compare to Shape Lab Pro.'},
+    {name:'Michael Davis',role:'Attorney, Sydney',text:'The constant coach support is incredible. Always available to answer my questions. I achieved goals I thought were impossible.'},
+    {name:'Sarah Wilson',role:'Designer, Toronto',text:'Complete program and real results. Worth every euro. I\'ve already renewed for the third consecutive month!'},
+    {name:'James Miller',role:'Doctor, Dublin',text:'The meal plan was a revelation. I learned to eat well without deprivation. Lost 6kg in 2 months.'},
+    {name:'Lisa Anderson',role:'Manager, Melbourne',text:'Working out at home became so much easier with the personalized program. No more excuses, only results.'},
+    {name:'David Brown',role:'Student, Chicago',text:'The mindset work was the real differentiator. It permanently changed my relationship with exercise.'},
+    {name:'Hannah Taylor',role:'Accountant, Edinburgh',text:'Monthly video calls are excellent for adjusting the plan and keeping motivation on the right track.'},
+    {name:'Ryan Martinez',role:'Entrepreneur, Los Angeles',text:'Visible results in 6 weeks. Never thought it was possible with my packed schedule.'}
+  ],
+  faqs:[
+    {q:'Can I cancel my subscription at any time?',a:'Yes, you can cancel at any time with no additional cost or penalty. Your access remains active until the end of the already paid period. Just send an email to contact@shapelabpro.com.'},
+    {q:'How long will it take to see results?',a:'With dedication and following the program, most clients notice visible differences in the first 4-6 weeks. Significant results typically appear within 2-3 months.'},
+    {q:'Do I need equipment or a gym?',a:'Not necessarily. We create programs adapted to your situation — gym, home, or outdoors. Everything is customized for the equipment you have available.'},
+    {q:'How do video calls work?',a:'Video calls are scheduled with the coach via Google Meet or Zoom, lasting 45-60 minutes. We analyze your progress, adjust the plan, and answer all your questions.'},
+    {q:'Is the meal plan suitable for dietary restrictions?',a:'Yes. During onboarding we ask about allergies, intolerances, preferences, and dietary restrictions. The plan is 100% adapted to your situation.'},
+    {q:'What is the difference between the plans?',a:'Basic covers the essentials. Intermediate adds video calls and direct support. Complete is the full experience with maximum support and unlimited coach access.'}
+  ]
+}
+};
+
+/* ═══════════════════════════════════════════════
+   CORE
+═══════════════════════════════════════════════ */
+let lang = 'pt';
+
+function detectLang(){
+  fetch('https://ipapi.co/json/')
+    .then(r=>r.json())
+    .then(d=>{
+      const c=d.country_code||'';
+      if(['PT','AO','MZ','CV','GW','ST','TL'].includes(c)) setLang('pt');
+      else if(['ES','MX','AR','CO','CL','PE','VE','EC','BO','PY','UY','CR','PA','GT','HN','SV','NI','DO','CU'].includes(c)) setLang('es');
+      else setLang('en');
+    })
+    .catch(()=>{
+      const bl=(navigator.language||'en').toLowerCase();
+      if(bl.startsWith('pt')) setLang('pt');
+      else if(bl.startsWith('es')) setLang('es');
+      else setLang('en');
+    });
+}
+
+function setLang(l){
+  lang=l;
+  document.documentElement.lang=l==='pt'?'pt-PT':l==='es'?'es-ES':'en';
+  document.querySelectorAll('[data-i]').forEach(el=>{
+    const k=el.getAttribute('data-i');
+    if(T[l][k]!==undefined){
+      if(el.tagName==='A'||el.innerHTML.includes('<a ')){ el.innerHTML=T[l][k]; }
+      else{ el.textContent=T[l][k]; }
+    }
+  });
+  document.querySelectorAll('.lb').forEach(b=>b.classList.toggle('on',b.dataset.lang===l));
+  renderTicker(); renderTestimonials(); renderFaq();
+}
+
+document.querySelectorAll('.lb').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));
+
+/* scroll + nav */
+window.addEventListener('scroll',()=>{
+  const h=document.documentElement.scrollHeight-window.innerHeight;
+  document.getElementById('bar').style.width=(window.scrollY/h*100)+'%';
+  document.getElementById('nav').classList.toggle('solid',window.scrollY>20);
+});
+
+function toggleMob(){ document.getElementById('mob').classList.toggle('open'); }
+
+/* ── TICKER ─── */
+function renderTicker(){
+  const words=[...T[lang].ticker,...T[lang].ticker];
+  document.getElementById('ticker').innerHTML=words.map(w=>`<div class="t-item">${w}<span class="t-sep"></span></div>`).join('');
+}
+
+/* ── TESTIMONIALS 3-COL ─── */
+function renderTestimonials(){
+  const data=T[lang].testimonials;
+  const c1=data.slice(0,3), c2=data.slice(3,6), c3=data.slice(6,9);
+  const wrap=document.getElementById('t2-wrap');
+  wrap.innerHTML=[c1,c2,c3].map(col=>`
+    <div class="t2-col">
+      <div class="t2-inner">
+        ${[...col,...col].map(t=>`
+          <article class="t2-card">
+            <div class="t2-stars">${'<span>★</span>'.repeat(5)}</div>
+            <p class="t2-text">${t.text}</p>
+            <footer class="t2-foot">
+              <div class="t2-av">${t.name.charAt(0)}</div>
+              <div><div class="t2-name">${t.name}</div><div class="t2-role">${t.role}</div></div>
+            </footer>
+          </article>`).join('')}
+      </div>
+    </div>`).join('');
+}
+
+/* ── FAQ ─── */
+function renderFaq(){
+  document.getElementById('faq-list').innerHTML=T[lang].faqs.map((f,i)=>`
+    <div class="faq-item${i===0?' open':''}">
+      <button class="faq-q" onclick="toggleFaq(this)">
+        <span>${f.q}</span><div class="faq-ic">+</div>
+      </button>
+      <div class="faq-a">${f.a}</div>
+    </div>`).join('');
+}
+function toggleFaq(btn){
+  const item=btn.closest('.faq-item');
+  const open=item.classList.contains('open');
+  document.querySelectorAll('.faq-item').forEach(i=>i.classList.remove('open'));
+  if(!open) item.classList.add('open');
+}
+
+/* ── COUNTER ─── */
+function animCounter(el,target,suffix){
+  const dur=1600; const start=performance.now();
+  const big=target>=1000;
+  (function step(now){
+    const p=Math.min((now-start)/dur,1);
+    const ease=1-Math.pow(1-p,3);
+    const val=Math.round(target*ease);
+    el.textContent=big&&val>=1000?(val/1000).toFixed(1).replace('.0','')+'k'+suffix:val+suffix;
+    if(p<1) requestAnimationFrame(step);
+  })(start);
+}
+
+/* ── INTERSECTION OBSERVER ─── */
+const io=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{
+    if(!e.isIntersecting) return;
+    if(e.target.classList.contains('rv')) e.target.classList.add('in');
+    e.target.querySelectorAll('[data-counter]').forEach(cel=>{
+      if(!cel.dataset.animated){ cel.dataset.animated='1'; animCounter(cel,+cel.dataset.counter,cel.dataset.suffix||''); }
+    });
+    const dc=e.target.dataset.counter;
+    if(dc&&!e.target.dataset.animated){ e.target.dataset.animated='1'; animCounter(e.target,+dc,e.target.dataset.suffix||''); }
+  });
+},{threshold:0.2});
+
+document.querySelectorAll('.rv,.st,.fstat').forEach(el=>io.observe(el));
+
+/* ── INIT ─── */
+renderTicker(); renderTestimonials(); renderFaq();
+setLang('pt');
+detectLang();
+
+/* ── COOKIE BANNER ─── */
+document.addEventListener('DOMContentLoaded',function(){
+  if(localStorage.getItem('slp_cookie_consent')) return;
+  const banner = document.getElementById('ck-banner');
+  if(!banner) return;
+  setTimeout(()=>banner.classList.add('show'), 800);
+  document.getElementById('ck-accept').addEventListener('click',()=>{
+    localStorage.setItem('slp_cookie_consent','1');
+    banner.classList.remove('show');
+  });
+  document.getElementById('ck-manage').addEventListener('click',()=>{
+    window.open('cookies.html','_blank');
+  });
+});
+</script>
+
+<!-- COOKIE BANNER -->
+<div id="ck-banner" role="dialog" aria-label="Cookie consent">
+  <p class="ck-txt" data-i="ck_txt">Utilizamos cookies estritamente necessários para o funcionamento do site e cookies de pagamento (Stripe). Não utilizamos cookies de rastreamento ou publicidade. <a href="cookies.html" data-i="ck_link">Política de Cookies</a></p>
+  <div class="ck-btns">
+    <button id="ck-accept" class="ck-accept" data-i="ck_accept">Aceitar</button>
+    <button id="ck-manage" class="ck-manage" data-i="ck_manage">Gerir Preferências</button>
+  </div>
+</div>
+
+</body>
+</html>

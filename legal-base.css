@@ -1,0 +1,2 @@
+/* shared legal page styles — included inline in each legal page */
+:root{--y:#FBBA00;--y10:rgba(251,186,0,.10);--bg:#000;--bg2:#0a0a0a;--bg3:#111;--card:rgba(28,28,30,.97);--bd:rgba(255,255,255,.08);--bd2:rgba(255,255,255,.14);--t1:#F5F5F7;--t2:rgba(235,235,245,.6);--t3:rgba(235,235,245,.38);--f:-apple-system,BlinkMacSystemFont,'Plus Jakarta Sans','Helvetica Neue',Arial,sans-serif;--pill:980px}

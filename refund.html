@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title id="page-title">Política de Reembolsos | Shape Lab Pro</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--y:#FBBA00;--y10:rgba(251,186,0,.10);--bg:#000;--bg2:#0a0a0a;--bg3:#111;--card:rgba(28,28,30,.97);--bd:rgba(255,255,255,.08);--bd2:rgba(255,255,255,.14);--t1:#F5F5F7;--t2:rgba(235,235,245,.6);--t3:rgba(235,235,245,.38);--f:-apple-system,BlinkMacSystemFont,'Plus Jakarta Sans','Helvetica Neue',Arial,sans-serif;--pill:980px}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--f);background:var(--bg);color:var(--t1);line-height:1.65;opacity:0;animation:fi .25s ease .05s forwards}
+@keyframes fi{to{opacity:1}}
+a{text-decoration:none;color:inherit}
+button{cursor:pointer;font-family:var(--f);border:none;background:none}
+nav{position:sticky;top:0;z-index:100;height:58px;display:flex;align-items:center;justify-content:space-between;padding:0 5%;background:rgba(0,0,0,.92);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border-bottom:1px solid var(--bd)}
+.nav-logo{display:flex;align-items:center;gap:9px}
+.logo-sq{width:30px;height:30px;background:var(--y);border-radius:7px;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;color:#000}
+.logo-txt{font-size:16px;font-weight:800;letter-spacing:-.02em}
+.logo-txt span{color:var(--y)}
+.nav-r{display:flex;align-items:center;gap:12px}
+.ls{display:flex;gap:2px}
+.lb{font-size:11px;font-weight:700;letter-spacing:.06em;padding:4px 7px;border-radius:6px;background:transparent;border:1px solid transparent;color:var(--t3);cursor:pointer;transition:all .2s}
+.lb.on{color:var(--y);border-color:rgba(251,186,0,.35);background:var(--y10)}
+.lb:hover:not(.on){color:var(--t1)}
+.back-btn{display:inline-flex;align-items:center;gap:6px;padding:8px 16px;border:1px solid var(--bd2);border-radius:var(--pill);font-size:13px;font-weight:600;color:var(--t2);transition:color .2s,border-color .2s}
+.back-btn:hover{color:var(--y);border-color:rgba(251,186,0,.35)}
+.legal-hero{padding:64px 5% 48px;border-bottom:1px solid var(--bd);background:var(--bg2)}
+.legal-badge{display:inline-flex;align-items:center;gap:7px;padding:4px 12px;border-radius:var(--pill);border:1px solid var(--bd2);font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--y);margin-bottom:20px}
+.legal-hero h1{font-size:clamp(32px,5vw,56px);font-weight:800;letter-spacing:-.03em;line-height:1.04;margin-bottom:14px}
+.legal-hero .meta{font-size:14px;color:var(--t3)}
+.legal-hero .meta strong{color:var(--t2)}
+.legal-wrap{max-width:780px;margin:0 auto;padding:60px 5% 80px}
+.toc{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:28px 32px;margin-bottom:56px}
+.toc h3{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--y);margin-bottom:16px}
+.toc ol{padding-left:20px;display:flex;flex-direction:column;gap:8px}
+.toc ol li a{font-size:14px;color:var(--t2);transition:color .2s}
+.toc ol li a:hover{color:var(--y)}
+.legal-section{margin-bottom:52px;padding-top:8px}
+.legal-section h2{font-size:22px;font-weight:800;letter-spacing:-.02em;margin-bottom:16px;padding-bottom:14px;border-bottom:1px solid var(--bd);color:var(--t1);display:flex;align-items:center;gap:10px}
+.legal-section h2 .sec-num{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;background:var(--y10);border:1px solid rgba(251,186,0,.3);border-radius:8px;font-size:13px;font-weight:800;color:var(--y);flex-shrink:0}
+.legal-section h3{font-size:16px;font-weight:700;letter-spacing:-.01em;color:var(--t1);margin:20px 0 10px}
+.legal-section p{font-size:15px;line-height:1.8;color:var(--t2);margin-bottom:14px}
+.legal-section ul,.legal-section ol{padding-left:22px;display:flex;flex-direction:column;gap:8px;margin-bottom:14px}
+.legal-section ul li,.legal-section ol li{font-size:15px;line-height:1.75;color:var(--t2)}
+.legal-section a{color:var(--y);text-decoration:underline}
+.highlight-box{background:var(--card);border:1px solid var(--bd);border-left:3px solid var(--y);border-radius:12px;padding:18px 20px;margin:20px 0}
+.highlight-box p{margin:0;font-size:14px;line-height:1.75;color:var(--t2)}
+.highlight-box strong{color:var(--t1)}
+.info-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:20px 0}
+.info-card{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:18px}
+.info-card h4{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--y);margin-bottom:10px}
+.info-card p{font-size:14px;color:var(--t2);margin:0;line-height:1.65}
+.step-list{display:flex;flex-direction:column;gap:12px;margin:20px 0}
+.step-item{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:16px}
+.step-num{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;min-width:28px;background:var(--y10);border:1px solid rgba(251,186,0,.3);border-radius:8px;font-size:13px;font-weight:800;color:var(--y)}
+.step-body h4{font-size:14px;font-weight:700;color:var(--t1);margin-bottom:4px}
+.step-body p{font-size:13px;color:var(--t2);margin:0;line-height:1.6}
+footer{background:var(--bg2);border-top:1px solid var(--bd);padding:32px 5%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;font-size:13px;color:var(--t3)}
+.ft-links{display:flex;gap:20px;flex-wrap:wrap}
+.ft-links a{color:var(--t3);transition:color .2s}
+.ft-links a:hover{color:var(--y)}
+@media(max-width:700px){.info-grid{grid-template-columns:1fr}.legal-wrap{padding:40px 5% 60px}}
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="nav-logo"><div class="logo-sq">SLP</div><div class="logo-txt">Shape Lab <span>Pro</span></div></a>
+  <div class="nav-r">
+    <div class="ls">
+      <button class="lb on" data-lang="pt">PT</button>
+      <button class="lb" data-lang="es">ES</button>
+      <button class="lb" data-lang="en">EN</button>
+    </div>
+    <a href="index.html" class="back-btn"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg><span data-i="back">Voltar ao Site</span></a>
+  </div>
+</nav>
+
+<div class="legal-hero">
+  <div style="max-width:780px;margin:0 auto">
+    <div class="legal-badge">↩ <span data-i="badge">Documento Legal</span></div>
+    <h1 data-i="title">Política de Reembolsos e Cancelamentos</h1>
+    <p class="meta"><strong data-i="version">Versão 1.0</strong> &nbsp;·&nbsp; <span data-i="updated">Última atualização: 25 de Maio de 2025</span> &nbsp;·&nbsp; <span data-i="entity">Shape Lab Pro</span></p>
+  </div>
+</div>
+
+<div class="legal-wrap">
+  <div class="toc">
+    <h3 data-i="toc_title">Índice</h3>
+    <ol id="toc-list"></ol>
+  </div>
+  <div id="legal-content"></div>
+</div>
+
+<footer>
+  <span>© 2025 Shape Lab Pro</span>
+  <div class="ft-links">
+    <a href="terms.html" data-i="ft_terms">Termos e Condições</a>
+    <a href="privacy.html" data-i="ft_priv">Privacidade</a>
+    <a href="refund.html" data-i="ft_refund">Reembolsos</a>
+    <a href="cookies.html" data-i="ft_cookies">Cookies</a>
+    <a href="mailto:contact@shapelabpro.com">contact@shapelabpro.com</a>
+  </div>
+</footer>
+
+<script>
+const T = {
+pt:{
+  lang:'pt-PT', back:'Voltar ao Site', badge:'Documento Legal',
+  title:'Política de Reembolsos e Cancelamentos',
+  version:'Versão 1.0', updated:'Última atualização: 25 de Maio de 2025', entity:'Shape Lab Pro',
+  toc_title:'Índice',
+  ft_terms:'Termos e Condições', ft_priv:'Privacidade', ft_refund:'Reembolsos', ft_cookies:'Cookies',
+  sections:[
+    {id:'s1', h:'Direito de Arrependimento (14 dias)', content:`
+      <p>Em conformidade com o <strong>Decreto-Lei n.º 24/2014, de 14 de fevereiro</strong>, que transpõe a Diretiva 2011/83/UE do Parlamento Europeu e do Conselho relativa aos direitos dos consumidores, o Utilizador tem o direito de rescindir o contrato celebrado à distância no prazo de <strong>14 (catorze) dias corridos</strong>, sem necessidade de indicar qualquer motivo e sem incorrer em qualquer penalização.</p>
+      <h3>Prazo</h3>
+      <p>O prazo de 14 dias conta-se a partir da data de celebração do contrato (data do pagamento inicial). O direito de arrependimento é exercido em tempo útil se a comunicação for enviada antes do decurso do prazo de 14 dias.</p>
+      <div class="highlight-box"><p><strong>Exceção para serviços digitais (Art. 17.º, al. m) do DL 24/2014):</strong> Nos termos da lei, o direito de arrependimento <strong>não se aplica</strong> a contratos de fornecimento de conteúdos digitais não fornecidos em suporte material, quando o fornecimento tiver começado com o acordo prévio expresso do consumidor e o reconhecimento de que perde o seu direito de arrependimento.<br><br>Ao adquirir um plano de subscrição Shape Lab Pro e solicitar acesso imediato ao serviço, o Utilizador reconhece expressamente ter prestado tal consentimento e que perde o direito de arrependimento a partir do momento em que o acesso ao serviço é disponibilizado.</p></div>
+    `},
+    {id:'s2', h:'Como Exercer o Direito de Arrependimento', content:`
+      <p>Para exercer o direito de arrependimento (quando aplicável), o Utilizador deve comunicar a sua decisão de rescisão, antes do decurso do prazo de 14 dias, através de uma declaração inequívoca, utilizando um dos seguintes meios:</p>
+      <div class="step-list">
+        <div class="step-item"><div class="step-num">1</div><div class="step-body"><h4>Por e-mail</h4><p>Envie mensagem para contact@shapelabpro.com com o assunto: <strong>"Exercício do Direito de Arrependimento — [nome do plano]"</strong></p></div></div>
+        <div class="step-item"><div class="step-num">2</div><div class="step-body"><h4>Por telefone</h4><p>Contacte-nos para <strong>+351 273 249 320</strong> (dias úteis, 9h-18h)</p></div></div>
+        <div class="step-item"><div class="step-num">3</div><div class="step-body"><h4>Por carta</h4><p>Envie carta registada para Tv. Bernardim Ribeiro 92, São Mamede de Infesta, ao cuidado do Serviço de Apoio ao Cliente</p></div></div>
+      </div>
+      <p>Para facilitar o processo, pode utilizar o seguinte modelo de declaração:</p>
+      <div class="highlight-box"><p><em>"Eu/Nós [*] notificamos a rescisão do meu/nosso contrato de prestação de serviços [nome do plano] celebrado em [data]. Nome do/a consumidor/a: [*]. Endereço do/a consumidor/a: [*]. Data: [*]."</em></p></div>
+    `},
+    {id:'s3', h:'Efeitos do Arrependimento — Reembolso', content:`
+      <p>Em caso de rescisão válida dentro do prazo de 14 dias, procederemos ao reembolso de todos os pagamentos recebidos, incluindo eventuais encargos de entrega (exceto custos adicionais resultantes de escolha de método diferente do standard), sem demora injustificada e, em qualquer caso, no prazo máximo de <strong>14 dias corridos</strong> a contar da data em que formos informados da decisão de rescisão.</p>
+      <p>O reembolso é efetuado através do <strong>mesmo meio de pagamento</strong> que o Utilizador utilizou na transação inicial, salvo acordo expresso em contrário, e sem incorrer em quaisquer encargos adicionais decorrentes do reembolso.</p>
+      <div class="info-grid">
+        <div class="info-card"><h4>Método de reembolso</h4><p>Mesmo meio de pagamento da compra original (cartão de crédito/débito, etc.)</p></div>
+        <div class="info-card"><h4>Prazo de processamento</h4><p>Até 14 dias corridos após confirmação da rescisão</p></div>
+        <div class="info-card"><h4>Prazo de crédito no banco</h4><p>5-10 dias úteis adicionais (dependente do banco emissor)</p></div>
+        <div class="info-card"><h4>Encargos adicionais</h4><p>Nenhum — o reembolso é integral e sem custos</p></div>
+      </div>
+    `},
+    {id:'s4', h:'Política de Cancelamento de Subscrição', content:`
+      <p>Para além do direito de arrependimento, o Utilizador pode cancelar a sua subscrição a qualquer momento, sem qualquer penalização, pelos seguintes meios:</p>
+      <ul>
+        <li>E-mail para contact@shapelabpro.com com o assunto <strong>"Cancelamento de Subscrição"</strong></li>
+        <li>Telefone: +351 273 249 320 (dias úteis, 9h-18h)</li>
+        <li>Portal de cliente Stripe (link disponível no e-mail de confirmação de compra)</li>
+      </ul>
+      <h3>Efeito do cancelamento</h3>
+      <p>O cancelamento é efetivo no <strong>final do período de faturação em curso</strong>. O Utilizador mantém acesso pleno ao serviço até ao último dia do período já pago.</p>
+      <h3>Reembolso pós-cancelamento</h3>
+      <p>Não são efetuados reembolsos pro-rata pelo período remanescente após a data de cancelamento, exceto:</p>
+      <ul>
+        <li>Nos casos cobertos pelo direito de arrependimento (ver Artigo 1.º)</li>
+        <li>Em casos de erro de faturação ou cobrança incorreta</li>
+        <li>Se a Shape Lab Pro não conseguir prestar o serviço contratado por motivo imputável à empresa</li>
+      </ul>
+    `},
+    {id:'s5', h:'Cobranças Incorretas e Erros de Faturação', content:`
+      <p>Caso o Utilizador detete uma cobrança que considere incorreta ou não autorizada, deve contactar-nos <strong>imediatamente</strong> e antes de iniciar qualquer procedimento de contestação (chargeback) junto do seu banco:</p>
+      <div class="highlight-box"><p><strong>Importante — evite chargebacks desnecessários:</strong> Antes de contestar um débito junto do seu banco, contacte-nos em contact@shapelabpro.com. A maioria das situações é resolvida rapidamente. Um chargeback desnecessário prejudica ambas as partes e pode resultar em suspensão imediata da conta.<br><br>Identifique o débito no extrato como <strong>"SHAPE LAB PRO"</strong> ou <strong>"SHAPELABPRO.COM"</strong>. Se não reconhecer um débito com esta descrição, contacte-nos.</p></div>
+      <p>Em caso de confirmação de cobrança incorreta, procederemos ao reembolso total do valor cobrado indevidamente no prazo máximo de 5 dias úteis.</p>
+    `},
+    {id:'s6', h:'Situações Específicas', content:`
+      <h3>Falha técnica ou indisponibilidade do serviço</h3>
+      <p>Se o serviço ficar indisponível por motivo imputável à Shape Lab Pro por um período superior a 48 horas consecutivas durante um período de faturação, o Utilizador terá direito a um crédito ou reembolso pro-rata correspondente ao período de indisponibilidade.</p>
+      <h3>Alteração de preços</h3>
+      <p>Em caso de alteração de preços, o Utilizador será notificado por e-mail com uma antecedência mínima de 30 dias. O Utilizador tem o direito de cancelar a subscrição antes da entrada em vigor do novo preço sem qualquer penalização.</p>
+      <h3>Encerramento do serviço</h3>
+      <p>Em caso de encerramento definitivo do serviço Shape Lab Pro, todos os Utilizadores com subscrições ativas serão reembolsados pro-rata pelo período remanescente já pago.</p>
+    `},
+    {id:'s7', h:'Contactos para Reembolsos', content:`
+      <p>Para qualquer questão relacionada com reembolsos ou cancelamentos:</p>
+      <div class="info-grid">
+        <div class="info-card"><h4>E-mail</h4><p>contact@shapelabpro.com</p></div>
+        <div class="info-card"><h4>Telefone</h4><p>+351 273 249 320<br>(dias úteis, 9h-18h)</p></div>
+        <div class="info-card"><h4>Resolução de Litígios (PT)</h4><p><a href="https://www.cniacc.pt" target="_blank" rel="noopener">CNIACC — cniacc.pt</a></p></div>
+        <div class="info-card"><h4>Plataforma ODR (UE)</h4><p><a href="https://ec.europa.eu/consumers/odr" target="_blank" rel="noopener">ec.europa.eu/consumers/odr</a></p></div>
+      </div>
+      <p>Comprometemo-nos a responder a todos os pedidos de reembolso no prazo de <strong>2 dias úteis</strong> e a resolver a situação no prazo máximo legalmente estabelecido.</p>
+    `}
+  ]
+},
+es:{
+  lang:'es-ES', back:'Volver al Sitio', badge:'Documento Legal',
+  title:'Política de Reembolsos y Cancelaciones',
+  version:'Versión 1.0', updated:'Última actualización: 25 de mayo de 2025', entity:'Shape Lab Pro',
+  toc_title:'Índice',
+  ft_terms:'Términos y Condiciones', ft_priv:'Privacidad', ft_refund:'Reembolsos', ft_cookies:'Cookies',
+  sections:[
+    {id:'s1', h:'Derecho de Desistimiento (14 días)', content:`
+      <p>De conformidad con el <strong>Real Decreto Legislativo 1/2007 (TRLGDCU)</strong> y la Directiva 2011/83/UE del Parlamento Europeo y del Consejo relativa a los derechos de los consumidores, usted tiene derecho a desistir del contrato celebrado a distancia en el plazo de <strong>14 días naturales</strong>, sin necesidad de indicar motivo alguno y sin incurrir en penalización.</p>
+      <h3>Plazo</h3>
+      <p>El plazo de 14 días se computa desde la fecha de celebración del contrato (fecha del pago inicial). El derecho de desistimiento se ejerce en tiempo hábil si la comunicación se envía antes de que venza el plazo de 14 días.</p>
+      <div class="highlight-box"><p><strong>Excepción para contenido digital (Art. 103.m TRLGDCU):</strong> El derecho de desistimiento <strong>no se aplica</strong> a los contratos de suministro de contenido digital que no se preste en soporte material, cuando la ejecución haya comenzado con el previo consentimiento expreso del consumidor y con el conocimiento de que pierde su derecho de desistimiento.<br><br>Al adquirir un plan de suscripción Shape Lab Pro y solicitar acceso inmediato al servicio, usted reconoce expresamente haber prestado dicho consentimiento y que pierde el derecho de desistimiento desde el momento en que se le facilita acceso al servicio.</p></div>
+    `},
+    {id:'s2', h:'Cómo Ejercer el Derecho de Desistimiento', content:`
+      <p>Para ejercer el derecho de desistimiento (cuando sea aplicable), debe comunicar su decisión antes de que venza el plazo de 14 días, mediante una declaración inequívoca, a través de cualquiera de estos medios:</p>
+      <div class="step-list">
+        <div class="step-item"><div class="step-num">1</div><div class="step-body"><h4>Por correo electrónico</h4><p>Envíe un mensaje a contact@shapelabpro.com con el asunto: <strong>"Ejercicio del Derecho de Desistimiento — [nombre del plan]"</strong></p></div></div>
+        <div class="step-item"><div class="step-num">2</div><div class="step-body"><h4>Por teléfono</h4><p>Contacte con nosotros en <strong>+351 273 249 320</strong> (días laborables, 9h-18h)</p></div></div>
+        <div class="step-item"><div class="step-num">3</div><div class="step-body"><h4>Por carta</h4><p>Envíe carta certificada a Tv. Bernardim Ribeiro 92, São Mamede de Infesta, a la atención del Servicio de Atención al Cliente</p></div></div>
+      </div>
+    `},
+    {id:'s3', h:'Efectos del Desistimiento — Reembolso', content:`
+      <p>En caso de desistimiento válido dentro del plazo de 14 días, procederemos a reembolsar todos los pagos recibidos, sin demora indebida y, en todo caso, en el plazo máximo de <strong>14 días naturales</strong> desde la fecha en que se nos informe de la decisión de desistimiento.</p>
+      <div class="info-grid">
+        <div class="info-card"><h4>Método de reembolso</h4><p>Mismo medio de pago de la compra original</p></div>
+        <div class="info-card"><h4>Plazo de procesamiento</h4><p>Hasta 14 días naturales tras confirmación</p></div>
+        <div class="info-card"><h4>Plazo de crédito en banco</h4><p>5-10 días hábiles adicionales</p></div>
+        <div class="info-card"><h4>Gastos adicionales</h4><p>Ninguno — el reembolso es íntegro</p></div>
+      </div>
+    `},
+    {id:'s4', h:'Política de Cancelación de Suscripción', content:`
+      <p>Además del derecho de desistimiento, puede cancelar su suscripción en cualquier momento, sin penalización, a través de los siguientes medios:</p>
+      <ul>
+        <li>Correo electrónico a contact@shapelabpro.com con el asunto <strong>"Cancelación de Suscripción"</strong></li>
+        <li>Teléfono: +351 273 249 320 (días laborables, 9h-18h)</li>
+        <li>Portal de cliente Stripe (enlace disponible en el correo de confirmación de compra)</li>
+      </ul>
+      <h3>Efecto de la cancelación</h3>
+      <p>La cancelación es efectiva al <strong>final del período de facturación en curso</strong>. Mantendrá acceso pleno al servicio hasta el último día del período ya pagado.</p>
+      <p>No se realizan reembolsos prorrateados por el período restante tras la cancelación, salvo en casos de error de facturación, derecho de desistimiento o imposibilidad de prestación del servicio imputable a Shape Lab Pro.</p>
+    `},
+    {id:'s5', h:'Cargos Incorrectos y Errores de Facturación', content:`
+      <div class="highlight-box"><p><strong>Importante — evite contracargos innecesarios:</strong> Antes de disputar un cargo con su banco, contáctenos en contact@shapelabpro.com. La mayoría de las situaciones se resuelven rápidamente. Identifique el cargo en su extracto como <strong>"SHAPE LAB PRO"</strong> o <strong>"SHAPELABPRO.COM"</strong>. Si no reconoce un cargo con esta descripción, contáctenos de inmediato.</p></div>
+      <p>En caso de confirmarse un cargo incorrecto, procederemos al reembolso total en el plazo máximo de 5 días hábiles.</p>
+    `},
+    {id:'s6', h:'Situaciones Específicas', content:`
+      <h3>Fallo técnico o indisponibilidad del servicio</h3>
+      <p>Si el servicio no estuviera disponible por causa imputable a Shape Lab Pro durante más de 48 horas consecutivas en un período de facturación, tendrá derecho a un crédito o reembolso prorrateado correspondiente al período de indisponibilidad.</p>
+      <h3>Cambio de precios</h3>
+      <p>Ante cualquier cambio de precios, le notificaremos por correo electrónico con al menos 30 días de antelación. Podrá cancelar su suscripción antes de la entrada en vigor del nuevo precio sin penalización.</p>
+    `},
+    {id:'s7', h:'Contacto para Reembolsos', content:`
+      <div class="info-grid">
+        <div class="info-card"><h4>Correo Electrónico</h4><p>contact@shapelabpro.com</p></div>
+        <div class="info-card"><h4>Teléfono</h4><p>+351 273 249 320</p></div>
+        <div class="info-card"><h4>Resolución de Litigios (ES)</h4><p>Sistema Arbitral de Consumo</p></div>
+        <div class="info-card"><h4>Plataforma ODR (UE)</h4><p><a href="https://ec.europa.eu/consumers/odr" target="_blank" rel="noopener">ec.europa.eu/consumers/odr</a></p></div>
+      </div>
+    `}
+  ]
+},
+en:{
+  lang:'en', back:'Back to Site', badge:'Legal Document',
+  title:'Refund & Cancellation Policy',
+  version:'Version 1.0', updated:'Last updated: 25 May 2025', entity:'Shape Lab Pro',
+  toc_title:'Table of Contents',
+  ft_terms:'Terms & Conditions', ft_priv:'Privacy', ft_refund:'Refunds', ft_cookies:'Cookies',
+  sections:[
+    {id:'s1', h:'Right of Withdrawal (14 Days)', content:`
+      <p>Under <strong>EU Directive 2011/83/EU on Consumer Rights</strong> (implemented in Portugal via Decree-Law 24/2014), you have the right to withdraw from contracts concluded at a distance within <strong>14 calendar days</strong>, without giving any reason and without penalty.</p>
+      <h3>Withdrawal period</h3>
+      <p>The 14-day period runs from the date the contract is concluded (date of initial payment). The withdrawal right is exercised in time if the communication is sent before the 14-day period expires.</p>
+      <div class="highlight-box"><p><strong>Digital content exception (Art. 16(m) of Directive 2011/83/EU):</strong> The right of withdrawal <strong>does not apply</strong> to contracts for the supply of digital content not supplied on a tangible medium, if performance has begun with the consumer's prior express consent and acknowledgement that they thereby lose their right of withdrawal.<br><br>By purchasing a Shape Lab Pro subscription plan and requesting immediate access to the service, you expressly acknowledge having given such consent and that you lose your right of withdrawal from the moment the service is made available to you.</p></div>
+    `},
+    {id:'s2', h:'How to Exercise the Right of Withdrawal', content:`
+      <p>To exercise the right of withdrawal (where applicable), you must inform us of your decision before the 14-day period expires, by an unequivocal statement, using any of the following methods:</p>
+      <div class="step-list">
+        <div class="step-item"><div class="step-num">1</div><div class="step-body"><h4>By email</h4><p>Send a message to contact@shapelabpro.com with the subject: <strong>"Exercise of Right of Withdrawal — [plan name]"</strong></p></div></div>
+        <div class="step-item"><div class="step-num">2</div><div class="step-body"><h4>By phone</h4><p>Contact us at <strong>+351 273 249 320</strong> (weekdays, 9am–6pm CET)</p></div></div>
+        <div class="step-item"><div class="step-num">3</div><div class="step-body"><h4>By post</h4><p>Send a registered letter to Tv. Bernardim Ribeiro 92, São Mamede de Infesta, for the attention of Customer Support</p></div></div>
+      </div>
+      <p>You may use the following model withdrawal form:</p>
+      <div class="highlight-box"><p><em>"I/We [*] hereby give notice that I/We withdraw from my/our contract for the supply of [plan name] concluded on [date]. Name of consumer(s): [*]. Address of consumer(s): [*]. Date: [*]."</em></p></div>
+    `},
+    {id:'s3', h:'Effects of Withdrawal — Refund', content:`
+      <p>If you validly exercise your right of withdrawal within 14 days, we will reimburse all payments received from you, without undue delay and, in any event, not later than <strong>14 calendar days</strong> from the day on which we are informed of your decision to withdraw.</p>
+      <div class="info-grid">
+        <div class="info-card"><h4>Refund method</h4><p>Same payment method used for the original purchase</p></div>
+        <div class="info-card"><h4>Processing time</h4><p>Up to 14 calendar days from confirmation</p></div>
+        <div class="info-card"><h4>Bank credit time</h4><p>Additional 5-10 business days (depends on issuing bank)</p></div>
+        <div class="info-card"><h4>Additional fees</h4><p>None — refund is full and at no cost</p></div>
+      </div>
+    `},
+    {id:'s4', h:'Subscription Cancellation Policy', content:`
+      <p>In addition to the right of withdrawal, you may cancel your subscription at any time, without penalty, through the following means:</p>
+      <ul>
+        <li>Email to contact@shapelabpro.com with the subject <strong>"Subscription Cancellation"</strong></li>
+        <li>Phone: +351 273 249 320 (weekdays, 9am–6pm CET)</li>
+        <li>Stripe customer portal (link available in your purchase confirmation email)</li>
+      </ul>
+      <h3>Effect of cancellation</h3>
+      <p>Cancellation takes effect at the <strong>end of the current billing period</strong>. You retain full access to the service until the last day of the already-paid period.</p>
+      <p>Pro-rata refunds for the remaining period after cancellation are not issued, except: in cases covered by the right of withdrawal; for billing errors; or if Shape Lab Pro is unable to provide the contracted service for reasons attributable to us.</p>
+    `},
+    {id:'s5', h:'Incorrect Charges and Billing Errors', content:`
+      <div class="highlight-box"><p><strong>Important — avoid unnecessary chargebacks:</strong> Before disputing a charge with your bank, contact us at contact@shapelabpro.com. Most situations are resolved quickly. Identify the charge on your statement as <strong>"SHAPE LAB PRO"</strong> or <strong>"SHAPELABPRO.COM"</strong>. If you don't recognise a charge with this description, contact us immediately before initiating a chargeback.</p></div>
+      <p>Where a billing error is confirmed, we will issue a full refund of the incorrectly charged amount within 5 business days.</p>
+    `},
+    {id:'s6', h:'Specific Situations', content:`
+      <h3>Technical failure or service unavailability</h3>
+      <p>If the service is unavailable due to causes attributable to Shape Lab Pro for more than 48 consecutive hours within a billing period, you will be entitled to a pro-rata credit or refund for the period of unavailability.</p>
+      <h3>Price changes</h3>
+      <p>In the event of price changes, you will be notified by email at least 30 days in advance. You may cancel your subscription before the new price takes effect without any penalty.</p>
+      <h3>Service termination</h3>
+      <p>In the event of permanent termination of the Shape Lab Pro service, all users with active subscriptions will receive a pro-rata refund for the remaining paid period.</p>
+    `},
+    {id:'s7', h:'Refund Contact', content:`
+      <div class="info-grid">
+        <div class="info-card"><h4>Email</h4><p>contact@shapelabpro.com</p></div>
+        <div class="info-card"><h4>Phone</h4><p>+351 273 249 320</p></div>
+        <div class="info-card"><h4>ADR (PT)</h4><p><a href="https://www.cniacc.pt" target="_blank" rel="noopener">CNIACC — cniacc.pt</a></p></div>
+        <div class="info-card"><h4>EU ODR Platform</h4><p><a href="https://ec.europa.eu/consumers/odr" target="_blank" rel="noopener">ec.europa.eu/consumers/odr</a></p></div>
+      </div>
+      <p>We commit to responding to all refund requests within <strong>2 business days</strong> and resolving the situation within the legally established maximum timeframe.</p>
+    `}
+  ]
+}
+};
+
+let lang = 'pt';
+
+function setLang(l){
+  lang = l;
+  document.querySelectorAll('[data-lang]').forEach(b=>b.classList.toggle('on', b.dataset.lang===l));
+  document.documentElement.lang = T[l].lang;
+  document.querySelectorAll('[data-i]').forEach(el=>{
+    const k = el.dataset.i;
+    if(T[l][k] !== undefined) el.textContent = T[l][k];
+  });
+  document.getElementById('page-title').textContent = T[l].title + ' | Shape Lab Pro';
+  render(l);
+}
+
+function render(l){
+  const d = T[l];
+  const toc = document.getElementById('toc-list');
+  const content = document.getElementById('legal-content');
+  toc.innerHTML = d.sections.map((s,i)=>`<li><a href="#${s.id}">${i+1}. ${s.h}</a></li>`).join('');
+  content.innerHTML = d.sections.map((s,i)=>`
+    <div class="legal-section" id="${s.id}">
+      <h2><span class="sec-num">${i+1}</span>${s.h}</h2>
+      ${s.content}
+    </div>
+  `).join('');
+}
+
+document.querySelectorAll('[data-lang]').forEach(b=>{
+  b.addEventListener('click',()=>setLang(b.dataset.lang));
+});
+
+(function detectLang(){
+  try{
+    fetch('https://ipapi.co/json/')
+      .then(r=>r.json())
+      .then(d=>{
+        const c = d.country_code;
+        if(c==='ES') setLang('es');
+        else if(c==='PT'||c==='BR') setLang('pt');
+        else{
+          const bl = (navigator.language||'').toLowerCase();
+          if(bl.startsWith('es')) setLang('es');
+          else if(bl.startsWith('pt')) setLang('pt');
+          else setLang('en');
+        }
+      })
+      .catch(()=>{
+        const bl = (navigator.language||'').toLowerCase();
+        if(bl.startsWith('es')) setLang('es');
+        else if(bl.startsWith('pt')) setLang('pt');
+        else setLang('en');
+      });
+  }catch(e){setLang('pt');}
+})();
+</script>
+</body>
+</html>

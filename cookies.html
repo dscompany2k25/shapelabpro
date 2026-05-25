@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title id="page-title">Política de Cookies | Shape Lab Pro</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--y:#FBBA00;--y10:rgba(251,186,0,.10);--bg:#000;--bg2:#0a0a0a;--bg3:#111;--card:rgba(28,28,30,.97);--bd:rgba(255,255,255,.08);--bd2:rgba(255,255,255,.14);--t1:#F5F5F7;--t2:rgba(235,235,245,.6);--t3:rgba(235,235,245,.38);--f:-apple-system,BlinkMacSystemFont,'Plus Jakarta Sans','Helvetica Neue',Arial,sans-serif;--pill:980px}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--f);background:var(--bg);color:var(--t1);line-height:1.65;opacity:0;animation:fi .25s ease .05s forwards}
+@keyframes fi{to{opacity:1}}
+a{text-decoration:none;color:inherit}
+button{cursor:pointer;font-family:var(--f);border:none;background:none}
+nav{position:sticky;top:0;z-index:100;height:58px;display:flex;align-items:center;justify-content:space-between;padding:0 5%;background:rgba(0,0,0,.92);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border-bottom:1px solid var(--bd)}
+.nav-logo{display:flex;align-items:center;gap:9px}
+.logo-sq{width:30px;height:30px;background:var(--y);border-radius:7px;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;color:#000}
+.logo-txt{font-size:16px;font-weight:800;letter-spacing:-.02em}
+.logo-txt span{color:var(--y)}
+.nav-r{display:flex;align-items:center;gap:12px}
+.ls{display:flex;gap:2px}
+.lb{font-size:11px;font-weight:700;letter-spacing:.06em;padding:4px 7px;border-radius:6px;background:transparent;border:1px solid transparent;color:var(--t3);cursor:pointer;transition:all .2s}
+.lb.on{color:var(--y);border-color:rgba(251,186,0,.35);background:var(--y10)}
+.lb:hover:not(.on){color:var(--t1)}
+.back-btn{display:inline-flex;align-items:center;gap:6px;padding:8px 16px;border:1px solid var(--bd2);border-radius:var(--pill);font-size:13px;font-weight:600;color:var(--t2);transition:color .2s,border-color .2s}
+.back-btn:hover{color:var(--y);border-color:rgba(251,186,0,.35)}
+.legal-hero{padding:64px 5% 48px;border-bottom:1px solid var(--bd);background:var(--bg2)}
+.legal-badge{display:inline-flex;align-items:center;gap:7px;padding:4px 12px;border-radius:var(--pill);border:1px solid var(--bd2);font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--y);margin-bottom:20px}
+.legal-hero h1{font-size:clamp(32px,5vw,56px);font-weight:800;letter-spacing:-.03em;line-height:1.04;margin-bottom:14px}
+.legal-hero .meta{font-size:14px;color:var(--t3)}
+.legal-hero .meta strong{color:var(--t2)}
+.legal-wrap{max-width:780px;margin:0 auto;padding:60px 5% 80px}
+.toc{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:28px 32px;margin-bottom:56px}
+.toc h3{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--y);margin-bottom:16px}
+.toc ol{padding-left:20px;display:flex;flex-direction:column;gap:8px}
+.toc ol li a{font-size:14px;color:var(--t2);transition:color .2s}
+.toc ol li a:hover{color:var(--y)}
+.legal-section{margin-bottom:52px;padding-top:8px}
+.legal-section h2{font-size:22px;font-weight:800;letter-spacing:-.02em;margin-bottom:16px;padding-bottom:14px;border-bottom:1px solid var(--bd);color:var(--t1);display:flex;align-items:center;gap:10px}
+.legal-section h2 .sec-num{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;background:var(--y10);border:1px solid rgba(251,186,0,.3);border-radius:8px;font-size:13px;font-weight:800;color:var(--y);flex-shrink:0}
+.legal-section h3{font-size:16px;font-weight:700;letter-spacing:-.01em;color:var(--t1);margin:20px 0 10px}
+.legal-section p{font-size:15px;line-height:1.8;color:var(--t2);margin-bottom:14px}
+.legal-section ul,.legal-section ol{padding-left:22px;display:flex;flex-direction:column;gap:8px;margin-bottom:14px}
+.legal-section ul li,.legal-section ol li{font-size:15px;line-height:1.75;color:var(--t2)}
+.legal-section a{color:var(--y);text-decoration:underline}
+.highlight-box{background:var(--card);border:1px solid var(--bd);border-left:3px solid var(--y);border-radius:12px;padding:18px 20px;margin:20px 0}
+.highlight-box p{margin:0;font-size:14px;line-height:1.75;color:var(--t2)}
+.highlight-box strong{color:var(--t1)}
+.cookie-table{width:100%;border-collapse:collapse;margin:20px 0;font-size:13px}
+.cookie-table th{background:var(--card);border:1px solid var(--bd);padding:10px 14px;text-align:left;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--y)}
+.cookie-table td{border:1px solid var(--bd);padding:10px 14px;color:var(--t2);line-height:1.55;vertical-align:top}
+.cookie-table tr:hover td{background:rgba(255,255,255,.02)}
+.cat-badge{display:inline-block;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700}
+.cat-essential{background:rgba(251,186,0,.15);color:var(--y)}
+.cat-functional{background:rgba(0,200,100,.12);color:#4ade80}
+footer{background:var(--bg2);border-top:1px solid var(--bd);padding:32px 5%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;font-size:13px;color:var(--t3)}
+.ft-links{display:flex;gap:20px;flex-wrap:wrap}
+.ft-links a{color:var(--t3);transition:color .2s}
+.ft-links a:hover{color:var(--y)}
+@media(max-width:700px){.legal-wrap{padding:40px 5% 60px}.cookie-table{font-size:12px}}
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="nav-logo"><div class="logo-sq">SLP</div><div class="logo-txt">Shape Lab <span>Pro</span></div></a>
+  <div class="nav-r">
+    <div class="ls">
+      <button class="lb on" data-lang="pt">PT</button>
+      <button class="lb" data-lang="es">ES</button>
+      <button class="lb" data-lang="en">EN</button>
+    </div>
+    <a href="index.html" class="back-btn"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg><span data-i="back">Voltar ao Site</span></a>
+  </div>
+</nav>
+
+<div class="legal-hero">
+  <div style="max-width:780px;margin:0 auto">
+    <div class="legal-badge">🍪 <span data-i="badge">Documento Legal</span></div>
+    <h1 data-i="title">Política de Cookies</h1>
+    <p class="meta"><strong data-i="version">Versão 1.0</strong> &nbsp;·&nbsp; <span data-i="updated">Última atualização: 25 de Maio de 2025</span> &nbsp;·&nbsp; <span data-i="entity">Shape Lab Pro</span></p>
+  </div>
+</div>
+
+<div class="legal-wrap">
+  <div class="toc">
+    <h3 data-i="toc_title">Índice</h3>
+    <ol id="toc-list"></ol>
+  </div>
+  <div id="legal-content"></div>
+</div>
+
+<footer>
+  <span>© 2025 Shape Lab Pro</span>
+  <div class="ft-links">
+    <a href="terms.html" data-i="ft_terms">Termos e Condições</a>
+    <a href="privacy.html" data-i="ft_priv">Privacidade</a>
+    <a href="refund.html" data-i="ft_refund">Reembolsos</a>
+    <a href="cookies.html" data-i="ft_cookies">Cookies</a>
+    <a href="mailto:contact@shapelabpro.com">contact@shapelabpro.com</a>
+  </div>
+</footer>
+
+<script>
+const T = {
+pt:{
+  lang:'pt-PT', back:'Voltar ao Site', badge:'Documento Legal',
+  title:'Política de Cookies',
+  version:'Versão 1.0', updated:'Última atualização: 25 de Maio de 2025', entity:'Shape Lab Pro',
+  toc_title:'Índice',
+  ft_terms:'Termos e Condições', ft_priv:'Privacidade', ft_refund:'Reembolsos', ft_cookies:'Cookies',
+  sections:[
+    {id:'s1', h:'O Que São Cookies', content:`
+      <p>Os cookies são pequenos ficheiros de texto que são colocados no seu dispositivo (computador, smartphone, tablet) quando visita um website. São amplamente utilizados para fazer os websites funcionar de forma mais eficiente, bem como para fornecer informações sobre como o site é utilizado.</p>
+      <p>Os cookies podem ser <strong>cookies de sessão</strong> (que expiram quando fecha o browser) ou <strong>cookies persistentes</strong> (que permanecem no seu dispositivo durante um período definido ou até serem eliminados manualmente).</p>
+      <p>Os cookies podem ser definidos pelo próprio website que está a visitar (<strong>cookies primários</strong> ou <em>first-party</em>) ou por terceiros, como prestadores de serviços (<strong>cookies de terceiros</strong> ou <em>third-party</em>).</p>
+    `},
+    {id:'s2', h:'Base Legal — Lei dos Cookies', content:`
+      <p>A utilização de cookies neste website rege-se pelas seguintes normas:</p>
+      <ul>
+        <li><strong>Diretiva ePrivacy 2002/58/CE</strong> (com alterações da Diretiva 2009/136/CE), transposta em Portugal pela <strong>Lei n.º 41/2004, de 18 de agosto</strong> (com alterações introduzidas pela Lei n.º 46/2012, de 29 de agosto)</li>
+        <li><strong>Regulamento (UE) 2016/679 (RGPD)</strong> — aplicável aos cookies que envolvem tratamento de dados pessoais</li>
+      </ul>
+      <div class="highlight-box"><p><strong>Regra geral:</strong> Os cookies que não sejam estritamente necessários para o funcionamento do website requerem o seu consentimento prévio, livre, específico, informado e inequívoco. Os cookies estritamente necessários podem ser colocados sem consentimento, mas devemos informá-lo da sua existência e finalidade.</p></div>
+    `},
+    {id:'s3', h:'Cookies Utilizados Neste Website', content:`
+      <p>O website shapelabpro.com utiliza exclusivamente cookies necessários para o seu funcionamento. Não utilizamos cookies de rastreamento, publicidade ou análise de comportamento.</p>
+      <h3>Cookies Estritamente Necessários</h3>
+      <p>Estes cookies são indispensáveis para o funcionamento básico do website e não podem ser desativados. Não requerem consentimento nos termos da lei.</p>
+      <table class="cookie-table">
+        <thead>
+          <tr><th>Nome</th><th>Origem</th><th>Finalidade</th><th>Duração</th><th>Tipo</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>slp_lang</code></td>
+            <td>Shape Lab Pro</td>
+            <td>Armazena a preferência de idioma selecionada pelo utilizador (PT/ES/EN)</td>
+            <td>1 ano</td>
+            <td><span class="cat-badge cat-essential">Necessário</span></td>
+          </tr>
+          <tr>
+            <td><code>slp_cookie_consent</code></td>
+            <td>Shape Lab Pro</td>
+            <td>Regista o consentimento do utilizador relativamente aos cookies (para não apresentar o banner repetidamente)</td>
+            <td>1 ano</td>
+            <td><span class="cat-badge cat-essential">Necessário</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <h3>Cookies de Pagamento (Stripe)</h3>
+      <p>Quando procede ao pagamento de um plano, a Stripe — o nosso processador de pagamentos — pode definir cookies necessários para processar a transação de forma segura e prevenir fraude. Estes cookies são considerados estritamente necessários para a execução do contrato.</p>
+      <table class="cookie-table">
+        <thead>
+          <tr><th>Nome</th><th>Origem</th><th>Finalidade</th><th>Duração</th><th>Tipo</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>__stripe_mid</code></td>
+            <td>Stripe</td>
+            <td>Prevenção de fraude — identificador de dispositivo para pagamentos seguros</td>
+            <td>1 ano</td>
+            <td><span class="cat-badge cat-essential">Necessário</span></td>
+          </tr>
+          <tr>
+            <td><code>__stripe_sid</code></td>
+            <td>Stripe</td>
+            <td>Prevenção de fraude — identificador de sessão de pagamento</td>
+            <td>30 minutos</td>
+            <td><span class="cat-badge cat-essential">Necessário</span></td>
+          </tr>
+          <tr>
+            <td><code>__Host-next-auth.*</code></td>
+            <td>Stripe</td>
+            <td>Autenticação segura no fluxo de pagamento</td>
+            <td>Sessão</td>
+            <td><span class="cat-badge cat-essential">Necessário</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <p>Para mais informação sobre os cookies utilizados pela Stripe, consulte a <a href="https://stripe.com/en-pt/legal/cookies-policy" target="_blank" rel="noopener">Política de Cookies da Stripe</a>.</p>
+    `},
+    {id:'s4', h:'Google Fonts — Transferência de IP', content:`
+      <p>Este website utiliza o <strong>Google Fonts</strong> para carregar a tipografia "Plus Jakarta Sans". Embora o Google Fonts não defina cookies no sentido estrito, o carregamento da fonte estabelece uma ligação direta entre o seu browser e os servidores da Google, durante a qual o seu <strong>endereço IP</strong> é transmitido à Google LLC (Mountain View, California, EUA).</p>
+      <p>Esta transmissão é necessária para o correto funcionamento visual do website. Os dados transmitidos (endereço IP, browser, hora de acesso) são processados pela Google nos termos da sua política de privacidade e ao abrigo das Cláusulas Contratuais-Tipo (SCCs) para transferências internacionais de dados.</p>
+      <p>Se pretender evitar esta transmissão, pode bloquear o domínio <code>fonts.googleapis.com</code> e <code>fonts.gstatic.com</code> nas definições do seu browser ou através de uma extensão de bloqueio de conteúdos. O website continuará a funcionar com a fonte de sistema alternativa.</p>
+    `},
+    {id:'s5', h:'Geolocalização por Endereço IP', content:`
+      <p>Para detetar automaticamente o país do visitante e selecionar o idioma mais adequado (sem pedido de permissão ao browser), este website utiliza o serviço <strong>ipapi.co</strong>.</p>
+      <p>Quando acede ao website, é efetuado um pedido ao servidor ipapi.co que, com base no seu endereço IP, determina o país/região de onde acede. Esta informação é utilizada exclusivamente para selecionar o idioma por defeito (PT, ES ou EN). O endereço IP não é armazenado pela Shape Lab Pro após esta consulta.</p>
+      <p>Esta funcionalidade enquadra-se no interesse legítimo do Responsável (Art. 6.º, n.º 1, al. f) do RGPD) em proporcionar uma experiência de utilizador adequada à localização geográfica do visitante.</p>
+    `},
+    {id:'s6', h:'Como Gerir e Controlar Cookies', content:`
+      <h3>Através do banner de cookies</h3>
+      <p>Ao aceder ao website pela primeira vez, é apresentado um banner que lhe permite aceitar ou gerir as suas preferências de cookies.</p>
+      <h3>Através das definições do browser</h3>
+      <p>A maioria dos browsers permite controlar os cookies através das suas definições. Pode bloquear todos os cookies, aceitar apenas cookies de determinados websites ou eliminar cookies existentes. Note que bloquear determinados cookies pode afetar a funcionalidade do website.</p>
+      <ul>
+        <li><strong>Google Chrome:</strong> Definições > Privacidade e segurança > Cookies e outros dados de sites</li>
+        <li><strong>Mozilla Firefox:</strong> Definições > Privacidade e Segurança > Cookies e dados de sites</li>
+        <li><strong>Safari:</strong> Preferências > Privacidade > Gerir dados de websites</li>
+        <li><strong>Microsoft Edge:</strong> Definições > Cookies e permissões do site > Gerir e eliminar cookies</li>
+      </ul>
+      <h3>Ferramentas de opt-out específicas</h3>
+      <ul>
+        <li><strong>Google:</strong> <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">tools.google.com/dlpage/gaoptout</a></li>
+        <li><strong>Stripe:</strong> Os cookies da Stripe são necessários para o processamento de pagamentos e não podem ser desativados sem impacto na funcionalidade de pagamento.</li>
+      </ul>
+      <div class="highlight-box"><p><strong>Nota:</strong> A desativação de cookies estritamente necessários pode impedir o correto funcionamento do website, incluindo a realização de pagamentos. A Shape Lab Pro não é responsável por qualquer limitação de funcionalidade resultante da desativação de cookies pelo utilizador.</p></div>
+    `},
+    {id:'s7', h:'Retirada do Consentimento', content:`
+      <p>Pode retirar o seu consentimento relativamente a cookies não essenciais a qualquer momento, sem que isso afete a licitude do tratamento baseado no consentimento prestado antes da sua retirada.</p>
+      <p>Para retirar o consentimento, pode:</p>
+      <ul>
+        <li>Clicar no botão "Gerir Preferências de Cookies" disponível no rodapé do website</li>
+        <li>Eliminar os cookies do website através das definições do seu browser</li>
+        <li>Contactar-nos em contact@shapelabpro.com com o assunto "Retirada de Consentimento — Cookies"</li>
+      </ul>
+    `},
+    {id:'s8', h:'Alterações a Esta Política', content:`
+      <p>Podemos atualizar esta Política de Cookies quando introduzirmos novos cookies, removermos cookies existentes ou alterarmos a sua finalidade. Quando efetuarmos alterações materiais, notificá-lo-emos através de um aviso visível no website.</p>
+      <p>A data da última atualização é sempre indicada no topo desta política. Recomendamos que a consulte periodicamente.</p>
+    `},
+    {id:'s9', h:'Contactos', content:`
+      <p>Para qualquer questão relacionada com a utilização de cookies neste website:</p>
+      <ul>
+        <li><strong>E-mail:</strong> contact@shapelabpro.com</li>
+        <li><strong>Telefone:</strong> +351 273 249 320 (dias úteis, 9h-18h)</li>
+        <li><strong>Autoridade de Controlo:</strong> CNPD — <a href="https://www.cnpd.pt" target="_blank" rel="noopener">www.cnpd.pt</a></li>
+      </ul>
+    `}
+  ]
+},
+es:{
+  lang:'es-ES', back:'Volver al Sitio', badge:'Documento Legal',
+  title:'Política de Cookies',
+  version:'Versión 1.0', updated:'Última actualización: 25 de mayo de 2025', entity:'Shape Lab Pro',
+  toc_title:'Índice',
+  ft_terms:'Términos y Condiciones', ft_priv:'Privacidad', ft_refund:'Reembolsos', ft_cookies:'Cookies',
+  sections:[
+    {id:'s1', h:'¿Qué Son las Cookies?', content:`
+      <p>Las cookies son pequeños archivos de texto que se depositan en su dispositivo cuando visita un sitio web. Se utilizan ampliamente para hacer que los sitios web funcionen de manera más eficiente y para proporcionar información sobre cómo se utiliza el sitio.</p>
+      <p>Las cookies pueden ser <strong>cookies de sesión</strong> (que expiran al cerrar el navegador) o <strong>cookies persistentes</strong> (que permanecen en su dispositivo durante un período definido). Pueden ser <strong>cookies propias</strong> (del propio sitio web) o <strong>cookies de terceros</strong> (de proveedores de servicios externos).</p>
+    `},
+    {id:'s2', h:'Base Legal — Ley de Cookies', content:`
+      <p>El uso de cookies en este sitio web se rige por:</p>
+      <ul>
+        <li><strong>Directiva ePrivacy 2002/58/CE</strong> (modificada por la Directiva 2009/136/CE), transpuesta en España por la <strong>Ley 34/2002 de Servicios de la Sociedad de la Información (LSSICE)</strong> y el <strong>Real Decreto-ley 13/2012</strong></li>
+        <li><strong>Reglamento (UE) 2016/679 (RGPD)</strong> — aplicable a las cookies que implican tratamiento de datos personales</li>
+        <li>Directrices de la <strong>Agencia Española de Protección de Datos (AEPD)</strong> sobre el uso de cookies</li>
+      </ul>
+      <div class="highlight-box"><p><strong>Regla general:</strong> Las cookies que no sean estrictamente necesarias para el funcionamiento del sitio web requieren su consentimiento previo, libre, específico, informado e inequívoco.</p></div>
+    `},
+    {id:'s3', h:'Cookies Utilizadas en Este Sitio Web', content:`
+      <p>El sitio web shapelabpro.com utiliza exclusivamente cookies necesarias para su funcionamiento. No utilizamos cookies de seguimiento, publicidad o análisis de comportamiento.</p>
+      <h3>Cookies Estrictamente Necesarias</h3>
+      <table class="cookie-table">
+        <thead>
+          <tr><th>Nombre</th><th>Origen</th><th>Finalidad</th><th>Duración</th><th>Tipo</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>slp_lang</code></td>
+            <td>Shape Lab Pro</td>
+            <td>Almacena la preferencia de idioma del usuario (PT/ES/EN)</td>
+            <td>1 año</td>
+            <td><span class="cat-badge cat-essential">Necesaria</span></td>
+          </tr>
+          <tr>
+            <td><code>slp_cookie_consent</code></td>
+            <td>Shape Lab Pro</td>
+            <td>Registra el consentimiento del usuario sobre las cookies</td>
+            <td>1 año</td>
+            <td><span class="cat-badge cat-essential">Necesaria</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <h3>Cookies de Pago (Stripe)</h3>
+      <table class="cookie-table">
+        <thead>
+          <tr><th>Nombre</th><th>Origen</th><th>Finalidad</th><th>Duración</th><th>Tipo</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>__stripe_mid</code></td>
+            <td>Stripe</td>
+            <td>Prevención de fraude — identificador de dispositivo para pagos seguros</td>
+            <td>1 año</td>
+            <td><span class="cat-badge cat-essential">Necesaria</span></td>
+          </tr>
+          <tr>
+            <td><code>__stripe_sid</code></td>
+            <td>Stripe</td>
+            <td>Prevención de fraude — identificador de sesión de pago</td>
+            <td>30 minutos</td>
+            <td><span class="cat-badge cat-essential">Necesaria</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <p>Para más información, consulte la <a href="https://stripe.com/en-es/legal/cookies-policy" target="_blank" rel="noopener">Política de Cookies de Stripe</a>.</p>
+    `},
+    {id:'s4', h:'Google Fonts — Transferencia de IP', content:`
+      <p>Este sitio web utiliza <strong>Google Fonts</strong> para cargar la tipografía "Plus Jakarta Sans". Aunque Google Fonts no establece cookies en el sentido estricto, la carga de la fuente implica una conexión directa entre su navegador y los servidores de Google, durante la cual su <strong>dirección IP</strong> es transmitida a Google LLC (EE.UU.).</p>
+      <p>Si desea evitar esta transmisión, puede bloquear los dominios <code>fonts.googleapis.com</code> y <code>fonts.gstatic.com</code> en su navegador. El sitio web seguirá funcionando con la fuente del sistema alternativa.</p>
+    `},
+    {id:'s5', h:'Geolocalización por Dirección IP', content:`
+      <p>Para detectar automáticamente el país del visitante y seleccionar el idioma más adecuado, utilizamos el servicio <strong>ipapi.co</strong>. Al acceder al sitio web, se realiza una consulta que determina el país/región basándose en su dirección IP. Esta información se usa exclusivamente para seleccionar el idioma por defecto.</p>
+    `},
+    {id:'s6', h:'Cómo Gestionar las Cookies', content:`
+      <h3>A través del banner de cookies</h3>
+      <p>Al acceder al sitio web por primera vez, se presenta un banner que le permite gestionar sus preferencias de cookies.</p>
+      <h3>A través de la configuración del navegador</h3>
+      <ul>
+        <li><strong>Google Chrome:</strong> Configuración > Privacidad y seguridad > Cookies y otros datos de sitios</li>
+        <li><strong>Mozilla Firefox:</strong> Opciones > Privacidad y Seguridad > Cookies y datos del sitio</li>
+        <li><strong>Safari:</strong> Preferencias > Privacidad > Gestionar datos del sitio web</li>
+        <li><strong>Microsoft Edge:</strong> Configuración > Cookies y permisos del sitio</li>
+      </ul>
+    `},
+    {id:'s7', h:'Retirada del Consentimiento', content:`
+      <p>Puede retirar su consentimiento relativo a cookies no esenciales en cualquier momento, sin que ello afecte a la licitud del tratamiento basado en el consentimiento previo a su retirada, mediante:</p>
+      <ul>
+        <li>El botón "Gestionar Preferencias de Cookies" disponible en el pie de página</li>
+        <li>La eliminación de cookies del sitio web en la configuración de su navegador</li>
+        <li>Contacto en contact@shapelabpro.com con el asunto "Retirada de Consentimiento — Cookies"</li>
+      </ul>
+    `},
+    {id:'s8', h:'Cambios en Esta Política', content:`
+      <p>Podemos actualizar esta Política de Cookies cuando introduzcamos nuevas cookies o cambiemos su finalidad. Le notificaremos a través de un aviso visible en el sitio web cuando realicemos cambios materiales.</p>
+    `},
+    {id:'s9', h:'Contacto', content:`
+      <ul>
+        <li><strong>Correo electrónico:</strong> contact@shapelabpro.com</li>
+        <li><strong>Teléfono:</strong> +351 273 249 320</li>
+        <li><strong>Autoridad de control:</strong> AEPD — <a href="https://www.aepd.es" target="_blank" rel="noopener">www.aepd.es</a></li>
+      </ul>
+    `}
+  ]
+},
+en:{
+  lang:'en', back:'Back to Site', badge:'Legal Document',
+  title:'Cookie Policy',
+  version:'Version 1.0', updated:'Last updated: 25 May 2025', entity:'Shape Lab Pro',
+  toc_title:'Table of Contents',
+  ft_terms:'Terms & Conditions', ft_priv:'Privacy', ft_refund:'Refunds', ft_cookies:'Cookies',
+  sections:[
+    {id:'s1', h:'What Are Cookies?', content:`
+      <p>Cookies are small text files placed on your device when you visit a website. They are widely used to make websites work more efficiently and to provide information about how the site is used.</p>
+      <p>Cookies can be <strong>session cookies</strong> (which expire when you close your browser) or <strong>persistent cookies</strong> (which remain on your device for a set period or until manually deleted). They can be <strong>first-party cookies</strong> (set by the website itself) or <strong>third-party cookies</strong> (set by external service providers).</p>
+    `},
+    {id:'s2', h:'Legal Basis — Cookie Law', content:`
+      <p>Our use of cookies on this website is governed by:</p>
+      <ul>
+        <li><strong>ePrivacy Directive 2002/58/EC</strong> (as amended by Directive 2009/136/EC), transposed in Portugal by <strong>Law 41/2004 of 18 August</strong></li>
+        <li><strong>Regulation (EU) 2016/679 (GDPR)</strong> — applicable to cookies involving personal data processing</li>
+      </ul>
+      <div class="highlight-box"><p><strong>General rule:</strong> Cookies that are not strictly necessary for the website to function require your prior, free, specific, informed and unambiguous consent. Strictly necessary cookies may be placed without consent, but we must inform you of their existence and purpose.</p></div>
+    `},
+    {id:'s3', h:'Cookies Used on This Website', content:`
+      <p>The shapelabpro.com website uses only cookies necessary for its operation. We do not use tracking, advertising, or behavioural analysis cookies.</p>
+      <h3>Strictly Necessary Cookies</h3>
+      <p>These cookies are essential for the basic operation of the website and cannot be disabled. They do not require consent under applicable law.</p>
+      <table class="cookie-table">
+        <thead>
+          <tr><th>Name</th><th>Origin</th><th>Purpose</th><th>Duration</th><th>Type</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>slp_lang</code></td>
+            <td>Shape Lab Pro</td>
+            <td>Stores the user's selected language preference (PT/ES/EN)</td>
+            <td>1 year</td>
+            <td><span class="cat-badge cat-essential">Necessary</span></td>
+          </tr>
+          <tr>
+            <td><code>slp_cookie_consent</code></td>
+            <td>Shape Lab Pro</td>
+            <td>Records the user's cookie consent decision (prevents banner from re-appearing)</td>
+            <td>1 year</td>
+            <td><span class="cat-badge cat-essential">Necessary</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <h3>Payment Cookies (Stripe)</h3>
+      <p>When you proceed to payment, Stripe — our payment processor — may set cookies necessary to process the transaction securely and prevent fraud. These are considered strictly necessary for contract performance.</p>
+      <table class="cookie-table">
+        <thead>
+          <tr><th>Name</th><th>Origin</th><th>Purpose</th><th>Duration</th><th>Type</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>__stripe_mid</code></td>
+            <td>Stripe</td>
+            <td>Fraud prevention — device identifier for secure payments</td>
+            <td>1 year</td>
+            <td><span class="cat-badge cat-essential">Necessary</span></td>
+          </tr>
+          <tr>
+            <td><code>__stripe_sid</code></td>
+            <td>Stripe</td>
+            <td>Fraud prevention — payment session identifier</td>
+            <td>30 minutes</td>
+            <td><span class="cat-badge cat-essential">Necessary</span></td>
+          </tr>
+          <tr>
+            <td><code>__Host-next-auth.*</code></td>
+            <td>Stripe</td>
+            <td>Secure authentication in the payment flow</td>
+            <td>Session</td>
+            <td><span class="cat-badge cat-essential">Necessary</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <p>For more information, see <a href="https://stripe.com/legal/cookies-policy" target="_blank" rel="noopener">Stripe's Cookies Policy</a>.</p>
+    `},
+    {id:'s4', h:'Google Fonts — IP Transfer', content:`
+      <p>This website uses <strong>Google Fonts</strong> to load the "Plus Jakarta Sans" typeface. While Google Fonts does not set cookies per se, loading the font establishes a direct connection between your browser and Google's servers, during which your <strong>IP address</strong> is transmitted to Google LLC (Mountain View, California, USA).</p>
+      <p>This transmission is necessary for the website's visual presentation. Data transmitted (IP address, browser, access time) is processed by Google under its privacy policy and the EU Standard Contractual Clauses for international data transfers.</p>
+      <p>If you wish to avoid this transmission, you can block the domains <code>fonts.googleapis.com</code> and <code>fonts.gstatic.com</code> in your browser settings. The website will continue to function with the alternative system font.</p>
+    `},
+    {id:'s5', h:'IP Geolocation', content:`
+      <p>To automatically detect the visitor's country and select the most appropriate language (without requesting browser permission), this website uses the <strong>ipapi.co</strong> service.</p>
+      <p>When you access the website, a request is made to ipapi.co which, based on your IP address, determines the country/region you are accessing from. This information is used solely to select the default language (PT, ES or EN). Your IP address is not stored by Shape Lab Pro after this lookup.</p>
+    `},
+    {id:'s6', h:'How to Manage and Control Cookies', content:`
+      <h3>Through the cookie banner</h3>
+      <p>When you first access the website, a banner is displayed that allows you to accept or manage your cookie preferences.</p>
+      <h3>Through your browser settings</h3>
+      <p>Most browsers allow you to control cookies through their settings. You can block all cookies, accept only cookies from specific websites, or delete existing cookies. Note that blocking certain cookies may affect website functionality.</p>
+      <ul>
+        <li><strong>Google Chrome:</strong> Settings > Privacy and security > Cookies and other site data</li>
+        <li><strong>Mozilla Firefox:</strong> Settings > Privacy & Security > Cookies and Site Data</li>
+        <li><strong>Safari:</strong> Preferences > Privacy > Manage Website Data</li>
+        <li><strong>Microsoft Edge:</strong> Settings > Cookies and site permissions > Manage and delete cookies</li>
+      </ul>
+      <div class="highlight-box"><p><strong>Note:</strong> Disabling strictly necessary cookies may prevent the website from functioning correctly, including making payments. Shape Lab Pro is not responsible for any limitation in functionality resulting from the user disabling cookies.</p></div>
+    `},
+    {id:'s7', h:'Withdrawing Consent', content:`
+      <p>You may withdraw your consent regarding non-essential cookies at any time, without affecting the lawfulness of processing based on consent before its withdrawal, by:</p>
+      <ul>
+        <li>Clicking the "Manage Cookie Preferences" button available in the website footer</li>
+        <li>Deleting the website's cookies through your browser settings</li>
+        <li>Contacting us at contact@shapelabpro.com with the subject "Cookie Consent Withdrawal"</li>
+      </ul>
+    `},
+    {id:'s8', h:'Changes to This Policy', content:`
+      <p>We may update this Cookie Policy when we introduce new cookies, remove existing cookies, or change their purpose. When we make material changes, we will notify you through a prominent notice on the website.</p>
+    `},
+    {id:'s9', h:'Contact', content:`
+      <ul>
+        <li><strong>Email:</strong> contact@shapelabpro.com</li>
+        <li><strong>Phone:</strong> +351 273 249 320 (weekdays, 9am–6pm CET)</li>
+        <li><strong>Supervisory Authority (PT):</strong> CNPD — <a href="https://www.cnpd.pt" target="_blank" rel="noopener">www.cnpd.pt</a></li>
+        <li><strong>Supervisory Authority (ES):</strong> AEPD — <a href="https://www.aepd.es" target="_blank" rel="noopener">www.aepd.es</a></li>
+      </ul>
+    `}
+  ]
+}
+};
+
+let lang = 'pt';
+
+function setLang(l){
+  lang = l;
+  document.querySelectorAll('[data-lang]').forEach(b=>b.classList.toggle('on', b.dataset.lang===l));
+  document.documentElement.lang = T[l].lang;
+  document.querySelectorAll('[data-i]').forEach(el=>{
+    const k = el.dataset.i;
+    if(T[l][k] !== undefined) el.textContent = T[l][k];
+  });
+  document.getElementById('page-title').textContent = T[l].title + ' | Shape Lab Pro';
+  render(l);
+}
+
+function render(l){
+  const d = T[l];
+  const toc = document.getElementById('toc-list');
+  const content = document.getElementById('legal-content');
+  toc.innerHTML = d.sections.map((s,i)=>`<li><a href="#${s.id}">${i+1}. ${s.h}</a></li>`).join('');
+  content.innerHTML = d.sections.map((s,i)=>`
+    <div class="legal-section" id="${s.id}">
+      <h2><span class="sec-num">${i+1}</span>${s.h}</h2>
+      ${s.content}
+    </div>
+  `).join('');
+}
+
+document.querySelectorAll('[data-lang]').forEach(b=>{
+  b.addEventListener('click',()=>setLang(b.dataset.lang));
+});
+
+(function detectLang(){
+  try{
+    fetch('https://ipapi.co/json/')
+      .then(r=>r.json())
+      .then(d=>{
+        const c = d.country_code;
+        if(c==='ES') setLang('es');
+        else if(c==='PT'||c==='BR') setLang('pt');
+        else{
+          const bl = (navigator.language||'').toLowerCase();
+          if(bl.startsWith('es')) setLang('es');
+          else if(bl.startsWith('pt')) setLang('pt');
+          else setLang('en');
+        }
+      })
+      .catch(()=>{
+        const bl = (navigator.language||'').toLowerCase();
+        if(bl.startsWith('es')) setLang('es');
+        else if(bl.startsWith('pt')) setLang('pt');
+        else setLang('en');
+      });
+  }catch(e){setLang('pt');}
+})();
+</script>
+</body>
+</html>
