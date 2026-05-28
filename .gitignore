@@ -1,6 +1,9 @@
 # Vercel
 .vercel/
 
+# Node
+node_modules/
+
 # OS
 .DS_Store
 Thumbs.db
@@ -20,3 +23,5 @@ npm-debug.log*
 .env
 .env.local
 .env.*.local
+
+.vercel

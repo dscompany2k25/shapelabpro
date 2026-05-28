@@ -521,8 +521,7 @@ footer{background:var(--bg2);border-top:1px solid var(--bd)}
         <li><svg class="pc-ck" viewBox="0 0 17 17"><path d="M3 8.5l3.5 3.5 7.5-7.5"/></svg><span data-i="pf1_4">Acesso à Comunidade</span></li>
         <li><svg class="pc-ck" viewBox="0 0 17 17"><path d="M3 8.5l3.5 3.5 7.5-7.5"/></svg><span data-i="pf1_5">Suporte por E-mail</span></li>
       </ul>
-      <!-- STRIPE: substituir href com o teu Payment Link para o plano Básico -->
-      <a href="#" class="pc-btn" data-i="p_cta">Começar Agora</a>
+      <a href="#" class="pc-btn" data-plan="basico" data-i="p_cta">Começar Agora</a>
     </div>
     <!-- INTERMEDIATE -->
     <div class="pc feat rv d2">
@@ -538,8 +537,7 @@ footer{background:var(--bg2);border-top:1px solid var(--bd)}
         <li><svg class="pc-ck" viewBox="0 0 17 17"><path d="M3 8.5l3.5 3.5 7.5-7.5"/></svg><span data-i="pf2_5">Ajustes Mensais ao Plano</span></li>
         <li><svg class="pc-ck" viewBox="0 0 17 17"><path d="M3 8.5l3.5 3.5 7.5-7.5"/></svg><span data-i="pf2_6">App de Acompanhamento</span></li>
       </ul>
-      <!-- STRIPE: substituir href com o teu Payment Link para o plano Intermédio -->
-      <a href="#" class="pc-btn" data-i="p_cta">Começar Agora</a>
+      <a href="#" class="pc-btn" data-plan="intermedio" data-i="p_cta">Começar Agora</a>
     </div>
     <!-- COMPLETE -->
     <div class="pc rv d3">
@@ -555,8 +553,7 @@ footer{background:var(--bg2);border-top:1px solid var(--bd)}
         <li><svg class="pc-ck" viewBox="0 0 17 17"><path d="M3 8.5l3.5 3.5 7.5-7.5"/></svg><span data-i="pf3_6">Acesso VIP + Conteúdo Exclusivo</span></li>
         <li><svg class="pc-ck" viewBox="0 0 17 17"><path d="M3 8.5l3.5 3.5 7.5-7.5"/></svg><span data-i="pf3_7">Suporte 7 Dias por Semana</span></li>
       </ul>
-      <!-- STRIPE: substituir href com o teu Payment Link para o plano Completo -->
-      <a href="#" class="pc-btn" data-i="p_cta">Começar Agora</a>
+      <a href="#" class="pc-btn" data-plan="completo" data-i="p_cta">Começar Agora</a>
     </div>
   </div>
   <div class="p-disclosure rv">
@@ -1084,6 +1081,31 @@ document.querySelectorAll('.rv,.st,.fstat').forEach(el=>io.observe(el));
 renderTicker(); renderTestimonials(); renderFaq();
 setLang('pt');
 detectLang();
+
+/* ── STRIPE CHECKOUT ─── */
+document.querySelectorAll('.pc-btn[data-plan]').forEach(function(btn){
+  btn.addEventListener('click', async function(e){
+    e.preventDefault();
+    var plan = this.dataset.plan;
+    var orig = this.textContent;
+    this.textContent = '...';
+    this.style.pointerEvents = 'none';
+    try {
+      var res = await fetch('/api/checkout', {
+        method: 'POST',
+        headers: {'Content-Type':'application/json'},
+        body: JSON.stringify({plan: plan})
+      });
+      var data = await res.json();
+      if(data.url) { window.location.href = data.url; }
+      else { throw new Error(data.error || 'Erro'); }
+    } catch(err) {
+      this.textContent = orig;
+      this.style.pointerEvents = '';
+      alert('Ocorreu um erro. Por favor tenta novamente.');
+    }
+  });
+});
 
 /* ── COOKIE BANNER ─── */
 document.addEventListener('DOMContentLoaded',function(){
